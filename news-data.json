@@ -1,81 +1,76 @@
 {
-  "updated": "2026-11-29T12:46:20.233Z",
+  "updated": "2026-11-29T16:42:37.762Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
+        "title": "国民党选举失利掀检讨声浪 民众党议员翻倍蓝白合成焦点",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10077223",
+        "date": "Sun, 29 Nov 2026 15:20:31 GMT"
+      },
+      {
+        "title": "APEC后中日学界上海举行“战略对话” 分析：减少误判但非双边关系回暖",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076967",
+        "date": "Sun, 29 Nov 2026 15:10:50 GMT"
+      },
+      {
+        "title": "“纸质短剧”走进中国校园 成人题材引家长担忧",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10077181",
+        "date": "Sun, 29 Nov 2026 14:36:51 GMT"
+      },
+      {
+        "title": "国台办称九合一选举难挡统一大势 陆委会吁北京尊重台湾人民选择",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076858",
+        "date": "Sun, 29 Nov 2026 13:16:41 GMT"
+      },
+      {
+        "title": "尼日尔宣布制裁中石油 双方石油合作争端升级",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076958",
+        "date": "Sun, 29 Nov 2026 12:41:58 GMT"
+      },
+      {
+        "title": "河北省委换届 “75后”沧州市委书记刘靖跻身副省级",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076884",
+        "date": "Sun, 29 Nov 2026 12:14:22 GMT"
+      },
+      {
+        "title": "本田在华销量连续下滑 拟未来两年在中国推出11款新车",
+        "link": "https://www.zaobao.com.sg/news/china/story20261129-10075567",
+        "date": "Sun, 29 Nov 2026 12:03:00 GMT"
+      },
+      {
         "title": "国民党地方选举失利 郑丽文取消访英行程",
         "link": "https://www.zaobao.com.sg/news/china/story20261129-10076413",
         "date": "Sun, 29 Nov 2026 11:03:00 GMT"
-      },
-      {
-        "title": "国民党台中市长交棒失利 蓝委称不影响党内组“反郑联盟”",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10075468",
-        "date": "Sun, 29 Nov 2026 10:03:00 GMT"
-      },
-      {
-        "title": "港财政司长：大陆企业出海模式转变 香港可提供全方位支援",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076204",
-        "date": "Sun, 29 Nov 2026 09:17:57 GMT"
-      },
-      {
-        "title": "中国前10月社会物流总额逾312万亿人民币 同比增长4.8%",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076143",
-        "date": "Sun, 29 Nov 2026 09:10:03 GMT"
-      },
-      {
-        "title": "北京通过养犬新规 五环内限一户一犬禁养大型犬",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10076048",
-        "date": "Sun, 29 Nov 2026 08:50:18 GMT"
-      },
-      {
-        "title": "升任青海“三把手” 西宁“一把手”王卫东履新",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10075912",
-        "date": "Sun, 29 Nov 2026 08:26:48 GMT"
-      },
-      {
-        "title": "苗栗县长批选战部署杂乱无章 国民党：虚心接受",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10075894",
-        "date": "Sun, 29 Nov 2026 08:23:31 GMT"
-      },
-      {
-        "title": "今年上海口岸出入境人员数突破4000万人次",
-        "link": "https://www.zaobao.com.sg/news/china/story20261129-10075751",
-        "date": "Sun, 29 Nov 2026 08:21:53 GMT"
       }
     ],
     "Reuters": [],
     "BBC News": [
       {
-        "title": "Israeli leadership rivals hold talks to break election deadlock",
-        "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 09:15:55 GMT"
+        "title": "Man charged with 16-year-old girl's murder",
+        "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 29 Nov 2026 16:20:02 GMT"
       },
       {
-        "title": "Education secretary says curriculum changes will widen routes to success",
+        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
         "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 12:02:14 GMT"
+        "date": "Sun, 29 Nov 2026 13:38:36 GMT"
       },
       {
-        "title": "Murder suspect was on bail before death of 16-year-old girl in London",
-        "link": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 12:12:10 GMT"
+        "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+        "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 29 Nov 2026 12:45:33 GMT"
       },
       {
-        "title": "Downing Street shelves plans to strip Lord Mandelson of his peerage",
+        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+        "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 29 Nov 2026 14:47:03 GMT"
+      },
+      {
+        "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
         "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 12:30:02 GMT"
-      },
-      {
-        "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-        "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 11:00:22 GMT"
-      },
-      {
-        "title": "Spaniards vote in general election with PM Sanchez in tight race",
-        "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 29 Nov 2026 08:04:28 GMT"
+        "date": "Sun, 29 Nov 2026 15:50:48 GMT"
       },
       {
         "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
@@ -86,11 +81,16 @@
         "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
         "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
         "date": "Sun, 29 Nov 2026 00:06:11 GMT"
+      },
+      {
+        "title": "The backlash over 'fake' assistance dogs",
+        "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 29 Nov 2026 00:42:38 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+        "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
         "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
         "date": "Sun, 29 Nov 2026 10:01:50 +0000"
       },
@@ -100,24 +100,9 @@
         "date": "Sun, 29 Nov 2026 10:00:40 +0000"
       },
       {
-        "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
-        "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
-        "date": "Sun, 29 Nov 2026 05:11:02 +0000"
-      },
-      {
-        "title": "A.I. Has Upended Math. Is Physics Next?",
-        "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
-        "date": "Sat, 28 Nov 2026 14:57:48 +0000"
-      },
-      {
-        "title": "How A.I. Is Transforming Mathematics",
-        "link": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
-        "date": "Fri, 27 Nov 2026 11:00:20 +0000"
-      },
-      {
         "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
         "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-        "date": "Sun, 29 Nov 2026 10:30:36 +0000"
+        "date": "Sun, 29 Nov 2026 15:47:28 +0000"
       },
       {
         "title": "On the Trail With Spain’s Prime Minister, as He Tries to Pull Out a Win",
@@ -127,7 +112,22 @@
       {
         "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
         "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-        "date": "Sun, 29 Nov 2026 08:49:35 +0000"
+        "date": "Sun, 29 Nov 2026 08:49:36 +0000"
+      },
+      {
+        "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
+        "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+        "date": "Sun, 29 Nov 2026 15:10:50 +0000"
+      },
+      {
+        "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+        "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
+        "date": "Sun, 29 Nov 2026 16:03:51 +0000"
+      },
+      {
+        "title": "A.I. Has Upended Math. Is Physics Next?",
+        "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+        "date": "Sat, 28 Nov 2026 14:57:48 +0000"
       }
     ],
     "The Guardian": [
@@ -157,6 +157,11 @@
         "date": "2026-11-25 11:28:05"
       },
       {
+        "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+        "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+        "date": "2026-11-29 15:00:12"
+      },
+      {
         "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
         "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
         "date": "2026-11-28 21:47:53"
@@ -165,53 +170,48 @@
         "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
         "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
         "date": "2026-11-28 18:44:41"
-      },
-      {
-        "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-        "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-        "date": "2026-11-28 16:00:44"
       }
     ],
     "Al Jazeera": [
       {
-        "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 12:15:03 +0000"
+        "title": "Canadian FM: We’re entering this new world in a position of strength",
+        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 16:04:53 +0000"
       },
       {
-        "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-        "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 12:05:31 +0000"
+        "title": "Israeli settlers assault Spanish journalist as troops stand by",
+        "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 15:58:52 +0000"
       },
       {
-        "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 11:44:09 +0000"
+        "title": "Why is India’s main opposition party protesting against Meta?",
+        "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 15:45:59 +0000"
       },
       {
-        "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-        "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 11:37:11 +0000"
+        "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 15:33:50 +0000"
       },
       {
-        "title": "Reconstruction: How America rewrote the end of slavery",
-        "link": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 11:26:00 +0000"
+        "title": "Argentina loses bid to stop Falkland oil drilling",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 15:30:13 +0000"
       },
       {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 10:50:38 +0000"
+        "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+        "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 15:13:09 +0000"
       },
       {
-        "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-        "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 10:38:29 +0000"
+        "title": "Spanish far-right leader tells people to ‘vote without fear’",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 14:57:25 +0000"
       },
       {
-        "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
-        "date": "Sun, 29 Nov 2026 10:35:29 +0000"
+        "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
+        "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
+        "date": "Sun, 29 Nov 2026 14:48:38 +0000"
       }
     ],
     "Financial Times": [
@@ -221,14 +221,19 @@
         "date": "Sun, 29 Nov 2026 12:01:40 GMT"
       },
       {
-        "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
-        "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+        "title": "Back when Big Tech was good",
+        "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
         "date": "Sun, 29 Nov 2026 05:00:11 GMT"
       },
       {
-        "title": "The trouble with net migration",
-        "link": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
-        "date": "Sun, 29 Nov 2026 12:00:01 GMT"
+        "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+        "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+        "date": "Sun, 29 Nov 2026 15:52:17 GMT"
+      },
+      {
+        "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
+        "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+        "date": "Sun, 29 Nov 2026 05:00:11 GMT"
       },
       {
         "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand",
@@ -246,61 +251,86 @@
         "date": "Sun, 29 Nov 2026 05:01:08 GMT"
       },
       {
-        "title": "Spain’s far right edges towards power as voters go to the polls",
-        "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
-        "date": "Sun, 29 Nov 2026 05:00:18 GMT"
-      },
-      {
-        "title": "The Russian billionaire with a secret stake in Tether",
-        "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-        "date": "Sat, 28 Nov 2026 17:00:05 GMT"
+        "title": "Switzerland votes to ease strict arms export laws",
+        "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+        "date": "Sun, 29 Nov 2026 14:57:07 GMT"
       }
     ],
     "The Wall Street Journal": [
       {
         "title": "ProQuest:stock quote 1",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223981?accountid=37826",
-        "date": "2026-11-26 08:25:38"
+        "date": "Thu, 26 Nov 2026 08:25:38 GMT"
       },
       {
         "title": "ProQuest:Home Prices Increased In September",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223979?accountid=37826",
-        "date": "2026-11-26 08:25:36"
+        "date": "Thu, 26 Nov 2026 08:25:36 GMT"
       },
       {
         "title": "ProQuest:Abercrombie Lifts Outlook: Comparable sales rOSe 6% at namesake brand and 5% across its Hollister brand",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223977?accountid=37826",
-        "date": "2026-11-26 08:24:57"
+        "date": "Thu, 26 Nov 2026 08:24:57 GMT"
       },
       {
         "title": "ProQuest:Millions of Aides Tend to America's Elderly",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223976?accountid=37826",
-        "date": "2026-11-26 08:24:55"
+        "date": "Thu, 26 Nov 2026 08:24:55 GMT"
       },
       {
         "title": "ProQuest:Anthropic Shares Tumble Below IPO Heights: Tech drawdown resumes after a Oneday break following Nvidia's CEO U-turn",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223975?accountid=37826",
-        "date": "2026-11-26 08:24:55"
+        "date": "Thu, 26 Nov 2026 08:24:55 GMT"
       },
       {
         "title": "ProQuest:Turkeys Dodge Gravy Consequences Again",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223974?accountid=37826",
-        "date": "2026-11-26 08:25:38"
+        "date": "Thu, 26 Nov 2026 08:25:38 GMT"
       },
       {
         "title": "ProQuest:Economists Split Over Risk From AI Bust",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223971?accountid=37826",
-        "date": "2026-11-26 08:24:53"
+        "date": "Thu, 26 Nov 2026 08:24:53 GMT"
       },
       {
         "title": "ProQuest:display ad 90",
         "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3418223968?accountid=37826",
-        "date": "2026-11-26 08:25:36"
+        "date": "Thu, 26 Nov 2026 08:25:36 GMT"
       }
     ],
     "Bloomberg": [],
     "The Economist": [],
     "Wired": [
+      {
+        "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+        "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+        "date": "Sun, 29 Nov 2026 16:12:57 +0000"
+      },
+      {
+        "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+        "link": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
+        "date": "Sun, 29 Nov 2026 14:47:40 +0000"
+      },
+      {
+        "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+        "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+        "date": "Sun, 29 Nov 2026 14:16:10 +0000"
+      },
+      {
+        "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+        "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
+        "date": "Sun, 29 Nov 2026 13:15:04 +0000"
+      },
+      {
+        "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+        "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
+        "date": "Sun, 29 Nov 2026 13:10:28 +0000"
+      },
+      {
+        "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+        "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
+        "date": "Sun, 29 Nov 2026 12:57:08 +0000"
+      },
       {
         "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
         "link": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
@@ -310,81 +340,61 @@
         "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
         "link": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
         "date": "Sun, 29 Nov 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-        "link": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-        "date": "Sun, 29 Nov 2026 11:30:00 +0000"
-      },
-      {
-        "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-        "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
-        "date": "Sun, 29 Nov 2026 11:22:45 +0000"
-      },
-      {
-        "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-        "link": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-        "date": "Sun, 29 Nov 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-        "link": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
-        "date": "Sun, 29 Nov 2026 10:30:00 +0000"
-      },
-      {
-        "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-        "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-        "date": "Sun, 29 Nov 2026 10:25:05 +0000"
-      },
-      {
-        "title": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
-        "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
-        "date": "Sun, 29 Nov 2026 10:04:17 +0000"
       }
     ],
     "The Verge": [
       {
+        "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+        "link": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+        "date": "2026-11-29 16:30:00"
+      },
+      {
+        "title": "Iran reportedly used Starlink in war with US",
+        "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+        "date": "2026-11-29 16:07:29"
+      },
+      {
         "title": "The best Cyber Monday deals you can already shop",
         "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-        "date": "2026-11-29 12:21:28"
+        "date": "2026-11-29 15:14:23"
+      },
+      {
+        "title": "The best Cyber Monday deals on our favorite smart home gear",
+        "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+        "date": "2026-11-29 14:50:36"
+      },
+      {
+        "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+        "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+        "date": "2026-11-29 14:15:00"
+      },
+      {
+        "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+        "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "date": "2026-11-29 14:00:00"
+      },
+      {
+        "title": "The AO3 outage that threw the fanfic world into chaos",
+        "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "date": "2026-11-29 13:00:00"
       },
       {
         "title": "Almost every great Black Friday deal is still available",
         "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
         "date": "2026-11-29 00:29:18"
-      },
-      {
-        "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-        "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-        "date": "2026-11-28 21:15:00"
-      },
-      {
-        "title": "A tech girlie’s Black Friday guide to fabulous nails",
-        "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-        "date": "2026-11-28 20:15:00"
-      },
-      {
-        "title": "People are pissed about Shrek 5’s new look",
-        "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-        "date": "2026-11-28 20:04:57"
-      },
-      {
-        "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-        "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-        "date": "2026-11-28 19:15:00"
-      },
-      {
-        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-        "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "date": "2026-11-28 18:54:58"
-      },
-      {
-        "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-        "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-        "date": "2026-11-28 18:15:00"
       }
     ],
     "TechCrunch": [
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "date": "Sun, 29 Nov 2026 15:36:00 +0000"
+      },
+      {
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "date": "Sun, 29 Nov 2026 15:04:15 +0000"
+      },
       {
         "title": "Iran reportedly used Starlink in military operations against U.S.",
         "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
@@ -414,58 +424,48 @@
         "title": "Nvidia hits pause on chip shipments to Southeast Asia",
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "date": "Thu, 26 Nov 2026 20:03:54 +0000"
-      },
-      {
-        "title": "Is Alice Huang a spy or not?",
-        "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-        "date": "Thu, 26 Nov 2026 20:00:00 +0000"
-      },
-      {
-        "title": "X finally gets parental controls after 20 years",
-        "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-        "date": "Thu, 26 Nov 2026 19:31:50 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "date": "Sun, 29 Nov 2026 10:46:31 +0000"
+        "title": "Millions of Children Are Losing Food Stamps",
+        "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+        "date": "Sun, 29 Nov 2026 16:13:56 +0000"
       },
       {
-        "title": "Domes",
-        "link": "https://www.shelterpub.com/domes",
-        "date": "Sun, 29 Nov 2026 10:27:46 +0000"
+        "title": "A portable SCTP userland stack",
+        "link": "https://github.com/sctplab/usrsctp",
+        "date": "Sun, 29 Nov 2026 15:51:41 +0000"
       },
       {
-        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-        "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-        "date": "Sun, 29 Nov 2026 08:41:43 +0000"
+        "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+        "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+        "date": "Sun, 29 Nov 2026 15:38:02 +0000"
       },
       {
-        "title": "Get a Cable Modem Go to Jail (1999)",
-        "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-        "date": "Sun, 29 Nov 2026 08:37:49 +0000"
+        "title": "Google account banned due to Gemini usage",
+        "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "date": "Sun, 29 Nov 2026 14:01:07 +0000"
       },
       {
-        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-        "link": "https://arxiv.org/abs/2609.37693",
-        "date": "Sun, 29 Nov 2026 06:58:25 +0000"
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "link": "https://pequalnp.com/pnp",
+        "date": "Sun, 29 Nov 2026 13:43:04 +0000"
       },
       {
-        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-        "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-        "date": "Sun, 29 Nov 2026 05:43:28 +0000"
+        "title": "Your family should have a shared two-factor authentication code",
+        "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+        "date": "Sun, 29 Nov 2026 13:02:00 +0000"
       },
       {
-        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-        "link": "https://github.com/petabyt/clanker-rkqemu",
-        "date": "Sun, 29 Nov 2026 04:52:21 +0000"
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "link": "https://github.com/abedegno/borland-reborn",
+        "date": "Sun, 29 Nov 2026 12:51:39 +0000"
       },
       {
-        "title": "Hacker Laws",
-        "link": "https://github.com/dwmkerr/hacker-laws",
-        "date": "Sun, 29 Nov 2026 03:42:13 +0000"
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "link": "https://danilafe.com/blog/verifiable_language/",
+        "date": "Sun, 29 Nov 2026 11:37:24 +0000"
       }
     ],
     "Reddit": [
@@ -480,9 +480,9 @@
         "date": "2026-11-08 19:35:14"
       },
       {
-        "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
-        "link": "https://www.reddit.com/r/worldnews/comments/1y7wpke/iran_used_elon_musks_starlink_to_help_wage/",
-        "date": "2026-11-28 21:11:45"
+        "title": "Poland Ready to Deploy Troops Against Russia in the Baltics Without Waiting for NATO’s Article 5",
+        "link": "https://www.reddit.com/r/worldnews/comments/1y8ee3h/poland_ready_to_deploy_troops_against_russia_in/",
+        "date": "2026-11-29 13:12:42"
       },
       {
         "title": "Ukraine Used Israeli Starlink Alternative to Strike Russia’s Crimean Bridge, WSJ Reports",
@@ -495,19 +495,19 @@
         "date": "2026-11-29 03:38:09"
       },
       {
+        "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+        "link": "https://www.reddit.com/r/worldnews/comments/1y7wpke/iran_used_elon_musks_starlink_to_help_wage/",
+        "date": "2026-11-28 21:11:45"
+      },
+      {
         "title": "Russian forces kill last resident of Kherson Oblast village, local authorities say",
         "link": "https://www.reddit.com/r/worldnews/comments/1y86i4n/russian_forces_kill_last_resident_of_kherson/",
         "date": "2026-11-29 05:17:35"
       },
       {
-        "title": "Ukraine identified the russian war criminals who bombed Komyshuvakha, killing 72 people, some victims were hiding the bomb shelter under a school.",
-        "link": "https://www.reddit.com/r/worldnews/comments/1y866lx/ukraine_identified_the_russian_war_criminals_who/",
-        "date": "2026-11-29 05:00:46"
-      },
-      {
-        "title": "Zelensky Orders Complete Destruction of Crimean Bridge",
-        "link": "https://www.reddit.com/r/worldnews/comments/1y7laoq/zelensky_orders_complete_destruction_of_crimean/",
-        "date": "2026-11-28 12:45:43"
+        "title": "From billionaires to Kremlin loyalists: How Russia is seizing private businesses to fund Ukraine war",
+        "link": "https://www.reddit.com/r/worldnews/comments/1y8bztw/from_billionaires_to_kremlin_loyalists_how_russia/",
+        "date": "2026-11-29 10:53:40"
       }
     ],
     "PCMag": [],
