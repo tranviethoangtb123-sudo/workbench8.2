@@ -1,56 +1,61 @@
 {
-  "updated": "2026-12-03T03:17:13.995Z",
+  "updated": "2026-12-03T09:48:26.323Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
-        "title": "中国11月服务业扩张加快 就业人数七个月来首次下降",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10097340",
-        "date": "Thu, 03 Dec 2026 02:43:20 GMT"
+        "title": "华中师范大学发布“禁犬令”",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10099675",
+        "date": "Thu, 03 Dec 2026 08:25:54 GMT"
       },
       {
-        "title": "柯文哲谈2028蓝白合：若重演新竹县争议 民众党就自行参选",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10097061",
-        "date": "Thu, 03 Dec 2026 02:20:38 GMT"
+        "title": "比亚迪称将加大匈牙利投资规模",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10099492",
+        "date": "Thu, 03 Dec 2026 08:05:24 GMT"
       },
       {
-        "title": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096871",
-        "date": "Thu, 03 Dec 2026 01:46:40 GMT"
+        "title": "中国外交部：金正恩访华取得圆满成功",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10099271",
+        "date": "Thu, 03 Dec 2026 07:41:12 GMT"
       },
       {
-        "title": "DeepSeek公开华为晶片推理数据 国产算力商业化提速",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096796",
-        "date": "Thu, 03 Dec 2026 01:33:42 GMT"
+        "title": "郑丽文叹被切割 赵少康：大家怕选蓝变选红",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10099029",
+        "date": "Thu, 03 Dec 2026 07:18:39 GMT"
       },
       {
-        "title": "中国特种化工集团成立 央企数量增至101家",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096648",
-        "date": "Thu, 03 Dec 2026 00:57:46 GMT"
+        "title": "美议员称为获中国批准收购案 英伟达同意关键技术保留在美境外",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10098979",
+        "date": "Thu, 03 Dec 2026 07:17:30 GMT"
       },
       {
-        "title": "中国留学生涉东京推人致死案 《环球时报》吁日方管束滋事者",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096640",
-        "date": "Thu, 03 Dec 2026 00:55:39 GMT"
+        "title": "柯志恩吁国民党厘清两岸路线：2028再败选恐须打包走人",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10098792",
+        "date": "Thu, 03 Dec 2026 06:46:53 GMT"
       },
       {
-        "title": "金正恩结束北京行程赴天津参观 据报已启程回国",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096540",
-        "date": "Thu, 03 Dec 2026 00:24:01 GMT"
+        "title": "北京交通大学原校长余祖俊主动投案被查",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10098589",
+        "date": "Thu, 03 Dec 2026 06:18:43 GMT"
       },
       {
-        "title": "中国官方出台意见 要求扭转唯分应试导向",
-        "link": "https://www.zaobao.com.sg/news/china/story20261203-10096410",
-        "date": "Wed, 02 Dec 2026 23:34:00 GMT"
+        "title": "报告：深圳仍是港人在大湾区置业首选",
+        "link": "https://www.zaobao.com.sg/news/china/story20261203-10098501",
+        "date": "Thu, 03 Dec 2026 06:06:04 GMT"
       }
     ],
     "Reuters": [],
     "BBC News": [
       {
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 03 Dec 2026 09:38:03 GMT"
+      },
+      {
         "title": "Duke and Duchess of Sussex denied extra police protection",
         "link": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
-        "date": "Wed, 02 Dec 2026 21:58:58 GMT"
+        "date": "Thu, 03 Dec 2026 09:38:37 GMT"
       },
       {
         "title": "Prince Harry's bid for publicly funded security in UK rejected",
@@ -58,34 +63,29 @@
         "date": "Wed, 02 Dec 2026 22:12:36 GMT"
       },
       {
-        "title": "Nursery CCTV pilot to begin next year as part of broader safeguarding reforms",
-        "link": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
-        "date": "Wed, 02 Dec 2026 22:32:59 GMT"
-      },
-      {
-        "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 03 Dec 2026 00:15:42 GMT"
+        "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+        "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 03 Dec 2026 07:01:13 GMT"
       },
       {
         "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
         "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 03 Dec 2026 00:01:15 GMT"
+        "date": "Thu, 03 Dec 2026 07:12:58 GMT"
       },
       {
-        "title": "Decision on Rosebank oil field likely to be pushed into next year",
-        "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-        "date": "Wed, 02 Dec 2026 22:37:03 GMT"
+        "title": "Katie would still be alive if killer had not manipulated courts, family say",
+        "link": "https://www.bbc.co.uk/news/articles/ckj05eerl7nro?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 03 Dec 2026 06:08:05 GMT"
       },
       {
-        "title": "How Sir Michael Caine had the last laugh with his film flops",
-        "link": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
-        "date": "Wed, 02 Dec 2026 17:59:37 GMT"
+        "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+        "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 03 Dec 2026 07:16:28 GMT"
       },
       {
-        "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
-        "link": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 03 Dec 2026 01:49:22 GMT"
+        "title": "Norway ousts Nobel Peace Prize chair in rare move",
+        "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 03 Dec 2026 04:17:36 GMT"
       }
     ],
     "The New York Times": [
@@ -117,20 +117,25 @@
       {
         "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
         "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
-        "date": "Thu, 03 Dec 2026 01:59:41 +0000"
+        "date": "Thu, 03 Dec 2026 05:37:47 +0000"
       },
       {
         "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
         "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-        "date": "Wed, 02 Dec 2026 21:52:33 +0000"
+        "date": "Thu, 03 Dec 2026 09:00:07 +0000"
       },
       {
-        "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
-        "link": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-        "date": "Wed, 02 Dec 2026 18:56:34 +0000"
+        "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+        "link": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+        "date": "Thu, 03 Dec 2026 06:11:57 +0000"
       }
     ],
     "The Guardian": [
+      {
+        "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+        "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+        "date": "2026-12-03 05:00:42"
+      },
       {
         "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
         "link": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
@@ -152,11 +157,6 @@
         "date": "2026-11-30 05:00:30"
       },
       {
-        "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
-        "link": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
-        "date": "2026-11-27 06:00:56"
-      },
-      {
         "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
         "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
         "date": "2026-12-01 17:18:09"
@@ -174,172 +174,172 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
-        "link": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 03:05:08 +0000"
+        "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+        "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 09:21:16 +0000"
       },
       {
-        "title": "BBC launches independent review of its coverage of Israel and Palestine",
-        "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 02:41:59 +0000"
+        "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+        "link": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:49:53 +0000"
       },
       {
-        "title": "Moment missile hits central Kyiv",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 02:24:57 +0000"
+        "title": "Is the US economy too dependent on AI?",
+        "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:33:47 +0000"
       },
       {
-        "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-        "link": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 02:18:48 +0000"
+        "title": "Sheikh Hasina says return to Bangladesh could be delayed",
+        "link": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:31:29 +0000"
       },
       {
-        "title": "US appeals court clears the way for Nidal Hasan’s execution",
-        "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 01:45:39 +0000"
+        "title": "Sudan her focus, claims UAE’s Nusseibeh, as she remains in UN chief race",
+        "link": "https://www.aljazeera.com/features/2026/12/3/lana-nusseibehs-un-bid-puts-sudan-war-and-independence-at-heart-of-un-power?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:29:58 +0000"
       },
       {
-        "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
-        "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 01:30:20 +0000"
+        "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+        "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:23:55 +0000"
       },
       {
-        "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-        "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 00:55:43 +0000"
+        "title": "Spain’s far-right turn is about more than politics",
+        "link": "https://www.aljazeera.com/opinions/2026/12/3/spains-far-right-turn-is-about-more-than-politics?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:18:53 +0000"
       },
       {
-        "title": "Paraguay’s former first lady charged with money laundering",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
-        "date": "Thu, 03 Dec 2026 00:36:27 +0000"
+        "title": "Jailed Lebanese Sunni scholar may soon walk free",
+        "link": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
+        "date": "Thu, 03 Dec 2026 08:09:44 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-        "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-        "date": "Thu, 03 Dec 2026 01:57:24 GMT"
+        "title": "Tech firms and US warn of urgent encryption threat",
+        "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 07:08:11 GMT"
       },
       {
-        "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
-        "link": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 11:17:40 GMT"
+        "title": "The unlikely policemen of Wall Street’s new money machine",
+        "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 05:00:05 GMT"
       },
       {
-        "title": "The six deals that shaped Buffett’s career",
-        "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 07:33:28 GMT"
+        "title": "When politicians are just unlucky",
+        "link": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 05:00:15 GMT"
       },
       {
-        "title": "What remains of Trumpism?",
-        "link": "https://www.ft.com/content/598869c4-7be9-42b0-aee5-51fe05a0c1ee?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 12:52:46 GMT"
+        "title": "Buffett family foundations face $8bn annual giveaway",
+        "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 05:00:14 GMT"
       },
       {
-        "title": "Death of a law firm",
-        "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 05:00:03 GMT"
+        "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+        "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 05:00:14 GMT"
       },
       {
-        "title": "Berkshire Hathaway faces its future without Buffett",
-        "link": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 23:07:51 GMT"
-      },
-      {
-        "title": "Warren Buffett’s unrepeatable success",
-        "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
-        "date": "Wed, 02 Dec 2026 14:38:04 GMT"
+        "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+        "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 03:13:30 GMT"
       },
       {
         "title": "Burnham plans 150 cost-of-living ‘micro policies’",
         "link": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6?syn-25a6b1a6=1",
         "date": "Wed, 02 Dec 2026 21:00:01 GMT"
+      },
+      {
+        "title": "Nearly 300 words for every £1mn raised: Britain’s wordiest tax",
+        "link": "https://www.ft.com/content/c023eb49-9d6c-4d11-b907-fb72c5776770?syn-25a6b1a6=1",
+        "date": "Thu, 03 Dec 2026 05:00:14 GMT"
       }
     ],
     "The Wall Street Journal": [
       {
-        "title": "ProQuest:Who's an 'Accredited Investor'?",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420778002?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:42 GMT"
+        "title": "ProQuest:These Bets Made Him 'The Oracle of Omaha'",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358386?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:43:29 GMT"
       },
       {
-        "title": "ProQuest:Targa Resources in $13.3 Billion Deal for Kinetik",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777988?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:39 GMT"
+        "title": "ProQuest:Drug- Trial Success Boosts Lundbeck Shares",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358385?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:42:31 GMT"
       },
       {
-        "title": "ProQuest:The Super Bowl Champion Seahawks Suddenly Have a Quarterback Problem: After a string of ugly performances by Sam Darnold, should Seattle bench the passer who just led ther to a title?",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777906?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:39 GMT"
+        "title": "ProQuest:display ad 75",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358384?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:42:18 GMT"
       },
       {
-        "title": "ProQuest:Billionaire Oilman Hamm Thrives Under Trump",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777903?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:38 GMT"
+        "title": "ProQuest:Schumer Defeats Challenge To Unseat Him as Leader: New York senator faced effort from Democratic left after party's midterm gains",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358383?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:43:30 GMT"
       },
       {
-        "title": "ProQuest:South Africa's IDC To Buy Stake in ArcelorMittal Unit",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777896?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:41 GMT"
+        "title": "ProQuest:display ad 77",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358381?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:43:33 GMT"
       },
       {
-        "title": "ProQuest:Trump Republicans and the Kingship Problem",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777890?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:38 GMT"
+        "title": "ProQuest:Trump Makes a Play for Central Asia",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358380?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:43:30 GMT"
       },
       {
-        "title": "ProQuest:Build Data Centers, But Think About Climate",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777888?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:41 GMT"
+        "title": "ProQuest:Chips Matter More Than Oil for Dollar, Markets",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358379?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:42:19 GMT"
       },
       {
-        "title": "ProQuest:The Young Need Civics and Less Entitlement",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3420777887?accountid=37826",
-        "date": "Wed, 02 Dec 2026 08:09:38 GMT"
+        "title": "ProQuest:Real Education In the Age of AI",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3422358378?accountid=37826",
+        "date": "Thu, 03 Dec 2026 07:43:29 GMT"
       }
     ],
     "Bloomberg": [],
     "The Economist": [],
     "Wired": [
       {
-        "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-        "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-        "date": "Thu, 03 Dec 2026 00:00:00 +0000"
+        "title": "Bose Promo Code: 40% Off for December 2026",
+        "link": "https://www.wired.com/story/bose-coupon-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
-        "link": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-        "date": "Wed, 02 Dec 2026 22:00:00 +0000"
+        "title": "20% Off Sephora Promo Code | December 2026",
+        "link": "https://www.wired.com/story/sephora-promo-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
-        "link": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/",
-        "date": "Wed, 02 Dec 2026 21:48:35 +0000"
+        "title": "Meta Quest Promo Codes and Coupons for December 2026",
+        "link": "https://www.wired.com/story/meta-quest-promo-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-        "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-        "date": "Wed, 02 Dec 2026 19:38:13 +0000"
+        "title": "B&H Photo Promo Codes and Deals This December 2026",
+        "link": "https://www.wired.com/story/bh-photo-coupon/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
-        "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
-        "date": "Wed, 02 Dec 2026 19:33:33 +0000"
+        "title": "SteelSeries Coupon Codes: 15% Off in December 2026",
+        "link": "https://www.wired.com/story/steelseries-coupon-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
-        "link": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
-        "date": "Wed, 02 Dec 2026 17:52:13 +0000"
+        "title": "20% Off Samsung Promo Code | December 2026",
+        "link": "https://www.wired.com/story/samsung-promo-codes/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
-        "link": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
-        "date": "Wed, 02 Dec 2026 17:00:00 +0000"
+        "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+        "link": "https://www.wired.com/story/sony-promo-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       },
       {
-        "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-        "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-        "date": "Wed, 02 Dec 2026 16:53:30 +0000"
+        "title": "Hostinger Promo Code: 85% Off for December 2026",
+        "link": "https://www.wired.com/story/hostinger-coupon-code/",
+        "date": "Thu, 03 Dec 2026 06:00:00 +0000"
       }
     ],
     "The Verge": [
@@ -386,6 +386,11 @@
     ],
     "TechCrunch": [
       {
+        "title": "Tiger Global in talks to back India&#8217;s BharatPe at a steep valuation cut",
+        "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        "date": "Thu, 03 Dec 2026 05:00:00 +0000"
+      },
+      {
         "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
         "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
         "date": "Thu, 03 Dec 2026 02:10:36 +0000"
@@ -419,60 +424,55 @@
         "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
         "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
         "date": "Wed, 02 Dec 2026 20:46:53 +0000"
-      },
-      {
-        "title": "Flock to lay off 28% of its staff",
-        "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-        "date": "Wed, 02 Dec 2026 19:39:10 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "After a year of tinkering, my factory is finally running smoothly",
-        "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-        "date": "Wed, 02 Dec 2026 21:52:43 +0000"
+        "title": "Task Force Realizing AI's Promise for All Americans",
+        "link": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+        "date": "Thu, 03 Dec 2026 08:58:41 +0000"
       },
       {
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "date": "Wed, 02 Dec 2026 21:26:00 +0000"
+        "title": "Anatomy of an AI Kill Chain",
+        "link": "https://ai-killchain.airwars.org",
+        "date": "Thu, 03 Dec 2026 08:18:38 +0000"
       },
       {
-        "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-        "link": "https://guitarist.tools",
-        "date": "Wed, 02 Dec 2026 20:40:38 +0000"
+        "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+        "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+        "date": "Thu, 03 Dec 2026 08:07:51 +0000"
       },
       {
-        "title": "Anthropic and OpenAI should release their secret internal models",
-        "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "date": "Wed, 02 Dec 2026 20:28:54 +0000"
+        "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+        "link": "https://jiga.io/about-us/",
+        "date": "Thu, 03 Dec 2026 07:00:05 +0000"
       },
       {
-        "title": "OpenSSH Post-Quantum Cryptography",
-        "link": "https://www.openssh.org/pq.html",
-        "date": "Wed, 02 Dec 2026 19:42:32 +0000"
+        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "link": "https://github.com/dellarb/registreasy",
+        "date": "Thu, 03 Dec 2026 04:53:34 +0000"
       },
       {
-        "title": "What to Make of the NSA Advisory",
-        "link": "https://words.filippo.io/nsa-advisory/",
-        "date": "Wed, 02 Dec 2026 19:24:41 +0000"
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "date": "Thu, 03 Dec 2026 03:58:00 +0000"
       },
       {
-        "title": "Truss: A programming language optimized for agent-written software",
-        "link": "https://github.com/finiteloop/truss",
-        "date": "Wed, 02 Dec 2026 18:51:35 +0000"
+        "title": "Agent harnesses need their eBPF",
+        "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "date": "Thu, 03 Dec 2026 03:55:54 +0000"
       },
       {
-        "title": "NPM crossed 1T monthly downloads in September",
-        "link": "https://jonchurch.com/npm-global-trend/",
-        "date": "Wed, 02 Dec 2026 18:45:29 +0000"
+        "title": "Why the NSA Wants You to Hurry",
+        "link": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+        "date": "Thu, 03 Dec 2026 01:07:42 +0000"
       }
     ],
     "Reddit": [
       {
-        "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1743, Part 1 (Thread #1890)",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yaolnb/rworldnews_live_thread_russian_invasion_of/",
-        "date": "2026-12-02 04:02:58"
+        "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1744, Part 1 (Thread #1891)",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ybk6iv/rworldnews_live_thread_russian_invasion_of/",
+        "date": "2026-12-03 04:03:19"
       },
       {
         "title": "/r/WorldNews Discussion Thread: US and Israel launch attack on Iran; Iran retaliates (Thread #23)",
@@ -480,14 +480,19 @@
         "date": "2026-11-08 19:35:14"
       },
       {
+        "title": "Russia is helping Iran build ICBMs that could reach Europe and the U.S.",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yb8x3i/russia_is_helping_iran_build_icbms_that_could/",
+        "date": "2026-12-02 19:59:19"
+      },
+      {
         "title": "Last Tanker With Russian Diesel Turns Away From US Coast—Leaving Fuel Deal With Zero Deliveries",
         "link": "https://www.reddit.com/r/worldnews/comments/1yaxc4o/last_tanker_with_russian_diesel_turns_away_from/",
         "date": "2026-12-02 12:28:26"
       },
       {
-        "title": "Russia ‘Losing on the Front Lines,’ Taking War Into Ukrainian Cities, NATO Says",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yb0x18/russia_losing_on_the_front_lines_taking_war_into/",
-        "date": "2026-12-02 15:05:24"
+        "title": "60 Patriot Missiles for Ukraine Still Await Hegseth’s Approval as Russia Intensifies Attacks",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ybic7f/60_patriot_missiles_for_ukraine_still_await/",
+        "date": "2026-12-03 02:34:21"
       },
       {
         "title": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
@@ -495,19 +500,14 @@
         "date": "2026-12-02 10:39:52"
       },
       {
-        "title": "Russia is helping Iran build ICBMs that could reach Europe and the U.S.",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yb8x3i/russia_is_helping_iran_build_icbms_that_could/",
-        "date": "2026-12-02 19:59:19"
-      },
-      {
-        "title": "Ukraine Goes After Russia’s Bomb-Carrying Warplanes—10 Destroyed in a Month, Zelenskyy Says",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yb0vbp/ukraine_goes_after_russias_bombcarrying/",
-        "date": "2026-12-02 15:03:24"
-      },
-      {
         "title": "Rubio backs Poland's right to down Russian missiles over Ukraine if coordinated with Kyiv",
         "link": "https://www.reddit.com/r/worldnews/comments/1yb3l3o/rubio_backs_polands_right_to_down_russian/",
         "date": "2026-12-02 16:45:21"
+      },
+      {
+        "title": "Russia Says It Won’t Pay Ukraine in War Reparations—Despite EU Loan Plans",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yayq6t/russia_says_it_wont_pay_ukraine_in_war/",
+        "date": "2026-12-02 13:35:41"
       }
     ],
     "PCMag": [],
