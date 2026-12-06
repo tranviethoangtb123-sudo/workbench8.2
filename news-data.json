@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-05T16:48:26.203Z",
+  "updated": "2026-12-06T03:36:57.126Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111363",
+        "date": "Sun, 06 Dec 2026 02:19:00 GMT"
+      },
+      {
+        "title": "福建高速隧道火灾致26死 省委书记要求彻查安全隐患",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111770",
+        "date": "Sun, 06 Dec 2026 02:18:09 GMT"
+      },
+      {
+        "title": "中国央行副行长：进一步扩大内需 大力提振消费",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111422",
+        "date": "Sun, 06 Dec 2026 01:32:00 GMT"
+      },
+      {
+        "title": "何立峰：中国愿与法国加强经济财金领域交流合作",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111442",
+        "date": "Sun, 06 Dec 2026 00:28:00 GMT"
+      },
+      {
+        "title": "美太平洋司令部司令：中国武器测试揭开太空战面纱",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111385",
+        "date": "Sat, 05 Dec 2026 23:33:54 GMT"
+      },
+      {
+        "title": "中国特稿：基层社会治理的中国式调解：凡事“有得谈”",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10089865",
+        "date": "Sat, 05 Dec 2026 21:00:00 GMT"
+      },
       {
         "title": "河南封丘一医院暗藏代孕手术室 涉案人员被采取刑事强制措施",
         "link": "https://www.zaobao.com.sg/news/china/story20261205-10110799",
@@ -13,121 +43,91 @@
         "title": "法媒称中国驻法使馆人员“与间谍人员联系” 中国驳斥“恶意诽谤”",
         "link": "https://www.zaobao.com.sg/news/china/story20261205-10110703",
         "date": "Sat, 05 Dec 2026 13:19:17 GMT"
-      },
-      {
-        "title": "中国指菲海警干扰中国科考船海洋调查作业",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110717",
-        "date": "Sat, 05 Dec 2026 12:59:34 GMT"
-      },
-      {
-        "title": "全球运营时速最快 中国新型CR450动车组完成设计定型",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110220",
-        "date": "Sat, 05 Dec 2026 12:58:22 GMT"
-      },
-      {
-        "title": "货车起火产生大量浓烟 福建沈海高速隧道事故26人遇难",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110094",
-        "date": "Sat, 05 Dec 2026 12:51:49 GMT"
-      },
-      {
-        "title": "055型导弹驱逐舰亮相中国航展 首次向公众开放",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110481",
-        "date": "Sat, 05 Dec 2026 12:51:44 GMT"
-      },
-      {
-        "title": "王沪宁胡春华出席纪念杨汝岱诞辰100周年座谈会",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110657",
-        "date": "Sat, 05 Dec 2026 12:48:30 GMT"
-      },
-      {
-        "title": "福建隧道火灾已致26死 官方称“中央领导做出具体部署”",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110511",
-        "date": "Sat, 05 Dec 2026 11:38:12 GMT"
       }
     ],
     "Reuters": [],
     "BBC News": [
       {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 12:57:42 GMT"
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 05 Dec 2026 21:48:29 GMT"
       },
       {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 10:59:40 GMT"
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 02:39:16 GMT"
       },
       {
-        "title": "Man Utd game goes ahead after fan protest blocked team bus",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 16:38:39 GMT"
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 01:04:36 GMT"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 08:53:14 GMT"
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 03:04:45 GMT"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 15:39:33 GMT"
+        "title": "Watch: What we know about attack on Pakistan mine",
+        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 05 Dec 2026 22:59:01 GMT"
       },
       {
-        "title": "After the Burnham bounce, is this week the government's first wobble?",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 13:30:12 GMT"
+        "title": "Two men die in Channel crossing after girl's death",
+        "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 05 Dec 2026 18:59:11 GMT"
       },
       {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 08:54:40 GMT"
+        "title": "I let an AI agent organise my life and it became weirdly protective of me",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 00:28:18 GMT"
       },
       {
-        "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-        "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 01:00:02 GMT"
+        "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
+        "link": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 01:23:24 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-        "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-        "date": "Sat, 05 Dec 2026 13:08:28 +0000"
+        "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+        "date": "Sun, 06 Dec 2026 00:31:13 +0000"
       },
       {
-        "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-        "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-        "date": "Sat, 05 Dec 2026 08:22:37 +0000"
+        "title": "The Firing Squad Execution of the Fort Hood Killer",
+        "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+        "date": "Sun, 06 Dec 2026 01:00:05 +0000"
       },
       {
-        "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-        "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-        "date": "Sat, 05 Dec 2026 05:01:08 +0000"
+        "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+        "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+        "date": "Sun, 06 Dec 2026 02:32:44 +0000"
       },
       {
-        "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-        "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-        "date": "Sat, 05 Dec 2026 09:55:43 +0000"
+        "title": "The Americans Who Are Giving Up on Polarized Politics",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+        "date": "Sat, 05 Dec 2026 10:00:56 +0000"
       },
       {
-        "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-        "date": "Sat, 05 Dec 2026 15:10:04 +0000"
+        "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+        "date": "Sat, 05 Dec 2026 10:02:09 +0000"
       },
       {
-        "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-        "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-        "date": "Sat, 05 Dec 2026 14:44:00 +0000"
+        "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+        "date": "Sat, 05 Dec 2026 10:01:59 +0000"
       },
       {
-        "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
-        "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
-        "date": "Sat, 05 Dec 2026 03:29:47 +0000"
+        "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+        "date": "Sun, 06 Dec 2026 00:56:38 +0000"
       },
       {
-        "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-        "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-        "date": "Sat, 05 Dec 2026 14:20:29 +0000"
+        "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+        "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+        "date": "Sun, 06 Dec 2026 00:43:39 +0000"
       }
     ],
     "The Guardian": [
@@ -174,71 +174,61 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 16:35:31 +0000"
+        "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 02:51:02 +0000"
       },
       {
-        "title": "ICE officers shoot and critically injure Texas man",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 16:22:01 +0000"
+        "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+        "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 02:28:16 +0000"
       },
       {
-        "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 15:33:49 +0000"
+        "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 02:19:56 +0000"
       },
       {
-        "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-        "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 15:20:01 +0000"
+        "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+        "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 02:02:16 +0000"
       },
       {
-        "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-        "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 15:19:25 +0000"
+        "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 02:00:38 +0000"
       },
       {
-        "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-        "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 15:01:59 +0000"
+        "title": "France to slash Russian tourist visas by half in 2027",
+        "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 01:31:54 +0000"
       },
       {
-        "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-        "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 14:54:31 +0000"
+        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+        "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 01:04:55 +0000"
       },
       {
-        "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-        "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-        "date": "Sat, 05 Dec 2026 14:15:48 +0000"
+        "title": "Cars swept away as floods devastate Portugal’s Azores",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 00:21:19 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-        "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-        "date": "Fri, 04 Dec 2026 23:08:10 GMT"
-      },
-      {
-        "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-        "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 04:18:42 GMT"
-      },
-      {
-        "title": "Nvidia filing delay raises new questions for chip group",
-        "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 02:50:21 GMT"
-      },
-      {
-        "title": "Warren Buffett and the triumph of the casino",
-        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-        "date": "Sat, 05 Dec 2026 05:00:56 GMT"
+        "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+        "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+        "date": "Sat, 05 Dec 2026 19:33:59 GMT"
       },
       {
         "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
         "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
         "date": "Sat, 05 Dec 2026 12:00:09 GMT"
+      },
+      {
+        "title": "Warren Buffett and the triumph of the casino",
+        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+        "date": "Sat, 05 Dec 2026 05:00:56 GMT"
       },
       {
         "title": "Suffer more to savour more",
@@ -251,9 +241,19 @@
         "date": "Sat, 05 Dec 2026 09:50:43 GMT"
       },
       {
-        "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-        "link": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-        "date": "Fri, 04 Dec 2026 17:04:25 GMT"
+        "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+        "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+        "date": "Sat, 05 Dec 2026 04:18:42 GMT"
+      },
+      {
+        "title": "Fans delay Manchester United match by blocking team in at training ground",
+        "link": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
+        "date": "Sat, 05 Dec 2026 20:06:53 GMT"
+      },
+      {
+        "title": "UK pharma bill set to fall despite deal with Trump to spend more",
+        "link": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+        "date": "Sat, 05 Dec 2026 05:01:15 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -344,6 +344,26 @@
     ],
     "The Verge": [
       {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "date": "2026-12-05 22:46:47"
+      },
+      {
+        "title": "Yo, one of the most pointless apps ever, is back",
+        "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+        "date": "2026-12-05 20:55:57"
+      },
+      {
+        "title": "Fortnite launches its ‘next era’ with a new way to play",
+        "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+        "date": "2026-12-05 20:33:04"
+      },
+      {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "date": "2026-12-05 19:49:32"
+      },
+      {
         "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
         "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
         "date": "2026-12-05 16:00:00"
@@ -362,29 +382,24 @@
         "title": "Solitaire is having a moment",
         "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
         "date": "2026-12-05 13:00:00"
-      },
-      {
-        "title": "A great new app for saving almost anything",
-        "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-        "date": "2026-12-05 13:00:00"
-      },
-      {
-        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "date": "2026-12-04 23:32:35"
-      },
-      {
-        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-        "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-        "date": "2026-12-04 22:57:28"
-      },
-      {
-        "title": "Drugs aren’t good for everyone",
-        "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-        "date": "2026-12-04 22:57:14"
       }
     ],
     "TechCrunch": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "date": "Sat, 05 Dec 2026 20:22:40 +0000"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "date": "Sat, 05 Dec 2026 18:51:03 +0000"
+      },
+      {
+        "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+        "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+        "date": "Sat, 05 Dec 2026 17:00:00 +0000"
+      },
       {
         "title": "Jensen Huang does not recall",
         "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
@@ -409,63 +424,48 @@
         "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
         "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
         "date": "Sat, 05 Dec 2026 00:14:47 +0000"
-      },
-      {
-        "title": "Yo is back to remind us of a time when the internet was fun",
-        "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-        "date": "Fri, 04 Dec 2026 22:22:13 +0000"
-      },
-      {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "date": "Fri, 04 Dec 2026 22:07:35 +0000"
-      },
-      {
-        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-        "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-        "date": "Fri, 04 Dec 2026 21:02:42 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-        "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
-        "date": "Sat, 05 Dec 2026 15:44:25 +0000"
+        "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+        "link": "https://d20bench.com/",
+        "date": "2026-12-05 21:38:56"
       },
       {
-        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-        "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-        "date": "Sat, 05 Dec 2026 15:34:07 +0000"
+        "title": "RSS Still Works",
+        "link": "https://toolbox.rss.here.now/",
+        "date": "2026-12-05 21:37:19"
       },
       {
-        "title": "Nepotism at Anthropic",
-        "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-        "date": "Sat, 05 Dec 2026 15:16:06 +0000"
+        "title": "Royal Society Publishing Photography Competition Finalists 2026",
+        "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+        "date": "2026-12-05 21:37:08"
       },
       {
-        "title": "Pond – A Linux Operating System",
-        "link": "https://www.butterfly.so/pond",
-        "date": "Sat, 05 Dec 2026 15:08:20 +0000"
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "link": "https://www.openbridge.no/",
+        "date": "2026-12-05 21:31:51"
       },
       {
-        "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-        "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-        "date": "Sat, 05 Dec 2026 14:34:08 +0000"
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "date": "2026-12-05 21:20:56"
       },
       {
-        "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-        "link": "https://rlvrbook.com/",
-        "date": "Sat, 05 Dec 2026 14:18:04 +0000"
+        "title": "I'm Archiving the GTK Bindings",
+        "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+        "date": "2026-12-05 21:14:57"
       },
       {
-        "title": "Claude refuses to share information on Dario Amodei's wife",
-        "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-        "date": "Sat, 05 Dec 2026 14:04:26 +0000"
+        "title": "Science Fiction for People Who Hate Science Fiction",
+        "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+        "date": "2026-12-05 21:10:19"
       },
       {
-        "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-        "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-        "date": "Sat, 05 Dec 2026 14:00:02 +0000"
+        "title": "Cryptography rumors are getting more specific",
+        "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "date": "2026-12-05 20:59:58"
       }
     ],
     "Reddit": [
@@ -480,14 +480,14 @@
         "date": "2026-11-08 19:35:14"
       },
       {
+        "title": "Russia Starts Sending Military Summonses to Female Computer Science Graduates",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ydo14p/russia_starts_sending_military_summonses_to/",
+        "date": "2026-12-05 18:03:05"
+      },
+      {
         "title": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
         "link": "https://www.reddit.com/r/worldnews/comments/1ydeuyj/hegseth_is_behind_delays_in_sending_critical/",
         "date": "2026-12-05 10:37:51"
-      },
-      {
-        "title": "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydgw1f/russia_targets_christmas_tree_gathering_in/",
-        "date": "2026-12-05 12:40:44"
       },
       {
         "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
@@ -495,9 +495,9 @@
         "date": "2026-12-05 15:10:06"
       },
       {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydiln4/mi6_chief_accuses_russia_of_sabotage/",
-        "date": "2026-12-05 14:07:25"
+        "title": "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ydgw1f/russia_targets_christmas_tree_gathering_in/",
+        "date": "2026-12-05 12:40:44"
       },
       {
         "title": "US invites Russia to G20 summit while Ukraine off guest list, reports say",
@@ -505,13 +505,18 @@
         "date": "2026-12-05 14:41:57"
       },
       {
-        "title": "Chained monkeys filmed picking coconuts prompts calls for Thai canned milk ban",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yd73hz/chained_monkeys_filmed_picking_coconuts_prompts/",
-        "date": "2026-12-05 03:05:42"
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ydiln4/mi6_chief_accuses_russia_of_sabotage/",
+        "date": "2026-12-05 14:07:25"
       }
     ],
     "PCMag": [],
     "CNET": [
+      {
+        "title": "GameStop’s Vault Sale of Game Informer Memorabilia Provokes Criticism Across Games Industry",
+        "link": "https://www.cnet.com/tech/gaming/gamestop-vault-ebay-listing/",
+        "date": "2026-12-05 17:31:32"
+      },
       {
         "title": "These New AI Earbuds Are Able to Record Any Conversation You Have",
         "link": "https://www.cnet.com/tech/mobile/nothing-ear-note-ai-earbuds/",
@@ -546,11 +551,6 @@
         "title": "Live Now! The iPhone Duo’s Hinge Endures 868K Folds in Our Machine — and Counting",
         "link": "https://www.cnet.com/tech/mobile/watch-us-fold-the-iphone-duo-thousands-of-times-on-our-weeks-long-livestream/",
         "date": "2026-10-26 17:00:15"
-      },
-      {
-        "title": "Could Meta Muse Revive the Facebook Phone?",
-        "link": "https://www.cnet.com/tech/services-and-software/meta-muse-ai-hardware-facebook-phone/",
-        "date": "2026-12-04 18:19:07"
       }
     ],
     "AP": [],
