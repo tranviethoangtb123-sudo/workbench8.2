@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-06T12:43:58.338Z",
+  "updated": "2026-12-06T16:47:52.599Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "受中日关系恶化影响 北京日校学生人数较高峰减七成",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10114135",
+        "date": "Sun, 06 Dec 2026 14:15:27 GMT"
+      },
+      {
+        "title": "中国海上风电装机容量占全球比重逾半",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10113979",
+        "date": "Sun, 06 Dec 2026 12:56:58 GMT"
+      },
       {
         "title": "特稿：中国年轻人搞抽象 大水理论薄肌理论“百家争鸣”",
         "link": "https://www.zaobao.com.sg/news/china/story20261206-9995611",
@@ -33,16 +43,6 @@
         "title": "中国公安部网安局：逾六成受检企业AI训练数据存在合规问题",
         "link": "https://www.zaobao.com.sg/news/china/story20261206-10113079",
         "date": "Sun, 06 Dec 2026 08:23:53 GMT"
-      },
-      {
-        "title": "粤港澳共享充电宝可通借通还",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111372",
-        "date": "Sun, 06 Dec 2026 08:14:00 GMT"
-      },
-      {
-        "title": "中国多地出台新政 加速布局高阶自动驾驶",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10112014",
-        "date": "Sun, 06 Dec 2026 07:32:00 GMT"
       }
     ],
     "Reuters": [],
@@ -50,27 +50,27 @@
       {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
         "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 11:11:29 GMT"
+        "date": "Sun, 06 Dec 2026 15:00:43 GMT"
       },
       {
         "title": "Business secretary warns against laws to slow AI development",
         "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 11:56:35 GMT"
+        "date": "Sun, 06 Dec 2026 14:43:37 GMT"
       },
       {
-        "title": "Two British men freed after 18 years in Dubai prison",
-        "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 11:04:08 GMT"
+        "title": "Police probe part of Lucy Letby investigation",
+        "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 14:06:13 GMT"
       },
       {
-        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 10:51:18 GMT"
+        "title": "Two men arrested after girl dies crossing Channel",
+        "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 13:48:30 GMT"
       },
       {
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 21:48:29 GMT"
+        "title": "One year on from Bondi Beach shooting, Australia remembers",
+        "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 13:04:25 GMT"
       },
       {
         "title": "I let an AI agent organise my life and it became weirdly protective of me",
@@ -78,21 +78,21 @@
         "date": "Sun, 06 Dec 2026 00:28:18 GMT"
       },
       {
-        "title": "King and Queen reveal 2026 Christmas card",
-        "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 22:03:43 GMT"
+        "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
+        "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 00:19:34 GMT"
       },
       {
-        "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-        "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 06:08:17 GMT"
+        "title": "The games that made 2026 and the ones you might have missed",
+        "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 10:17:43 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+        "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
         "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-        "date": "Sun, 06 Dec 2026 11:56:57 +0000"
+        "date": "Sun, 06 Dec 2026 16:17:57 +0000"
       },
       {
         "title": "A Timeline of Chuck Schumer’s Long Political Career",
@@ -110,19 +110,19 @@
         "date": "Sun, 06 Dec 2026 01:00:05 +0000"
       },
       {
-        "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+        "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
         "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-        "date": "Sun, 06 Dec 2026 11:02:48 +0000"
+        "date": "Sun, 06 Dec 2026 15:05:08 +0000"
       },
       {
         "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
         "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-        "date": "Sun, 06 Dec 2026 10:00:19 +0000"
+        "date": "Sun, 06 Dec 2026 14:39:40 +0000"
       },
       {
         "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
         "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-        "date": "Sun, 06 Dec 2026 10:02:14 +0000"
+        "date": "Sun, 06 Dec 2026 16:41:44 +0000"
       },
       {
         "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
@@ -174,56 +174,51 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-        "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 12:19:57 +0000"
+        "title": "Jerusalem Daily: Eisenkot poised to announce government",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 16:06:46 +0000"
       },
       {
-        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 11:50:04 +0000"
+        "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 15:49:09 +0000"
       },
       {
-        "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-        "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 11:33:05 +0000"
+        "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 15:39:18 +0000"
       },
       {
-        "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-        "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 10:52:20 +0000"
+        "title": "Australians honour Bondi victims one year since mass shooting",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/australians-honour-bondi-victims-one-year-since-mass-shooting?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 15:22:04 +0000"
       },
       {
-        "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-        "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 10:30:54 +0000"
+        "title": "Mugabe’s Secret Genocide | True Crime Reports",
+        "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 14:53:49 +0000"
       },
       {
-        "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-        "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 10:25:33 +0000"
+        "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 14:35:05 +0000"
       },
       {
-        "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 10:23:58 +0000"
+        "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
+        "link": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 14:22:41 +0000"
       },
       {
-        "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 09:54:37 +0000"
+        "title": "UK protesters demand more AI oversight",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 14:12:52 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
-        "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 11:12:24 GMT"
-      },
-      {
-        "title": "The concert that pitted a hardline cleric against Iran’s president",
-        "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 05:00:06 GMT"
+        "title": "Man City leaders castigated in full misconduct ruling",
+        "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 16:14:33 GMT"
       },
       {
         "title": "The struggle for the City of London’s soul",
@@ -236,24 +231,29 @@
         "date": "Sun, 06 Dec 2026 05:00:15 GMT"
       },
       {
-        "title": "A Wall Street flame-thrower learns the art of diplomacy",
-        "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 11:00:07 GMT"
+        "title": "America must not turn its chip controls on allies",
+        "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+        "date": "Sun, 06 Dec 2026 16:00:08 GMT"
       },
       {
-        "title": "Wall Street prepares to pull an all-nighter on stock trading",
-        "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 05:00:15 GMT"
+        "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+        "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 11:12:24 GMT"
       },
       {
-        "title": "The mighty dollar is back",
-        "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 05:00:07 GMT"
+        "title": "The concert that pitted a hardline cleric against Iran’s president",
+        "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:06 GMT"
       },
       {
-        "title": "BCG ties promotions to Saudi relocation for Dubai staff",
-        "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
-        "date": "Sun, 06 Dec 2026 05:00:07 GMT"
+        "title": "StanChart suffers digital outage while upgrading security systems",
+        "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 15:39:40 GMT"
+      },
+      {
+        "title": "UK business secretary rejects calls to regulate frontier AI models",
+        "link": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 13:50:04 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -344,6 +344,21 @@
     ],
     "The Verge": [
       {
+        "title": "YouTube is demonetizing AI music",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "date": "2026-12-06 16:21:15"
+      },
+      {
+        "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+        "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+        "date": "2026-12-06 14:00:00"
+      },
+      {
+        "title": "There are too many yearly app recaps",
+        "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+        "date": "2026-12-06 13:00:00"
+      },
+      {
         "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
         "date": "2026-12-05 22:46:47"
@@ -367,24 +382,19 @@
         "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
         "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
         "date": "2026-12-05 16:00:00"
-      },
-      {
-        "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-        "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-        "date": "2026-12-05 15:58:00"
-      },
-      {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "date": "2026-12-05 15:00:00"
-      },
-      {
-        "title": "Solitaire is having a moment",
-        "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-        "date": "2026-12-05 13:00:00"
       }
     ],
     "TechCrunch": [
+      {
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "date": "Sun, 06 Dec 2026 16:32:36 +0000"
+      },
+      {
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "date": "Sun, 06 Dec 2026 16:00:00 +0000"
+      },
       {
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
         "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -414,58 +424,48 @@
         "title": "8 more iPhone Duo apps that put its foldable screen to good use",
         "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
         "date": "Sat, 05 Dec 2026 15:18:36 +0000"
-      },
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "date": "Sat, 05 Dec 2026 01:29:08 +0000"
-      },
-      {
-        "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "date": "Sat, 05 Dec 2026 00:14:47 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Minisign 2 Is Here",
-        "link": "https://00f.net/2026/12/04/minisign2/",
-        "date": "2026-12-06 06:49:14"
+        "title": "Cracking the cryptogram in a Zürich law firm's window",
+        "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+        "date": "Sun, 06 Dec 2026 16:20:37 +0000"
       },
       {
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "date": "2026-12-06 05:37:18"
+        "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+        "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "date": "Sun, 06 Dec 2026 16:04:41 +0000"
       },
       {
-        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-        "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-        "date": "2026-12-06 05:32:56"
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "date": "Sun, 06 Dec 2026 14:46:23 +0000"
       },
       {
-        "title": "Pioneer Head Unit Animations",
-        "link": "https://github.com/youxufkhan/carozerra",
-        "date": "2026-12-06 05:08:43"
+        "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+        "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+        "date": "Sun, 06 Dec 2026 14:28:54 +0000"
       },
       {
-        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "date": "2026-12-06 04:03:56"
+        "title": "LLM UI Smells and How to Avoid Them",
+        "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "date": "Sun, 06 Dec 2026 13:36:11 +0000"
       },
       {
-        "title": "Time to Replace the Managers with AI?",
-        "link": "https://openexecutive.ai/",
-        "date": "2026-12-06 03:58:28"
+        "title": "An Antikythera Field Trip",
+        "link": "https://analogue.press/p/an-antikythera-field-trip",
+        "date": "Sun, 06 Dec 2026 12:57:20 +0000"
       },
       {
-        "title": "Practical Quantum Safe Bitcoin",
-        "link": "https://github.com/EspressoSystems/PQSB",
-        "date": "2026-12-06 03:01:19"
+        "title": "Local models are good enough now",
+        "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "date": "Sun, 06 Dec 2026 12:32:50 +0000"
       },
       {
-        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "date": "2026-12-06 02:30:00"
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "date": "Sun, 06 Dec 2026 07:53:47 +0000"
       }
     ],
     "Reddit": [
@@ -480,19 +480,19 @@
         "date": "2026-11-08 19:35:14"
       },
       {
-        "title": "Russia Starts Sending Military Summonses to Female Computer Science Graduates",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydo14p/russia_starts_sending_military_summonses_to/",
-        "date": "2026-12-05 18:03:05"
+        "title": "Zelenskyy confirms US has not invited him to G20 summit",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ye732t/zelenskyy_confirms_us_has_not_invited_him_to_g20/",
+        "date": "2026-12-06 10:32:05"
       },
       {
-        "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydk0tm/moscow_will_never_accept_ukrainian_nato/",
-        "date": "2026-12-05 15:10:06"
+        "title": "Russia Demands US and NATO Withdraw Troops From Central and Eastern Europe",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yeasrm/russia_demands_us_and_nato_withdraw_troops_from/",
+        "date": "2026-12-06 14:02:47"
       },
       {
-        "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydwkop/france_to_halve_number_of_tourist_visas_to/",
-        "date": "2026-12-06 00:30:54"
+        "title": "EU announces 1.8 billion euros to shield Ukraine's skies with SAMP/T missiles",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ye91bm/eu_announces_18_billion_euros_to_shield_ukraines/",
+        "date": "2026-12-06 12:32:15"
       },
       {
         "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say",
@@ -500,18 +500,23 @@
         "date": "2026-12-06 09:43:30"
       },
       {
-        "title": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydeuyj/hegseth_is_behind_delays_in_sending_critical/",
-        "date": "2026-12-05 10:37:51"
+        "title": "Sweden Sends Nearly 245 Tons of Equipment to Protect Ukraine’s Energy Infrastructure From Russian Attacks",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yeaof2/sweden_sends_nearly_245_tons_of_equipment_to/",
+        "date": "2026-12-06 13:57:25"
       },
       {
-        "title": "US invites Russia to G20 summit while Ukraine off guest list, reports say",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydjd4b/us_invites_russia_to_g20_summit_while_ukraine_off/",
-        "date": "2026-12-05 14:41:57"
+        "title": "US intelligence expects Putin to resist Ukraine peace talks until spring 2027",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ye94y7/us_intelligence_expects_putin_to_resist_ukraine/",
+        "date": "2026-12-06 12:38:07"
       }
     ],
     "PCMag": [],
     "CNET": [
+      {
+        "title": "Your Phone’s Wallpaper Could Be Draining Its Battery. Here’s the Fix",
+        "link": "https://www.cnet.com/tech/mobile/phone-battery-life-wallpaper-dark/",
+        "date": "2026-07-15 20:00:35"
+      },
       {
         "title": "13 Coffee Roasters Share Tips for Better Home Brewing",
         "link": "https://www.cnet.com/home/kitchen-and-household/coffee-brewing-at-home-tips-from-roasters/",
@@ -546,11 +551,6 @@
         "title": "How to Tip Your Amazon Delivery Driver $5 for Free",
         "link": "https://www.cnet.com/tech/tip-amazon-driver-free-thank-my-driver/",
         "date": "2026-12-04 21:26:00"
-      },
-      {
-        "title": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
-        "link": "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
-        "date": "2026-12-04 19:42:34"
       }
     ],
     "AP": [],
