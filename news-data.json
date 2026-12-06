@@ -1,81 +1,76 @@
 {
-  "updated": "2026-12-06T03:36:57.126Z",
+  "updated": "2026-12-06T12:43:58.338Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
-        "title": "也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111363",
-        "date": "Sun, 06 Dec 2026 02:19:00 GMT"
+        "title": "特稿：中国年轻人搞抽象 大水理论薄肌理论“百家争鸣”",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-9995611",
+        "date": "Sun, 06 Dec 2026 11:00:56 GMT"
       },
       {
-        "title": "福建高速隧道火灾致26死 省委书记要求彻查安全隐患",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111770",
-        "date": "Sun, 06 Dec 2026 02:18:09 GMT"
+        "title": "朝鲜官媒：金正恩访华深化两国友谊与战略合作",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10113363",
+        "date": "Sun, 06 Dec 2026 10:19:00 GMT"
       },
       {
-        "title": "中国央行副行长：进一步扩大内需 大力提振消费",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111422",
-        "date": "Sun, 06 Dec 2026 01:32:00 GMT"
+        "title": "一批新史料入藏南京大屠杀纪念馆",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10112112",
+        "date": "Sun, 06 Dec 2026 09:10:00 GMT"
       },
       {
-        "title": "何立峰：中国愿与法国加强经济财金领域交流合作",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111442",
-        "date": "Sun, 06 Dec 2026 00:28:00 GMT"
+        "title": "蓝委Threads号召入党 不到一周线上申请近千笔",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10112086",
+        "date": "Sun, 06 Dec 2026 08:45:00 GMT"
       },
       {
-        "title": "美太平洋司令部司令：中国武器测试揭开太空战面纱",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111385",
-        "date": "Sat, 05 Dec 2026 23:33:54 GMT"
+        "title": "中国公安部原副部长孟庆丰退休六年半被查 曾负责“猎狐行动”",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10113097",
+        "date": "Sun, 06 Dec 2026 08:28:42 GMT"
       },
       {
-        "title": "中国特稿：基层社会治理的中国式调解：凡事“有得谈”",
-        "link": "https://www.zaobao.com.sg/news/china/story20261206-10089865",
-        "date": "Sat, 05 Dec 2026 21:00:00 GMT"
+        "title": "中国公安部网安局：逾六成受检企业AI训练数据存在合规问题",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10113079",
+        "date": "Sun, 06 Dec 2026 08:23:53 GMT"
       },
       {
-        "title": "河南封丘一医院暗藏代孕手术室 涉案人员被采取刑事强制措施",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110799",
-        "date": "Sat, 05 Dec 2026 14:27:00 GMT"
+        "title": "粤港澳共享充电宝可通借通还",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10111372",
+        "date": "Sun, 06 Dec 2026 08:14:00 GMT"
       },
       {
-        "title": "法媒称中国驻法使馆人员“与间谍人员联系” 中国驳斥“恶意诽谤”",
-        "link": "https://www.zaobao.com.sg/news/china/story20261205-10110703",
-        "date": "Sat, 05 Dec 2026 13:19:17 GMT"
+        "title": "中国多地出台新政 加速布局高阶自动驾驶",
+        "link": "https://www.zaobao.com.sg/news/china/story20261206-10112014",
+        "date": "Sun, 06 Dec 2026 07:32:00 GMT"
       }
     ],
     "Reuters": [],
     "BBC News": [
       {
+        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 11:11:29 GMT"
+      },
+      {
+        "title": "Business secretary warns against laws to slow AI development",
+        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 11:56:35 GMT"
+      },
+      {
+        "title": "Two British men freed after 18 years in Dubai prison",
+        "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 11:04:08 GMT"
+      },
+      {
+        "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 10:51:18 GMT"
+      },
+      {
         "title": "US military executes Fort Hood attacker by firing squad",
         "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
         "date": "Sat, 05 Dec 2026 21:48:29 GMT"
-      },
-      {
-        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-        "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 02:39:16 GMT"
-      },
-      {
-        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 01:04:36 GMT"
-      },
-      {
-        "title": "Surfer dies in shark attack in eastern Australia",
-        "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 03:04:45 GMT"
-      },
-      {
-        "title": "Watch: What we know about attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 22:59:01 GMT"
-      },
-      {
-        "title": "Two men die in Channel crossing after girl's death",
-        "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 05 Dec 2026 18:59:11 GMT"
       },
       {
         "title": "I let an AI agent organise my life and it became weirdly protective of me",
@@ -83,16 +78,31 @@
         "date": "Sun, 06 Dec 2026 00:28:18 GMT"
       },
       {
-        "title": "'Letby doc court claim probe' and Burnham's 'undisclosed' Man City meetings",
-        "link": "https://www.bbc.co.uk/news/articles/cmrlg44gd28do?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 06 Dec 2026 01:23:24 GMT"
+        "title": "King and Queen reveal 2026 Christmas card",
+        "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 05 Dec 2026 22:03:43 GMT"
+      },
+      {
+        "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+        "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 06 Dec 2026 06:08:17 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-        "date": "Sun, 06 Dec 2026 00:31:13 +0000"
+        "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+        "date": "Sun, 06 Dec 2026 11:56:57 +0000"
+      },
+      {
+        "title": "A Timeline of Chuck Schumer’s Long Political Career",
+        "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+        "date": "Sun, 06 Dec 2026 10:10:01 +0000"
+      },
+      {
+        "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+        "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+        "date": "Sun, 06 Dec 2026 03:49:52 +0000"
       },
       {
         "title": "The Firing Squad Execution of the Fort Hood Killer",
@@ -100,34 +110,24 @@
         "date": "Sun, 06 Dec 2026 01:00:05 +0000"
       },
       {
-        "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
-        "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
-        "date": "Sun, 06 Dec 2026 02:32:44 +0000"
+        "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+        "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+        "date": "Sun, 06 Dec 2026 11:02:48 +0000"
       },
       {
-        "title": "The Americans Who Are Giving Up on Polarized Politics",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
-        "date": "Sat, 05 Dec 2026 10:00:56 +0000"
+        "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+        "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+        "date": "Sun, 06 Dec 2026 10:00:19 +0000"
       },
       {
-        "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
-        "date": "Sat, 05 Dec 2026 10:02:09 +0000"
+        "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+        "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+        "date": "Sun, 06 Dec 2026 10:02:14 +0000"
       },
       {
-        "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-        "date": "Sat, 05 Dec 2026 10:01:59 +0000"
-      },
-      {
-        "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
-        "date": "Sun, 06 Dec 2026 00:56:38 +0000"
-      },
-      {
-        "title": "China Tested a Space-Based Weapon, U.S. Official Says",
-        "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-        "date": "Sun, 06 Dec 2026 00:43:39 +0000"
+        "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+        "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+        "date": "Sat, 05 Dec 2026 19:43:38 +0000"
       }
     ],
     "The Guardian": [
@@ -174,86 +174,86 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 02:51:02 +0000"
+        "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+        "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 12:19:57 +0000"
       },
       {
-        "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-        "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 02:28:16 +0000"
+        "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 11:50:04 +0000"
       },
       {
-        "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 02:19:56 +0000"
+        "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+        "link": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 11:33:05 +0000"
       },
       {
-        "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-        "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 02:02:16 +0000"
+        "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+        "link": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 10:52:20 +0000"
       },
       {
-        "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 02:00:38 +0000"
+        "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
+        "link": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 10:30:54 +0000"
       },
       {
-        "title": "France to slash Russian tourist visas by half in 2027",
-        "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 01:31:54 +0000"
+        "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+        "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 10:25:33 +0000"
       },
       {
-        "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-        "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 01:04:55 +0000"
+        "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 10:23:58 +0000"
       },
       {
-        "title": "Cars swept away as floods devastate Portugal’s Azores",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-        "date": "Sun, 06 Dec 2026 00:21:19 +0000"
+        "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+        "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+        "date": "Sun, 06 Dec 2026 09:54:37 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-        "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 19:33:59 GMT"
+        "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+        "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 11:12:24 GMT"
       },
       {
-        "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-        "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 12:00:09 GMT"
+        "title": "The concert that pitted a hardline cleric against Iran’s president",
+        "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:06 GMT"
       },
       {
-        "title": "Warren Buffett and the triumph of the casino",
-        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-        "date": "Sat, 05 Dec 2026 05:00:56 GMT"
+        "title": "The struggle for the City of London’s soul",
+        "link": "https://www.ft.com/content/20c107b1-5ea3-412a-bb24-0504aab2c93a?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:07 GMT"
       },
       {
-        "title": "Suffer more to savour more",
-        "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 05:00:57 GMT"
+        "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+        "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:15 GMT"
       },
       {
-        "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-        "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 09:50:43 GMT"
+        "title": "A Wall Street flame-thrower learns the art of diplomacy",
+        "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 11:00:07 GMT"
       },
       {
-        "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-        "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 04:18:42 GMT"
+        "title": "Wall Street prepares to pull an all-nighter on stock trading",
+        "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:15 GMT"
       },
       {
-        "title": "Fans delay Manchester United match by blocking team in at training ground",
-        "link": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 20:06:53 GMT"
+        "title": "The mighty dollar is back",
+        "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:07 GMT"
       },
       {
-        "title": "UK pharma bill set to fall despite deal with Trump to spend more",
-        "link": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
-        "date": "Sat, 05 Dec 2026 05:01:15 GMT"
+        "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+        "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+        "date": "Sun, 06 Dec 2026 05:00:07 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -302,6 +302,31 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "date": "Sun, 06 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+        "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+        "date": "Sun, 06 Dec 2026 11:30:00 +0000"
+      },
+      {
+        "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+        "link": "https://www.wired.com/review/akai-mpc-sample/",
+        "date": "Sun, 06 Dec 2026 11:05:00 +0000"
+      },
+      {
+        "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+        "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+        "date": "Sun, 06 Dec 2026 10:30:00 +0000"
+      },
+      {
+        "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+        "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+        "date": "Sun, 06 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
         "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
         "date": "Sat, 05 Dec 2026 13:00:00 +0000"
@@ -315,31 +340,6 @@
         "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
         "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
         "date": "Sat, 05 Dec 2026 11:30:00 +0000"
-      },
-      {
-        "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-        "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-        "date": "Sat, 05 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-        "link": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-        "date": "Sat, 05 Dec 2026 10:30:00 +0000"
-      },
-      {
-        "title": "Somebody Made a Better Desktop App for Spotify",
-        "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-        "date": "Sat, 05 Dec 2026 10:00:00 +0000"
-      },
-      {
-        "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-        "link": "https://www.wired.com/story/hungryroot-promo-code/",
-        "date": "Sat, 05 Dec 2026 06:00:00 +0000"
-      },
-      {
-        "title": "Jensen Huang’s Testimony Was an Embarrassment",
-        "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-        "date": "Fri, 04 Dec 2026 16:00:00 +0000"
       }
     ],
     "The Verge": [
@@ -428,51 +428,51 @@
     ],
     "Hacker News": [
       {
-        "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-        "link": "https://d20bench.com/",
-        "date": "2026-12-05 21:38:56"
+        "title": "Minisign 2 Is Here",
+        "link": "https://00f.net/2026/12/04/minisign2/",
+        "date": "2026-12-06 06:49:14"
       },
       {
-        "title": "RSS Still Works",
-        "link": "https://toolbox.rss.here.now/",
-        "date": "2026-12-05 21:37:19"
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "date": "2026-12-06 05:37:18"
       },
       {
-        "title": "Royal Society Publishing Photography Competition Finalists 2026",
-        "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-        "date": "2026-12-05 21:37:08"
+        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+        "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+        "date": "2026-12-06 05:32:56"
       },
       {
-        "title": "OpenBridge, a modern standard for industrial UIs",
-        "link": "https://www.openbridge.no/",
-        "date": "2026-12-05 21:31:51"
+        "title": "Pioneer Head Unit Animations",
+        "link": "https://github.com/youxufkhan/carozerra",
+        "date": "2026-12-06 05:08:43"
       },
       {
-        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-        "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-        "date": "2026-12-05 21:20:56"
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "date": "2026-12-06 04:03:56"
       },
       {
-        "title": "I'm Archiving the GTK Bindings",
-        "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-        "date": "2026-12-05 21:14:57"
+        "title": "Time to Replace the Managers with AI?",
+        "link": "https://openexecutive.ai/",
+        "date": "2026-12-06 03:58:28"
       },
       {
-        "title": "Science Fiction for People Who Hate Science Fiction",
-        "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-        "date": "2026-12-05 21:10:19"
+        "title": "Practical Quantum Safe Bitcoin",
+        "link": "https://github.com/EspressoSystems/PQSB",
+        "date": "2026-12-06 03:01:19"
       },
       {
-        "title": "Cryptography rumors are getting more specific",
-        "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-        "date": "2026-12-05 20:59:58"
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "date": "2026-12-06 02:30:00"
       }
     ],
     "Reddit": [
       {
-        "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1746, Part 1 (Thread #1893)",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yd86hb/rworldnews_live_thread_russian_invasion_of/",
-        "date": "2026-12-05 04:03:28"
+        "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1747, Part 1 (Thread #1894)",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ye0m0l/rworldnews_live_thread_russian_invasion_of/",
+        "date": "2026-12-06 04:03:29"
       },
       {
         "title": "/r/WorldNews Discussion Thread: US and Israel launch attack on Iran; Iran retaliates (Thread #23)",
@@ -485,33 +485,38 @@
         "date": "2026-12-05 18:03:05"
       },
       {
-        "title": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydeuyj/hegseth_is_behind_delays_in_sending_critical/",
-        "date": "2026-12-05 10:37:51"
-      },
-      {
         "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
         "link": "https://www.reddit.com/r/worldnews/comments/1ydk0tm/moscow_will_never_accept_ukrainian_nato/",
         "date": "2026-12-05 15:10:06"
       },
       {
-        "title": "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydgw1f/russia_targets_christmas_tree_gathering_in/",
-        "date": "2026-12-05 12:40:44"
+        "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ydwkop/france_to_halve_number_of_tourist_visas_to/",
+        "date": "2026-12-06 00:30:54"
+      },
+      {
+        "title": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ye6bln/allowing_spacex_to_put_1_million_satellites_in/",
+        "date": "2026-12-06 09:43:30"
+      },
+      {
+        "title": "Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ydeuyj/hegseth_is_behind_delays_in_sending_critical/",
+        "date": "2026-12-05 10:37:51"
       },
       {
         "title": "US invites Russia to G20 summit while Ukraine off guest list, reports say",
         "link": "https://www.reddit.com/r/worldnews/comments/1ydjd4b/us_invites_russia_to_g20_summit_while_ukraine_off/",
         "date": "2026-12-05 14:41:57"
-      },
-      {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ydiln4/mi6_chief_accuses_russia_of_sabotage/",
-        "date": "2026-12-05 14:07:25"
       }
     ],
     "PCMag": [],
     "CNET": [
+      {
+        "title": "13 Coffee Roasters Share Tips for Better Home Brewing",
+        "link": "https://www.cnet.com/home/kitchen-and-household/coffee-brewing-at-home-tips-from-roasters/",
+        "date": "2026-12-06 10:49:00"
+      },
       {
         "title": "GameStop’s Vault Sale of Game Informer Memorabilia Provokes Criticism Across Games Industry",
         "link": "https://www.cnet.com/tech/gaming/gamestop-vault-ebay-listing/",
@@ -546,11 +551,6 @@
         "title": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
         "link": "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
         "date": "2026-12-04 19:42:34"
-      },
-      {
-        "title": "Live Now! The iPhone Duo’s Hinge Endures 868K Folds in Our Machine — and Counting",
-        "link": "https://www.cnet.com/tech/mobile/watch-us-fold-the-iphone-duo-thousands-of-times-on-our-weeks-long-livestream/",
-        "date": "2026-10-26 17:00:15"
       }
     ],
     "AP": [],
