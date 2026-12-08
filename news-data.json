@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-08T15:00:08.482Z",
+  "updated": "2026-12-08T20:00:12.740Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "台湾政府同意上海团访台参加双城论坛",
+        "link": "https://www.zaobao.com.sg/news/china/story20261208-10125216",
+        "date": "Tue, 08 Dec 2026 15:15:15 GMT"
+      },
+      {
+        "title": "中俄举行战略安全磋商：要坚决制止日本再武装图谋",
+        "link": "https://www.zaobao.com.sg/news/china/story20261208-10125155",
+        "date": "Tue, 08 Dec 2026 14:03:38 GMT"
+      },
       {
         "title": "美民调：仅11%民众支持出兵保卫台湾",
         "link": "https://www.zaobao.com.sg/news/china/story20261208-10123976",
@@ -33,101 +43,91 @@
         "title": "中国水利部原副部长田学斌被公诉",
         "link": "https://www.zaobao.com.sg/news/china/story20261208-10122503",
         "date": "Tue, 08 Dec 2026 11:45:00 GMT"
-      },
-      {
-        "title": "中国国内车市或录得12年来最差表现",
-        "link": "https://www.zaobao.com.sg/news/china/story20261208-10122912",
-        "date": "Tue, 08 Dec 2026 11:22:34 GMT"
-      },
-      {
-        "title": "习近平会见波兰总理：中欧之间存在的分歧很多是阶段性的",
-        "link": "https://www.zaobao.com.sg/news/china/story20261208-10124307",
-        "date": "Tue, 08 Dec 2026 10:51:44 GMT"
       }
     ],
     "Reuters": [],
     "BBC News": [
       {
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 17:47:05 GMT"
+      },
+      {
         "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
         "link": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 13:03:14 GMT"
+        "date": "Tue, 08 Dec 2026 19:53:16 GMT"
       },
       {
-        "title": "Far right takes power in German state for first time since World War Two",
+        "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+        "link": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 17:39:40 GMT"
+      },
+      {
+        "title": "Far right takes power in a German state for first time since World War Two",
         "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 13:44:12 GMT"
+        "date": "Tue, 08 Dec 2026 16:56:50 GMT"
       },
       {
-        "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-        "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 13:31:17 GMT"
+        "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+        "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 16:34:44 GMT"
       },
       {
-        "title": "Watch: What we know about UK's under-16s social media ban",
-        "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
-        "date": "Mon, 07 Dec 2026 22:27:46 GMT"
+        "title": "Neglect arrests after child's body found in pond",
+        "link": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 18:15:31 GMT"
       },
       {
-        "title": "Lauren Laverne to step down as Desert Island Discs host",
-        "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 14:49:39 GMT"
+        "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 19:15:56 GMT"
       },
       {
-        "title": "Double killer admits murdering security guard at shopping centre",
-        "link": "https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 12:44:03 GMT"
-      },
-      {
-        "title": "'Knock louder, wait longer': Parcel delivery firms may face stricter rules",
-        "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 13:37:16 GMT"
-      },
-      {
-        "title": "TRNSMT organisers axe Scotland's biggest music festival",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 08 Dec 2026 14:34:49 GMT"
+        "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+        "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 08 Dec 2026 17:14:28 GMT"
       }
     ],
     "The New York Times": [
       {
+        "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+        "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+        "date": "Tue, 08 Dec 2026 14:48:19 +0000"
+      },
+      {
+        "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+        "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+        "date": "Tue, 08 Dec 2026 19:32:42 +0000"
+      },
+      {
         "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
         "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-        "date": "Tue, 08 Dec 2026 13:06:49 +0000"
+        "date": "Tue, 08 Dec 2026 17:08:51 +0000"
       },
       {
         "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
         "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-        "date": "Tue, 08 Dec 2026 10:01:57 +0000"
+        "date": "Tue, 08 Dec 2026 17:08:22 +0000"
       },
       {
-        "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
-        "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
-        "date": "Tue, 08 Dec 2026 13:42:24 +0000"
+        "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
+        "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
+        "date": "Tue, 08 Dec 2026 13:52:31 +0000"
       },
       {
-        "title": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
-        "link": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-        "date": "Tue, 08 Dec 2026 14:19:38 +0000"
+        "title": "We Solved a $300 Million Mystery",
+        "link": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
+        "date": "Tue, 08 Dec 2026 19:37:43 +0000"
       },
       {
-        "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-        "link": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
-        "date": "Tue, 08 Dec 2026 14:13:53 +0000"
+        "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
+        "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+        "date": "Tue, 08 Dec 2026 19:53:17 +0000"
       },
       {
-        "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-        "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-        "date": "Tue, 08 Dec 2026 14:00:12 +0000"
-      },
-      {
-        "title": "In Germany, Ulrich Siegmund Is Bringing the AfD to the Cusp of Power",
-        "link": "https://www.nytimes.com/2026/09/06/world/europe/afd-germany-election-ulrich-siegmund.html",
-        "date": "Tue, 08 Dec 2026 13:50:35 +0000"
-      },
-      {
-        "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-        "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-        "date": "Tue, 08 Dec 2026 14:09:41 +0000"
+        "title": "How Amanda Seyfried Decided to Play Elizabeth Holmes Again",
+        "link": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
+        "date": "Tue, 08 Dec 2026 17:12:21 +0000"
       }
     ],
     "The Guardian": [
@@ -159,7 +159,7 @@
       {
         "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
         "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-        "date": "2026-12-08 10:24:55"
+        "date": "2026-12-08 16:52:36"
       },
       {
         "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
@@ -174,51 +174,51 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Is virtue today about being good or looking good?",
-        "link": "https://www.aljazeera.com/video/doha-debates/2026/12/8/is-virtue-today-about-being-good-or-looking-good?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:46:25 +0000"
+        "title": "What are Trump’s third-country deportations, and are they legal?",
+        "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 19:39:18 +0000"
       },
       {
-        "title": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:34:18 +0000"
+        "title": "Syrians celebrate two years since ouster of Assad dynasty",
+        "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 19:08:48 +0000"
       },
       {
-        "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
-        "link": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:33:38 +0000"
+        "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+        "link": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 19:06:37 +0000"
       },
       {
-        "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
-        "link": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:11:31 +0000"
+        "title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+        "link": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 19:03:05 +0000"
       },
       {
-        "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:09:07 +0000"
+        "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+        "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 18:41:49 +0000"
       },
       {
-        "title": "Syrians celebrate anniversary of Assad’s toppling",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 14:07:50 +0000"
+        "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 18:21:33 +0000"
       },
       {
-        "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
-        "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 13:43:34 +0000"
+        "title": "US government accuses executive of diverting Nvidia AI chips to China",
+        "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 18:20:45 +0000"
       },
       {
-        "title": "Mpox outbreak declared in Toronto: What we know",
-        "link": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
-        "date": "Tue, 08 Dec 2026 13:42:23 +0000"
+        "title": "Pakistan’s desert communities face a deepening climate crisis",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+        "date": "Tue, 08 Dec 2026 18:09:05 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Trafigura to hand $8bn to traders as profits hit record",
-        "link": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 10:59:59 GMT"
+        "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+        "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+        "date": "Tue, 08 Dec 2026 18:34:51 GMT"
       },
       {
         "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
@@ -226,81 +226,86 @@
         "date": "Tue, 08 Dec 2026 12:00:04 GMT"
       },
       {
+        "title": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+        "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+        "date": "Tue, 08 Dec 2026 18:42:58 GMT"
+      },
+      {
         "title": "Rubio and Vance’s futile battle to succeed Trump",
         "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
         "date": "Tue, 08 Dec 2026 12:42:10 GMT"
       },
       {
-        "title": "Who killed the teen Saturday job?",
-        "link": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 05:00:37 GMT"
+        "title": "Making second homes great again for billionaires",
+        "link": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
+        "date": "Tue, 08 Dec 2026 14:21:37 GMT"
       },
       {
-        "title": "Alexandria Ocasio-Cortez to run for US Senate in 2028",
-        "link": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 14:18:38 GMT"
+        "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
+        "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+        "date": "Tue, 08 Dec 2026 19:25:06 GMT"
       },
       {
         "title": "Germany elects first far-right state premier since second world war",
         "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 14:22:39 GMT"
+        "date": "Tue, 08 Dec 2026 17:00:11 GMT"
       },
       {
-        "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
-        "link": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 09:02:29 GMT"
-      },
-      {
-        "title": "US tech stocks rise after Nvidia sparks sell-off",
-        "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-        "date": "Tue, 08 Dec 2026 14:31:48 GMT"
+        "title": "Trafigura to hand $8bn to traders as profits hit record",
+        "link": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
+        "date": "Tue, 08 Dec 2026 10:59:59 GMT"
       }
     ],
     "The Wall Street Journal": [
       {
-        "title": "ProQuest:display ad 123",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825917?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:50:37 GMT"
+        "title": "ProQuest:When Cancel Culture Comes for John Wayne",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728714?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:27:47 GMT"
       },
       {
-        "title": "ProQuest:display ad 115",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825909?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:50:37 GMT"
+        "title": "ProQuest:Jewish Sovereignty Is Important to Hanukkah",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728711?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:27:48 GMT"
       },
       {
-        "title": "ProQuest:display ad 99",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825908?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:49:36 GMT"
+        "title": "ProQuest:Anthropic and OpenAI Tighten Research Access",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728709?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:17:04 GMT"
       },
       {
-        "title": "ProQuest:No to Use Stronger Ozempic To Treat Diabetes",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825906?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:49:36 GMT"
+        "title": "ProQuest:display ad 85",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728705?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:27:47 GMT"
       },
       {
-        "title": "ProQuest:The End of Big Green",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825904?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:50:24 GMT"
+        "title": "ProQuest:tbl of contents 71",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728701?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:26:09 GMT"
       },
       {
-        "title": "ProQuest:stock quote 81",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825903?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:49:37 GMT"
+        "title": "ProQuest:other 86",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728697?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:27:47 GMT"
       },
       {
-        "title": "ProQuest:other 85",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825889?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:49:37 GMT"
+        "title": "ProQuest:Tech Stocks Are Still Too Expensive",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728693?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:26:09 GMT"
       },
       {
-        "title": "ProQuest:display ad 116",
-        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3424825887?accountid=37826",
-        "date": "Sat, 05 Dec 2026 07:50:37 GMT"
+        "title": "ProQuest:The College Football Playoff Is Set: The 12-team playoff ends with the national championship on Jan. 25. It's shaping up as Georgia VS. everyol else.",
+        "link": "https://ezproxy.law.umaryland.edu/login?url=https://www.proquest.com/docview/3428728689?accountid=37826",
+        "date": "Tue, 08 Dec 2026 14:27:47 GMT"
       }
     ],
     "Bloomberg": [],
     "The Economist": [],
     "Wired": [
+      {
+        "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+        "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "date": "Tue, 08 Dec 2026 17:00:00 +0000"
+      },
       {
         "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
         "link": "https://www.wired.com/story/best-college-laptops/",
@@ -335,137 +340,132 @@
         "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
         "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
         "date": "Tue, 08 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "The Data Center Industry Promises It’s Going to Do Better",
-        "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
-        "date": "Tue, 08 Dec 2026 11:00:00 +0000"
       }
     ],
     "The Verge": [
       {
-        "title": "Amazon’s testing delivery robots that will carry packages to your door",
-        "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-        "date": "2026-12-08 14:30:34"
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "date": "2026-12-08 19:40:46"
       },
       {
-        "title": "Roblox’s AI game-making tool is rolling out in the US",
-        "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-        "date": "2026-12-08 14:00:00"
+        "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+        "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+        "date": "2026-12-08 19:23:46"
       },
       {
-        "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-        "link": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-        "date": "2026-12-08 14:00:00"
+        "title": "A data center trade group set new standards for companies",
+        "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "date": "2026-12-08 18:46:52"
       },
       {
-        "title": "The Verge’s 2026 in review",
-        "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-        "date": "2026-12-08 13:35:49"
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "date": "2026-12-08 18:21:20"
       },
       {
-        "title": "The year the techlash came to city council",
-        "link": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-        "date": "2026-12-08 13:00:00"
+        "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+        "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+        "date": "2026-12-08 18:14:38"
       },
       {
-        "title": "Laptops in 2026 are all about the haves and the have-nots",
-        "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-        "date": "2026-12-08 12:00:00"
+        "title": "Canva’s new AI agent can design across its entire platform",
+        "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "date": "2026-12-08 18:00:00"
       },
       {
-        "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-        "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
-        "date": "2026-12-08 12:00:00"
+        "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+        "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+        "date": "2026-12-08 17:36:25"
       },
       {
-        "title": "New York Times sues SpaceX over Grok copyright infringement",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-        "date": "2026-12-08 11:35:34"
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "date": "2026-12-08 17:00:00"
       }
     ],
     "TechCrunch": [
       {
-        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-        "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-        "date": "Tue, 08 Dec 2026 14:56:14 +0000"
+        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "date": "Tue, 08 Dec 2026 19:45:07 +0000"
       },
       {
-        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-        "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-        "date": "Tue, 08 Dec 2026 14:00:00 +0000"
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "date": "Tue, 08 Dec 2026 18:04:02 +0000"
       },
       {
-        "title": "The Commodore Callback is the coolest and most functional flip phone",
-        "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
-        "date": "Tue, 08 Dec 2026 13:00:00 +0000"
+        "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "date": "Tue, 08 Dec 2026 18:00:00 +0000"
       },
       {
-        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-        "date": "Tue, 08 Dec 2026 11:00:00 +0000"
+        "title": "Uber backs Brazil&#8217;s newest unicorn Mottu in $125M deal",
+        "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+        "date": "Tue, 08 Dec 2026 18:00:00 +0000"
       },
       {
-        "title": "Move over lithium-ion. Thermal batteries are heating up.",
-        "link": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
-        "date": "Tue, 08 Dec 2026 11:00:00 +0000"
+        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "date": "Tue, 08 Dec 2026 17:00:38 +0000"
       },
       {
-        "title": "Instinct and DoorDash team up for agent-led deliveries",
-        "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-        "date": "Mon, 07 Dec 2026 23:21:34 +0000"
+        "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
+        "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "date": "Tue, 08 Dec 2026 17:00:00 +0000"
       },
       {
-        "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-        "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "date": "Mon, 07 Dec 2026 21:52:18 +0000"
+        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI&#8217;s fundamental cybersecurity problem",
+        "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        "date": "Tue, 08 Dec 2026 16:41:00 +0000"
       },
       {
-        "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
-        "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-        "date": "Mon, 07 Dec 2026 21:23:35 +0000"
+        "title": "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
+        "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+        "date": "Tue, 08 Dec 2026 16:00:00 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-        "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
-        "date": "2026-12-08 07:00:38"
+        "title": "HashiCorp Has Been Breached",
+        "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "date": "2026-12-08 12:57:15"
       },
       {
-        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-        "link": "https://zhoujingyu.com/nedo/",
-        "date": "2026-12-08 02:03:23"
+        "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+        "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+        "date": "2026-12-08 12:56:20"
       },
       {
-        "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-        "link": "https://postbirdapp.com/",
-        "date": "2026-12-08 01:55:52"
+        "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "link": "https://superspl.at/scene/5a0f9818",
+        "date": "2026-12-08 12:47:49"
       },
       {
-        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-        "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "date": "2026-12-08 01:43:08"
+        "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+        "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+        "date": "2026-12-08 12:29:24"
       },
       {
-        "title": "Finding a zero-day RCE in Zoom's custom video codec",
-        "link": "https://mrbruh.com/zoom/",
-        "date": "2026-12-08 01:32:55"
+        "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+        "link": "https://questdb.com/careers/core-database-engineer/",
+        "date": "2026-12-08 12:02:17"
       },
       {
-        "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-        "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-        "date": "2026-12-08 00:30:19"
+        "title": "Ten years ago I asked HN for help",
+        "link": "https://news.ycombinator.com/item?id=50805617",
+        "date": "2026-12-08 08:17:34"
       },
       {
-        "title": "Beyond the Theorem Economy",
-        "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-        "date": "2026-12-07 23:56:19"
+        "title": "Jeveration: A frozen vision-language model –&gt; 512 px image as one decision",
+        "link": "https://carol-lyh.github.io/Jeveration/",
+        "date": "2026-12-08 07:54:20"
       },
       {
-        "title": "The life and times of \"Colorless green ideas sleep furiously\"",
-        "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
-        "date": "2026-12-07 23:50:44"
+        "title": "Asked coding agents to record the problems while working, they recorded nothing",
+        "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "date": "2026-12-08 07:52:09"
       }
     ],
     "Reddit": [
@@ -480,77 +480,77 @@
         "date": "2026-11-08 19:35:14"
       },
       {
-        "title": "Zelenskyy said released Ukrainian captives look like \"prisoners liberated from Auschwitz,\" while Russians Ukraine sends home \"look like regular people\"",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yfdg8k/zelenskyy_said_released_ukrainian_captives_look/",
-        "date": "2026-12-07 20:16:38"
-      },
-      {
         "title": "Zelenskyy says Russia plans to bring in 50000 more North Korean troops",
         "link": "https://www.reddit.com/r/worldnews/comments/1yfsr5u/zelenskyy_says_russia_plans_to_bring_in_50000/",
         "date": "2026-12-08 08:57:40"
       },
       {
-        "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yfkeyq/us_plans_to_oust_canadian_military_from_key/",
-        "date": "2026-12-08 01:24:10"
+        "title": "'We will not leave Ukrainians out in the cold' — Netherlands to provide $380 million in military aid to Ukraine",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yfycwu/we_will_not_leave_ukrainians_out_in_the_cold/",
+        "date": "2026-12-08 14:16:43"
       },
       {
-        "title": "UK Says Moscow’s Fake Phone Call Campaign Exposes Russian Desperation",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yfp66e/uk_says_moscows_fake_phone_call_campaign_exposes/",
-        "date": "2026-12-08 05:23:14"
+        "title": "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yfvnjj/ukraine_has_received_no_us_patriot_interceptors/",
+        "date": "2026-12-08 12:00:14"
       },
       {
-        "title": "Zelensky Says Russia Is at Its Weakest on the Battlefield in Years",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yf7off/zelensky_says_russia_is_at_its_weakest_on_the/",
-        "date": "2026-12-07 16:34:30"
+        "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yfvetz/germanys_afd_becomes_first_farright_party_to_lead/",
+        "date": "2026-12-08 11:45:54"
       },
       {
         "title": "A far-right party could govern a German state for the first time since the Nazi era",
         "link": "https://www.reddit.com/r/worldnews/comments/1yfsl9h/a_farright_party_could_govern_a_german_state_for/",
         "date": "2026-12-08 08:47:01"
+      },
+      {
+        "title": "'You're not attacking anyone' — Zelensky urges partners to shoot down Russian missiles over Ukraine",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yfuq88/youre_not_attacking_anyone_zelensky_urges/",
+        "date": "2026-12-08 11:03:42"
       }
     ],
     "PCMag": [],
     "CNET": [
       {
-        "title": "Pinterest Is Pushing for More Offline Creativity, Even if Inspiration Comes From AI",
-        "link": "https://www.cnet.com/news/social-media/pinterest-ai-creativity-trends-2026/",
-        "date": "2026-12-08 11:00:00"
+        "title": "Roblox’s AI Game Creation Tool, Build, Expands to the US",
+        "link": "https://www.cnet.com/tech/services-and-software/robloxs-ai-game-creation-tool-build-us/",
+        "date": "2026-12-08 19:51:14"
       },
       {
-        "title": "Need to Scan Documents Ahead of the New Year? Your iPhone Has a Hidden Scanner",
-        "link": "https://www.cnet.com/tech/mobile/sign-or-scan-papers-iphone-hidden-document-scanner-taxes/",
-        "date": "2024-10-08 12:11:17"
+        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 8 #806",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-8-puzzle-806/",
+        "date": "2026-12-08 19:15:55"
       },
       {
-        "title": "NASA’s Moon Base Isn’t Just for Science. It’s Also for a Whole Lot of Money",
-        "link": "https://www.cnet.com/science/space/moon-could-be-worth-300-billion-dollars/",
-        "date": "2026-12-07 22:49:14"
+        "title": "Amazon, eBay Pull AI Toy Listings Over Safety Concerns",
+        "link": "https://www.cnet.com/culture/entertainment/amazon-ebay-remove-ai-toys-safety-concerns/",
+        "date": "2026-12-02 23:42:46"
       },
       {
-        "title": "Apple Is Reportedly Considering an App Store for AI Agents",
-        "link": "https://www.cnet.com/tech/mobile/apple-reportedly-considering-ai-agents-app-store/",
-        "date": "2026-12-07 22:05:12"
+        "title": "The Latest Trailer for ‘Pokemon: Wild Card’ Is Here, But When Does the Film Premiere?",
+        "link": "https://www.cnet.com/culture/entertainment/the-latest-trailer-for-pokemon-wild-card-is-here-but-when-does-the-film-premiere/",
+        "date": "2026-12-08 17:42:14"
       },
       {
-        "title": "SNL Mocks Amazon’s Landfill-Bound Christmas Stocking Stuffers",
-        "link": "https://www.cnet.com/tech/snl-mocks-amazons-landfill-bound-christmas-stocking-stuffers/",
-        "date": "2026-12-07 21:46:51"
+        "title": "Overwatch Season 6 Brings New Detective Hero, Blizzard World Rework, Festive Vibes",
+        "link": "https://www.cnet.com/tech/gaming/overwatch-season-6-hudson-blizzard-world/",
+        "date": "2026-12-08 18:00:00"
       },
       {
-        "title": "The New York Times to Acquire Popular Film Discovery App Letterboxd, and Cinephiles Have Concerns",
-        "link": "https://www.cnet.com/news/social-media/new-york-times-letterboxd-film-app-deal/",
-        "date": "2026-12-07 15:35:37"
+        "title": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+        "link": "https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/",
+        "date": "2026-12-08 18:00:00"
       },
       {
-        "title": "Duolingo’s Year in Review Is Here, but the Fun Was Lost in Translation",
-        "link": "https://www.cnet.com/tech/services-and-software/duolingo-year-in-review-2026/",
-        "date": "2026-12-07 20:49:20"
+        "title": "Live Now! The iPhone Duo’s Hinge Endures 956K Folds in Our Machine — and Counting",
+        "link": "https://www.cnet.com/tech/mobile/watch-us-fold-the-iphone-duo-thousands-of-times-on-our-weeks-long-livestream/",
+        "date": "2026-10-26 17:00:15"
       },
       {
-        "title": "iOS 27.3 Could Bring These New Features to Your Device as Soon as Next Week",
-        "link": "https://www.cnet.com/tech/services-and-software/ios-27-3-features/",
-        "date": "2026-11-09 23:00:58"
+        "title": "How to Turn Off AI on Your Google Account and What Else You Lose in the Process",
+        "link": "https://www.cnet.com/tech/services-and-software/what-other-features-do-you-lose-when-you-turn-off-ai-in-your-google-account/",
+        "date": "2025-10-11 10:00:03"
       }
     ],
     "AP": [],
