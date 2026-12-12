@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-12T19:05:17.671Z",
+  "updated": "2026-12-12T23:40:59.849Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "“中国好莱坞”横店逆风求变 AI冲击下影视业何去何从？",
+        "link": "https://www.zaobao.com.sg/news/china/story20261213-10083380",
+        "date": "Sat, 12 Dec 2026 21:00:00 GMT"
+      },
       {
         "title": "“习特四会”前中美贸易休兵科技博弈加剧 学者：明年或开打新一轮科技战",
         "link": "https://www.zaobao.com.sg/news/china/story20261212-10145795",
@@ -38,56 +43,56 @@
         "title": "中国民航局征求意见：不得在机上使用充电宝",
         "link": "https://www.zaobao.com.sg/news/china/story20261212-10144766",
         "date": "Sat, 12 Dec 2026 12:33:00 GMT"
-      },
-      {
-        "title": "浙江一高校老师要求学生“发自愿捐赠器官截图复活考试资格”",
-        "link": "https://www.zaobao.com.sg/news/china/story20261212-10144461",
-        "date": "Sat, 12 Dec 2026 11:28:00 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Blasts at Serbian defence facility kill seven, injure 1,300 - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-        "date": "2026-12-12 13:21:56"
+        "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+        "date": "2026-12-12 19:16:43"
       },
       {
-        "title": "Key facts about Serbia's Baric explosives complex - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1BzNHp1UWhmU1poeDEtUW1oaXhCZUp5TUN0ZlN0YjFyTWhRQk5SdVV0VjlwakhXdXhTN096blV1ZXJMY19sSHZLV1Z0b0NuZTNUVzJTQUowaTIwZ3JGand3aDJVX0x1aFIwSHhLVXhGaTRwbHg5dUZEWDlNdk1KTjlwVFlFQ2lVME1RYkhmUVh0ZGRJZ0hNUWFrT3NwLTVRZ2c?oc=5",
-        "date": "2026-12-12 13:36:18"
+        "title": "No. 15 Indiana narrowly escapes with win against UCF - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEt1ajJtTEgtc2dvQmFvUG5RdjlBM3VZWThDRTFqYUhZWko1UTJmd0E0LXU5VTZsa2R5NDBCVDJfaGJEQzNTRlBHb2lyTUtvX0hHQUNSUEdFcUNKSjVrZ2dJZTRGYTBNVGM2WktrOW1RVkY2Zk8zZndQZHRmMXZ6R1VuN3RqYmVkOWt4RkdvSzUtZTg1eUp6T1pvWTlEZk9hNF9lY1Z5VVltaUQxaXlj?oc=5",
+        "date": "2026-12-12 19:42:28"
       },
       {
-        "title": "J&amp;J blood cancer drug combo shrank cancer in all patients in small study - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
-        "date": "2026-12-12 13:36:09"
+        "title": "Urban Klavzar fuels No. 9 Florida past Georgia Tech - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjBNcmZZZjdxMWZIV0ZnMmtwVkF4V1F3YmR6aFlENGFZUTEyWTNGdldFNFJWSThLY0piMm01TE9ReU5WVFNlVHBnV21xT0NodmlJbDNzV0ZYY3hPckhOaEZrWUkzNnpfdlFHRkpKbmctNUJZTmRHTV9YMGd0dTdqYlJteDlndUdiZUI0SjViOF93dW1DRmFvQlE5WXYtY09idTgtbTNSNXpoRm9KVWc?oc=5",
+        "date": "2026-12-12 19:48:39"
       },
       {
-        "title": "LOT Polish Airlines external service provider hit by cyberattack, PGL says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFZCSFpoQmp0Wl82YUVjMWs1QUl2TmNkVWFXZE9JbXNiaE0tbzBsY0pvOUNScmFGR2ViczZWVm1oRFpUSGtoZUV6cksxTXB2Z0VRbkdGeUFyOXBXRzhkaF9WUVJKOERMaTEtUW5CX0N0cHlvcmlfZ05sanZKckhNbjFpM1VMeWZIWlRneFAweWNmRUQtbW1ZSlFLeDRuT0lMeV9Cd3hBdkdyVU5IZmxhTWI3MjdTUS1Ua1lZazRDWDVaSnpK?oc=5",
-        "date": "2026-12-12 13:43:44"
+        "title": "Terrence Brown, North Carolina too strong for Georgetown - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaG16OEZBTHdHek1tY194eno5dWhxRV9oNTJuTjBndVFTNEpMbGQ2TGN1eVpOMFpMdE1mbEJUVTR1VnI2QVBVNkFUOE1IbVdUMkxJQk5xNV9zLTY5eTVkV2hScXVkNDJvQkFXTW82dzVuRk9vSnFqRUp3ZzZZOFhaNlYtQXpNNXhlWmtrVVhSNEh3QmlHamZlOVBUYXR4QVoxdGVSdVE1U1JVVi1SaTVR?oc=5",
+        "date": "2026-12-12 19:38:24"
       },
       {
-        "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
-        "date": "2026-12-12 12:54:06"
+        "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkRMRFVoTlZwMkdlS3E5VkNJeWtTZ0NUMklVZVQwY1YzaHM1c3pXYS11SUJ6WmQ1aC1QenJCY1RKN3VGdllua19BcDdlYkNCRmhYWXRjMjkteC1XVHRENjltSkZqeXIydDhWS0QteEZtYjl0amMxV3I0ZENYY2Y4ekg5R2lCN1ljLXlaTXNRcUM5OWtrQTVUSlJ0VEt2NFJwYkJ6c2d0NXNLTk9BQTlDYXFPWC1KXzN3U0NEOFU2SlM?oc=5",
+        "date": "2026-12-12 19:10:51"
       },
       {
-        "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVURuNjkzZkZ1RGpnZHZuMm5ZMnM2WTFWSU5QanB5RTIyMEljWE9fVFRSanJwQWFTaVZXY0VQd1JKdXE2Rzg4eEZCM0dJdmluOGFlZGllU2s3YzBYLWNRSE55bE44bjFwRGdnQXp3REJPVk9rdTlvdnZVdE1TUHZmR3lNbmZyMU1SdDdNVzBMZzI2SWlLckZRR3RBMmIxOTlva2NlMkxuRGkzSlFmNjBZQnFUa0pYdXNKdWtNNjF2bGxvT3FhWTFpNXRpVHVrWjQ?oc=5",
-        "date": "2026-12-12 07:26:39"
+        "title": "Ukrainian drone kills man in Russia's Belgorod region - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGF1bmRMQm9zRUU4aF96OVNtVUE1Z1Ffb0Y1RzZnRUVvRVY2NmxhVEVPZzJ2TzJmZVVxQTFhWU55ak5YbnZaSmczejBQeGFKT2pjcENxSURTS3JQOUVQZDQ3cUVqeXVvNzlSeVcwRW15NXgwMC1ndHh4QmZYaU55Q3hvVUNkelJxN1RkRUluY21EQk52aXc?oc=5",
+        "date": "2026-12-12 19:12:09"
       },
       {
-        "title": "Catalan separatist Puigdemont heads back to Spain from Belgian exile after amnesty ruling - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
-        "date": "2026-12-12 07:21:17"
+        "title": "Aranguren's late layup propels George Washington past Boston College - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXZTWG0yY25NeC1iX2g4T1YyaGs3RDZXUTRTMEpqS0JLcElEQm5EOE4xeTlNMVNxTHE5TzlrRDEtUzZLOFdvZ1N5cDZzQi1obzAxWV9oMDRxVjR1NjhUZUw1a2dYejcwSlVpdndQVjE4M1EwdWdqWTBHaVo4eTVVaUItX1NPRXdNMGhzM0JpTXZjcjVkTHAzMXEwdDMxYk10QkhFemY0UHhMNm1ramhyal9NOEx1dEp3V3VTQ0Nfakl6R0VN?oc=5",
+        "date": "2026-12-12 19:45:39"
       },
       {
-        "title": "Apollo, CVC eye bids for Melrose unit, FT reports - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzlaMjYtVUc4UUNvdG9BdFlaUUhkMDJxc0U0RkdVdTdyblAtakgwazNzd29QNENkSDZxZi1HZ3d5Ri03QWtENUlqQ3g2UHJUQmlVOHVRYnU2TVRncDFYM284ZUlPN1o0ZlFBODJTM3VoVUxHVmNoRmtnZmJOazNkV1AzcFBXVmJ6cDZnbnExSTQ5YlQtdktGbTZiYXR5SmFGbjlwZTVYWXdndw?oc=5",
-        "date": "2026-12-12 07:03:44"
+        "title": "Smith falls short again as Bivol retains world titles - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlBGeFhHUUdoaF9kSEFwMlQ3c0NKU3JLNER3SmNfSFJKXzZ4SmRjd0tCcURySVozOUN0M2l4S2phdmwxZ2ZSY1UyenlGNmNrUTVfY1JzaVpsT2NiazVRUXVFU2dvQnpFR1hRejU2VGxCVHN1a1lQTnJnMFE4VUo1QVowSVZTX1BTX0hRVDZ3TkMzS2ZhRkpFdDJKNVJfM1pNWlE?oc=5",
+        "date": "2026-12-12 19:38:09"
       }
     ],
     "BBC News": [
+      {
+        "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 12 Dec 2026 21:08:28 GMT"
+      },
       {
         "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
         "link": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
@@ -99,41 +104,46 @@
         "date": "Sat, 12 Dec 2026 12:37:23 GMT"
       },
       {
+        "title": "Lacey Turner forced to withdraw from Strictly after injury",
+        "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 12 Dec 2026 21:06:55 GMT"
+      },
+      {
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 12 Dec 2026 23:17:00 GMT"
+      },
+      {
         "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
         "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
         "date": "Sat, 12 Dec 2026 18:40:53 GMT"
       },
       {
-        "title": "Belgium's prime minister resigns after failed budget negotiations",
-        "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 12 Dec 2026 19:03:04 GMT"
-      },
-      {
-        "title": "Arrest made over Strictly Come Dancing lewd noises",
-        "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 12 Dec 2026 16:45:54 GMT"
+        "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 12 Dec 2026 15:14:14 GMT"
       },
       {
         "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
         "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 12 Dec 2026 18:04:30 GMT"
-      },
-      {
-        "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-        "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 12 Dec 2026 00:32:35 GMT"
-      },
-      {
-        "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
-        "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 12 Dec 2026 15:14:14 GMT"
+        "date": "Sat, 12 Dec 2026 19:36:43 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "Trump Expands Use of Political Appointees Across Federal Government",
-        "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-        "date": "Sat, 12 Dec 2026 10:00:26 +0000"
+        "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+        "date": "Sat, 12 Dec 2026 17:59:34 +0000"
+      },
+      {
+        "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+        "date": "Sat, 12 Dec 2026 21:23:59 +0000"
+      },
+      {
+        "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+        "date": "Sat, 12 Dec 2026 10:01:26 +0000"
       },
       {
         "title": "ICE Claims Authority to Investigate Its Own Shootings",
@@ -141,34 +151,24 @@
         "date": "Sat, 12 Dec 2026 18:21:12 +0000"
       },
       {
-        "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
-        "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-        "date": "Sat, 12 Dec 2026 15:32:22 +0000"
+        "title": "Trump Expands Use of Political Appointees Across Federal Government",
+        "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+        "date": "Sat, 12 Dec 2026 10:00:26 +0000"
       },
       {
         "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
         "link": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-        "date": "Sat, 12 Dec 2026 19:00:01 +0000"
+        "date": "Sat, 12 Dec 2026 20:33:33 +0000"
       },
       {
-        "title": "What to Know About the Attack on a Milwaukee Mosque",
-        "link": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
-        "date": "Sat, 12 Dec 2026 12:13:46 +0000"
+        "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+        "link": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+        "date": "Sat, 12 Dec 2026 22:59:18 +0000"
       },
       {
         "title": "What We Know About the Suspect in the Mosque Shooting",
         "link": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html",
         "date": "Sat, 12 Dec 2026 03:50:51 +0000"
-      },
-      {
-        "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-        "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-        "date": "Sat, 12 Dec 2026 03:58:55 +0000"
-      },
-      {
-        "title": "Here’s How the United States Is Ruling Venezuela",
-        "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
-        "date": "Fri, 11 Dec 2026 23:54:12 +0000"
       }
     ],
     "The Guardian": [
@@ -215,44 +215,44 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
-        "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 18:28:55 +0000"
+        "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 23:06:57 +0000"
       },
       {
-        "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-        "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 18:12:54 +0000"
+        "title": "Tens of thousands rally against far-right AfD across Germany",
+        "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 22:55:58 +0000"
       },
       {
-        "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
-        "link": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 17:56:52 +0000"
+        "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+        "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 21:41:21 +0000"
       },
       {
-        "title": "Iran shuts down schools, offices as energy shortage bites",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 17:02:40 +0000"
+        "title": "Belgrade rallies to help victims of deadly factory explosions",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 21:38:38 +0000"
       },
       {
-        "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
-        "link": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 17:00:00 +0000"
+        "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 21:35:21 +0000"
       },
       {
-        "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 16:58:54 +0000"
+        "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 21:24:37 +0000"
       },
       {
-        "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-        "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 16:27:37 +0000"
+        "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+        "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 20:55:33 +0000"
       },
       {
-        "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
-        "link": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
-        "date": "Sat, 12 Dec 2026 16:19:13 +0000"
+        "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+        "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+        "date": "Sat, 12 Dec 2026 20:51:05 +0000"
       }
     ],
     "Financial Times": [
@@ -279,7 +279,7 @@
       {
         "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
         "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
-        "date": "Sat, 12 Dec 2026 17:11:14 GMT"
+        "date": "Sat, 12 Dec 2026 20:40:15 GMT"
       },
       {
         "title": "UK Atomic Energy Authority hit by cyber incident",
@@ -363,13 +363,13 @@
         "date": "Sat, 12 Dec 2026 11:04:00 +0000"
       },
       {
-        "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-        "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
         "date": "Sat, 12 Dec 2026 10:30:00 +0000"
       },
       {
-        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-        "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+        "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+        "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
         "date": "Sat, 12 Dec 2026 10:30:00 +0000"
       },
       {
@@ -384,6 +384,11 @@
       }
     ],
     "The Verge": [
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "date": "2026-12-12 19:13:02"
+      },
       {
         "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
         "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
@@ -418,14 +423,24 @@
         "title": "Time to get back into Fortnite",
         "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
         "date": "2026-12-12 13:00:00"
-      },
-      {
-        "title": "AI fan films have none of their low-budget predecessors’ human charm",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-        "date": "2026-12-12 12:00:00"
       }
     ],
     "TechCrunch": [
+      {
+        "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+        "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "date": "Sat, 12 Dec 2026 22:10:44 +0000"
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "date": "Sat, 12 Dec 2026 20:50:56 +0000"
+      },
+      {
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "date": "Sat, 12 Dec 2026 20:00:00 +0000"
+      },
       {
         "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
         "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
@@ -450,63 +465,48 @@
         "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
         "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
         "date": "Sat, 12 Dec 2026 16:12:00 +0000"
-      },
-      {
-        "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-        "date": "Sat, 12 Dec 2026 00:11:21 +0000"
-      },
-      {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-        "date": "Fri, 11 Dec 2026 20:57:05 +0000"
-      },
-      {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-        "date": "Fri, 11 Dec 2026 18:35:40 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-        "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-        "date": "Sat, 12 Dec 2026 18:43:23 +0000"
+        "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+        "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "date": "Sat, 12 Dec 2026 22:26:36 +0000"
       },
       {
-        "title": "OpenAI proves the abc conjecture [pdf]",
-        "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "date": "Sat, 12 Dec 2026 18:11:14 +0000"
+        "title": "BMDS – Bare Metal Do Stuff",
+        "link": "https://github.com/jthwho/bmds",
+        "date": "Sat, 12 Dec 2026 22:17:45 +0000"
       },
       {
-        "title": "QEMU is wasting your time",
-        "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-        "date": "Sat, 12 Dec 2026 17:52:08 +0000"
+        "title": "I found re-used images in Alzheimer's papers",
+        "link": "https://science.caseyhandmer.com/alzheimers/",
+        "date": "Sat, 12 Dec 2026 21:44:48 +0000"
       },
       {
-        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-        "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-        "date": "Sat, 12 Dec 2026 17:42:47 +0000"
+        "title": "Ask HN: How unsafe are old devices?",
+        "link": "https://news.ycombinator.com/item?id=50869932",
+        "date": "Sat, 12 Dec 2026 21:36:41 +0000"
       },
       {
-        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-        "link": "https://github.com/McFredward/TableTop-Beamer",
-        "date": "Sat, 12 Dec 2026 17:02:50 +0000"
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "date": "Sat, 12 Dec 2026 21:35:37 +0000"
       },
       {
-        "title": "Southern Ocean nears ominous shell-dissolving threshold",
-        "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-        "date": "Sat, 12 Dec 2026 15:44:21 +0000"
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "date": "Sat, 12 Dec 2026 21:13:04 +0000"
       },
       {
-        "title": "Where We Live, and Where We Don't",
-        "link": "https://wherewelive.bogachev.fr/",
-        "date": "Sat, 12 Dec 2026 15:10:30 +0000"
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "date": "Sat, 12 Dec 2026 21:00:02 +0000"
       },
       {
-        "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-        "link": "https://github.com/dadanobel/ptolemy",
-        "date": "Sat, 12 Dec 2026 14:46:13 +0000"
+        "title": "The Making of a Market Maker (2025)",
+        "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
+        "date": "Sat, 12 Dec 2026 20:57:52 +0000"
       }
     ],
     "Reddit": [
@@ -521,38 +521,43 @@
         "date": "2026-11-08 19:35:14"
       },
       {
+        "title": "Trump urged Zelenskyy to go to Moscow for direct talks with Putin",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yjagif/trump_urged_zelenskyy_to_go_to_moscow_for_direct/",
+        "date": "2026-12-12 18:33:10"
+      },
+      {
+        "title": "Macron Calls for Zelensky to Be Invited to G20 Summit",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yj8grc/macron_calls_for_zelensky_to_be_invited_to_g20/",
+        "date": "2026-12-12 17:04:45"
+      },
+      {
+        "title": "'As soon as they have peace, I'll go' — Trump responds to Zelensky invitation to visit Ukraine",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yjegn6/as_soon_as_they_have_peace_ill_go_trump_responds/",
+        "date": "2026-12-12 21:38:02"
+      },
+      {
         "title": "EU rules that all shops have to accept cash",
         "link": "https://www.reddit.com/r/worldnews/comments/1yizsw3/eu_rules_that_all_shops_have_to_accept_cash/",
         "date": "2026-12-12 09:14:15"
       },
       {
+        "title": "Finland Plans Drone-Powered ‘Kill Zone’ on Its Border With Russia, Drawing on Lessons From Ukraine",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yj82ua/finland_plans_dronepowered_kill_zone_on_its/",
+        "date": "2026-12-12 16:47:51"
+      },
+      {
         "title": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
         "link": "https://www.reddit.com/r/worldnews/comments/1yj0xuu/russian_chemical_power_plants_under_fire_in_mass/",
         "date": "2026-12-12 10:30:55"
-      },
-      {
-        "title": "Casualties increase to over 1,000, many fatalities feared after blast at Serbian explosives factory",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yj2xoj/casualties_increase_to_over_1000_many_fatalities/",
-        "date": "2026-12-12 12:37:42"
-      },
-      {
-        "title": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yj33j6/frances_m%C3%A9lenchon_still_eyes_quick_nato_exit/",
-        "date": "2026-12-12 12:47:26"
-      },
-      {
-        "title": "Zelenskyy: Putin's efforts to divide the West are yielding results",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yisfcj/zelenskyy_putins_efforts_to_divide_the_west_are/",
-        "date": "2026-12-12 01:53:12"
-      },
-      {
-        "title": "Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yj5yec/turkey_agrees_to_sell_russian_s400s_to_indonesia/",
-        "date": "2026-12-12 15:11:16"
       }
     ],
     "PCMag": [],
     "CNET": [
+      {
+        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/",
+        "date": "2026-12-12 21:11:41"
+      },
       {
         "title": "Microsoft Issues Patches for 2 Major Bugs Exploited by Hackers This Week",
         "link": "https://www.cnet.com/tech/services-and-software/microsoft-patches-2-major-bugs-exploited-hackers-this-week/",
@@ -587,11 +592,6 @@
         "title": "Apple Might Have Four Pro Models Next Year, Some With Curved Displays",
         "link": "https://www.cnet.com/tech/mobile/apple-four-iphone-pro-max-models-2027/",
         "date": "2026-12-11 22:36:49"
-      },
-      {
-        "title": "Amazon Extended Its Thank My Driver Promo: How to Tip Your Driver $5 for Free",
-        "link": "https://www.cnet.com/tech/tip-amazon-driver-free-thank-my-driver/",
-        "date": "2026-12-04 21:26:00"
       }
     ],
     "AP": [],
