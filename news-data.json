@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-13T18:37:25.558Z",
+  "updated": "2026-12-13T23:28:44.381Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "甘肃会宁清晨发生5.8级地震 中国地震局启动四级应急响应",
+        "link": "https://www.zaobao.com.sg/news/china/story20261214-10149496",
+        "date": "Sun, 13 Dec 2026 23:06:21 GMT"
+      },
+      {
+        "title": "习近平已抵达美国迈阿密",
+        "link": "https://www.zaobao.com.sg/news/china/story20261214-10149472",
+        "date": "Sun, 13 Dec 2026 22:48:13 GMT"
+      },
+      {
+        "title": "戴庆成：亮丽数据背后的香港“K型经济”",
+        "link": "https://www.zaobao.com.sg/news/china/story20261214-10148652",
+        "date": "Sun, 13 Dec 2026 21:00:00 GMT"
+      },
       {
         "title": "习近平启程赴美出席G20 分析： “习特四会”难有实质突破 维持关系稳定即达预期",
         "link": "https://www.zaobao.com.sg/news/china/story20261213-10148670",
@@ -28,24 +43,39 @@
         "title": "邱毅称国民党内有人不论选举输赢都要逼郑丽文下台",
         "link": "https://www.zaobao.com.sg/news/china/story20261213-10147587",
         "date": "Sun, 13 Dec 2026 12:03:00 GMT"
-      },
-      {
-        "title": "卢秀燕据报已向国民党内要角表态有意竞选总统",
-        "link": "https://www.zaobao.com.sg/news/china/story20261213-10148306",
-        "date": "Sun, 13 Dec 2026 11:01:00 GMT"
-      },
-      {
-        "title": "中国海警编队在黄岩岛海域公祭南京大屠杀死难者",
-        "link": "https://www.zaobao.com.sg/news/china/story20261213-10148299",
-        "date": "Sun, 13 Dec 2026 10:04:00 GMT"
-      },
-      {
-        "title": "中国多地密集推出“算力券” 算力政策从建设转向消费端",
-        "link": "https://www.zaobao.com.sg/news/china/story20261213-10147996",
-        "date": "Sun, 13 Dec 2026 09:46:20 GMT"
       }
     ],
     "Reuters": [
+      {
+        "title": "South Africa v Bangladesh T20 abandoned due to bad weather - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmpXbDZRLWNBemJONEpKamJieWh2ZElXc1VicUhCeGFpWUR0V0hGLTRSTFhsZkZuUTdZeHJDckxWMFRJLURHVFRTa3Y3aV9HcVRVOFZrVnFVck5lWmhHODZlMWlxQWN3WkNUNGlreEhrbnhJSktGLUIwWndCUHphakVLc2s3OGR4bkxDYlJTN1ZUbGVZNC00TmV5a3NpdnVKQ2c0eGtrSWZHZw?oc=5",
+        "date": "2026-12-13 19:38:09"
+      },
+      {
+        "title": "Odegaard double helps Arsenal smash Bournemouth, stretch lead to six points - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1hTbGc1d2NGM1pEZE41OWxzR3JKaVJRSHV1TmM0T2R4Wll4cDBuZFBNaHRxYmhKbFpacWluUl8zdFNyS0E4SC1iR3V6eE9QWGczQTFWOUlSZlNSMWlzY3BncEF0U0xSalNHcW1vNHdaQTRUNUI4RDVOSjlobnpyYUFOV2JlTkNTTU14eW1UWjEtTWxySWdjTlZ5YXNZbEFULUxqLWNqZmY0Y2taMkdfSl9KOE9VeWlfb3VQWmk3TQ?oc=5",
+        "date": "2026-12-13 18:55:20"
+      },
+      {
+        "title": "Bayern crisis deepens with 3-1 loss at Hoffenheim - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3l6NExGWG82SEpMSDhlT0VuVGJIbjF2dW0xSFpXdVVxQVVaejB0cVFBbXpQcG81R25VQkl4ZXpSbGFLZ1VBYldNa3JrN3F0M3dNOGpKMVhHYlhQOUlYVnZ1cm9XRUU3RWtBMU56VXYxc3NZMElVaXlVNGRYUkVENV82cGxXRFgtNlRlRmtpaVdfQXVhTFlIWElsRjA?oc=5",
+        "date": "2026-12-13 18:59:27"
+      },
+      {
+        "title": "US House to consider measures to fix 'problems' with farm bill, Speaker Johnson says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjJ5cENpSEhQR0xKeHduR2ZxMlJvSC1sTUxzRndEM3pkSUdZN2pKN1RKck5YWjU1UXZMSENoaE81eTFKMWFydTFVV0FFNTd0YjN0bnZ6amtNRVZEakJFYWlydEJIa2JDQnBpVEMyT3VtWEdJR0xrWU9ERURNc3RVbVlzM0c5RTl0WU5JdnlmTkpPdEFYQnZyUFVkdEdVSE9ocEFDTlJQUFl2YjRvV2ZCaW8zRWtOdmVCUHg5RW04NDBWYjVzWjNJ?oc=5",
+        "date": "2026-12-13 19:00:33"
+      },
+      {
+        "title": "Britain lobbies NATO to broaden definition of defence spending, FT reports - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjRTWEE1SVB3LW5uaGRsTlNfREgtdkp0OGNIVUNDcl9XNkxnMWNhMlVyUC1QQjVqT0ZXelh3ZjJ4Zlp6amVabkEzU0pMNEk4cTFVVl9LRUFDeER6VUdqNl9LZWxtWTMtdWZUR3RodEdUQTE0d3VSU0tmdWxhV28tTWdYS0tjQ1VVMWRWOEQzYzk5Y2lNR0NGS2d2Q2lzQzVYV2pweG82d0RQZGtVb1E?oc=5",
+        "date": "2026-12-13 19:44:14"
+      },
+      {
+        "title": "India's SpiceJet names SRGA &amp; Co as new auditor in race to file results, raise cash - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGdzOVhQbDNTTkpQcklCMTlHS2FSRzFkUFl2TklhekIyXzRralZSNUVQWFkyNjRZUkttU2MzZGNHZHctaEpZRkh6Mk9LbDJGbGRfVlJ1RjBFenpCN3FKbnlvdE9TRzlMT0RSalhEckpGdFY0TkpWTy1iYVZNMkZfbkZHcmlBSzVpS0Y5aXJvWTlMeVFWb1hLMVJtekNscUc2bUQxc0ZJRHZoUjlrUERNVTdxd3A2UW9pUEE?oc=5",
+        "date": "2026-12-13 19:05:14"
+      },
       {
         "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
@@ -55,53 +85,38 @@
         "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
         "date": "2026-12-13 13:14:01"
-      },
-      {
-        "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-        "date": "2026-12-13 13:17:03"
-      },
-      {
-        "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-        "date": "2026-12-13 12:59:49"
-      },
-      {
-        "title": "Key facts about Serbia's Baric explosives complex - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1BzNHp1UWhmU1poeDEtUW1oaXhCZUp5TUN0ZlN0YjFyTWhRQk5SdVV0VjlwakhXdXhTN096blV1ZXJMY19sSHZLV1Z0b0NuZTNUVzJTQUowaTIwZ3JGand3aDJVX0x1aFIwSHhLVXhGaTRwbHg5dUZEWDlNdk1KTjlwVFlFQ2lVME1RYkhmUVh0ZGRJZ0hNUWFrT3NwLTVRZ2c?oc=5",
-        "date": "2026-12-13 13:06:58"
-      },
-      {
-        "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
-        "date": "2026-12-13 13:07:02"
-      },
-      {
-        "title": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVWVFlKNV9lMU9raXdsTDA5RjdIaGRwbllXaEpIZjJRdlpaNVhvZ2ZqVHdxNDJ5NnNraUp1bERUNXlacndCRDV5LWQySzRKdDVGbUtkdEV0RFA3TWlhVXpidXNiandtanIwdXpINkJpbGVmejhGdk04Z0x6ZmhpbVVIekwxSkJmbnl6djc1c3ZnS3pQT0ZGTzdoazB6bm8zLXMtSEJTZEFWbkQ1eEVoVWtmVWZieThWWnk5eA?oc=5",
-        "date": "2026-12-13 13:40:31"
-      },
-      {
-        "title": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEQ4ZnNFX3l4VG5NVklVXzBQd3ROV2hvdDRjWG5JNVhQQmdweUctTFpweFA5bzJjLUFnUzdRSHJfMkl6U1pndUdMSk9qQ2NBMGg2ZUhZbUVCMmhZdm5seEFWQnQzVG5QSVpaX0xtVk1EYXNUajBENy04SXRMLW11TlRQM0xuNl9aTHhFSU04U184VTNqeUJxeXJxOGFDaDBUUUtEcGt5U2JNYUZYajZyZ1F4NjdtR3NiNGFv?oc=5",
-        "date": "2026-12-13 13:12:55"
       }
     ],
     "BBC News": [
+      {
+        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 20:59:41 GMT"
+      },
       {
         "title": "Widespread damage seen in town of Baric after factory explosion",
         "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
         "date": "Sun, 13 Dec 2026 12:57:57 GMT"
       },
       {
-        "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
-        "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 06:01:25 GMT"
+        "title": "Burnham will stay and call out Putin if he joins G20 via video",
+        "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 21:36:18 GMT"
       },
       {
-        "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-        "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 17:44:26 GMT"
+        "title": "Kane wins BBC Sports Personality of the Year 2026",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 19:42:44 GMT"
+      },
+      {
+        "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+        "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 19:02:42 GMT"
+      },
+      {
+        "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+        "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 18:45:13 GMT"
       },
       {
         "title": "TV actor Lee Majors dies aged 87",
@@ -109,41 +124,16 @@
         "date": "Sun, 13 Dec 2026 16:43:12 GMT"
       },
       {
-        "title": "Lacey Turner quit Strictly with suspected broken rib",
-        "link": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 16:28:26 GMT"
-      },
-      {
-        "title": "Ten-year plan will repair 'social vandalism' of austerity, says PM",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 15:10:36 GMT"
-      },
-      {
-        "title": "Archbishop of Westminster Richard Moth to become Cardinal",
-        "link": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 16:14:56 GMT"
-      },
-      {
-        "title": "Man charged after allegedly spitting at statue of murdered MP, Sir David Amess",
-        "link": "https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss",
-        "date": "Sun, 13 Dec 2026 13:19:21 GMT"
+        "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+        "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+        "date": "Sun, 13 Dec 2026 21:00:24 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.",
-        "link": "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html",
-        "date": "Sun, 13 Dec 2026 18:15:02 +0000"
-      },
-      {
-        "title": "TMZ Is Humanizing Congress, One iPhone Interview at a Time",
-        "link": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
-        "date": "Sun, 13 Dec 2026 13:26:20 +0000"
-      },
-      {
-        "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
-        "link": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
-        "date": "Sun, 13 Dec 2026 10:00:45 +0000"
+        "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+        "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+        "date": "Sun, 13 Dec 2026 22:44:25 +0000"
       },
       {
         "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
@@ -156,19 +146,29 @@
         "date": "Sun, 13 Dec 2026 10:01:00 +0000"
       },
       {
-        "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
-        "link": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
-        "date": "Sun, 13 Dec 2026 18:01:15 +0000"
+        "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+        "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
+        "date": "Wed, 09 Dec 2026 19:56:02 +0000"
       },
       {
-        "title": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
-        "link": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html",
-        "date": "Sun, 13 Dec 2026 15:13:05 +0000"
+        "title": "Philadelphia to Host 2028 Democratic National Convention",
+        "link": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+        "date": "Sun, 13 Dec 2026 23:21:12 +0000"
       },
       {
-        "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-        "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-        "date": "Sun, 13 Dec 2026 12:24:11 +0000"
+        "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
+        "link": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+        "date": "Sun, 13 Dec 2026 21:58:59 +0000"
+      },
+      {
+        "title": "Schumer and Gillibrand Face Scrutiny Over Family Ties to Tech and A.I.",
+        "link": "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html",
+        "date": "Sun, 13 Dec 2026 18:15:02 +0000"
+      },
+      {
+        "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
+        "link": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+        "date": "Sun, 13 Dec 2026 22:02:29 +0000"
       }
     ],
     "The Guardian": [
@@ -215,51 +215,51 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 18:21:32 +0000"
+        "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+        "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 22:29:02 +0000"
       },
       {
-        "title": "Republicans win final two seats in US Congress",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 17:29:40 +0000"
+        "title": "Indonesia military helicopter crash kills six soldiers, injures another",
+        "link": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 22:00:35 +0000"
       },
       {
-        "title": "Somalia relaunches national airline after 35-year absence from the skies",
-        "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:58:28 +0000"
+        "title": "Somalia relaunches its national airline after a 35-year hiatus",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 21:59:16 +0000"
       },
       {
-        "title": "India and Canada strike landmark trade deal after years of tensions",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:55:58 +0000"
+        "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 21:55:19 +0000"
       },
       {
-        "title": "France’s Greens vote to back Melenchon for president",
-        "link": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:47:06 +0000"
+        "title": "Crystal Palace beat Manchester United 2-1 in Premier League relegation spar",
+        "link": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 21:29:51 +0000"
       },
       {
-        "title": "Iran’s FM makes historic Libya visit in push for African ties",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:41:14 +0000"
+        "title": "French right-wing presidential candidate draws 15,000 people in first rally",
+        "link": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 20:43:26 +0000"
       },
       {
-        "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-        "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:39:22 +0000"
+        "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+        "link": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 20:30:08 +0000"
       },
       {
-        "title": "Jerusalem Daily: Israelis protest new government",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
-        "date": "Sun, 13 Dec 2026 16:32:36 +0000"
+        "title": "Hondurans burn sculpture of a Palestinian girl in anti-war protest",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
+        "date": "Sun, 13 Dec 2026 20:22:18 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Kremlin-backed fintech laundered $10bn using Tether",
-        "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-        "date": "Sun, 13 Dec 2026 05:00:09 GMT"
+        "title": "Chip-backed AI debt deals surpass $200bn",
+        "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+        "date": "Sun, 13 Dec 2026 21:00:07 GMT"
       },
       {
         "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
@@ -277,24 +277,24 @@
         "date": "Sun, 13 Dec 2026 12:00:09 GMT"
       },
       {
-        "title": "UK lobbies Nato to broaden definition of defence spending",
-        "link": "https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1",
-        "date": "Sun, 13 Dec 2026 18:00:07 GMT"
+        "title": "Burnham and von der Leyen will not boycott Putin’s G20 summit video call",
+        "link": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e?syn-25a6b1a6=1",
+        "date": "Sun, 13 Dec 2026 20:30:12 GMT"
       },
       {
         "title": "Serbia steps up security as it seeks cause of arms factory explosions",
         "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
-        "date": "Sun, 13 Dec 2026 16:50:11 GMT"
+        "date": "Sun, 13 Dec 2026 18:29:31 GMT"
       },
       {
-        "title": "Burnham’s 10-year plan looks to squeeze empty shops and revive libraries",
-        "link": "https://www.ft.com/content/f45dfbb5-0dfa-45da-9e6b-827a11f80af2?syn-25a6b1a6=1",
-        "date": "Sun, 13 Dec 2026 10:52:34 GMT"
+        "title": "Burnham says he probably met Man United more than Man City",
+        "link": "https://www.ft.com/content/18ce94e7-ed1c-4550-b8d3-af830fd692e3?syn-25a6b1a6=1",
+        "date": "Sun, 13 Dec 2026 21:00:07 GMT"
       },
       {
-        "title": "Everybody should have a 10-year plan",
-        "link": "https://www.ft.com/content/53b656af-955c-4474-9fd6-76dedeb1b5e0?syn-25a6b1a6=1",
-        "date": "Sun, 13 Dec 2026 13:00:07 GMT"
+        "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
+        "link": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
+        "date": "Sun, 13 Dec 2026 14:53:51 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -385,6 +385,11 @@
     ],
     "The Verge": [
       {
+        "title": "Justice made more music for GTA VI than the rest of their albums combined",
+        "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+        "date": "2026-12-13 19:43:13"
+      },
+      {
         "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
         "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
         "date": "2026-12-13 15:34:23"
@@ -418,14 +423,29 @@
         "title": "Researchers derailed AI cyberattacks with video games",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
         "date": "2026-12-12 19:13:02"
-      },
-      {
-        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-        "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-        "date": "2026-12-12 18:00:00"
       }
     ],
     "TechCrunch": [
+      {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "date": "Sun, 13 Dec 2026 21:51:05 +0000"
+      },
+      {
+        "title": "The best apps to make new friends right now",
+        "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+        "date": "Sun, 13 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "date": "Sun, 13 Dec 2026 19:33:17 +0000"
+      },
+      {
+        "title": "The quiet DC outfit that helped crack open Megaspeed says it&#8217;s &#8216;just the tip of the iceberg&#8217;",
+        "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+        "date": "Sun, 13 Dec 2026 18:46:34 +0000"
+      },
       {
         "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
         "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
@@ -445,68 +465,48 @@
         "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
         "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
         "date": "Sat, 12 Dec 2026 22:10:44 +0000"
-      },
-      {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "date": "Sat, 12 Dec 2026 20:50:56 +0000"
-      },
-      {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-        "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-        "date": "Sat, 12 Dec 2026 20:00:00 +0000"
-      },
-      {
-        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-        "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-        "date": "Sat, 12 Dec 2026 18:06:17 +0000"
-      },
-      {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "date": "Sat, 12 Dec 2026 18:00:00 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-        "link": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-        "date": "Sun, 13 Dec 2026 17:06:04 +0000"
+        "title": "Kaiser nurses set to strike over AI",
+        "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+        "date": "Sun, 13 Dec 2026 22:58:35 +0000"
       },
       {
-        "title": "Rust Needs to Decentralize",
-        "link": "https://jyn.dev/rust-needs-to-decentralize/",
-        "date": "Sun, 13 Dec 2026 15:46:35 +0000"
+        "title": "Native macOS on OnePlus Pad 2 Pro",
+        "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+        "date": "Sun, 13 Dec 2026 21:00:41 +0000"
       },
       {
-        "title": "First Steps on a New Server",
-        "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-        "date": "Sun, 13 Dec 2026 14:28:14 +0000"
+        "title": "OpenDNS Service Unavailable to Users in Belgium",
+        "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+        "date": "Sun, 13 Dec 2026 21:00:34 +0000"
       },
       {
-        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-        "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-        "date": "Sun, 13 Dec 2026 14:26:20 +0000"
+        "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+        "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+        "date": "Sun, 13 Dec 2026 21:00:31 +0000"
       },
       {
-        "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-        "link": "https://hackios.appaiproxy.com/",
-        "date": "Sun, 13 Dec 2026 14:21:09 +0000"
+        "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+        "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+        "date": "Sun, 13 Dec 2026 20:14:45 +0000"
       },
       {
-        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-        "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-        "date": "Sun, 13 Dec 2026 14:14:38 +0000"
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "link": "https://news.ycombinator.com/item?id=50880426",
+        "date": "Sun, 13 Dec 2026 19:58:37 +0000"
       },
       {
-        "title": "Ask HN: Best Podcasts of 2026?",
-        "link": "https://news.ycombinator.com/item?id=50876124",
-        "date": "Sun, 13 Dec 2026 13:22:22 +0000"
+        "title": "Global Azure Outage",
+        "link": "https://azure.status.microsoft/en-us/status",
+        "date": "Sun, 13 Dec 2026 19:57:19 +0000"
       },
       {
-        "title": "Apple's password reset is offline with error 503",
-        "link": "https://iforgot.apple.com/",
-        "date": "Sun, 13 Dec 2026 12:37:27 +0000"
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "date": "Sun, 13 Dec 2026 19:39:58 +0000"
       }
     ],
     "Reddit": [
@@ -554,6 +554,11 @@
     "PCMag": [],
     "CNET": [
       {
+        "title": "If Consumers Won’t Pay for AI, Who Will?",
+        "link": "https://www.cnet.com/tech/services-and-software/pay-ai-models-subscriptions-tokens/",
+        "date": "2026-12-08 22:46:20"
+      },
+      {
         "title": "This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look",
         "link": "https://www.cnet.com/tech/dji-china-headquarters-sky-city/",
         "date": "2026-12-13 18:00:00"
@@ -587,11 +592,6 @@
         "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 12, #810",
         "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-12-puzzle-810/",
         "date": "2026-12-12 03:59:07"
-      },
-      {
-        "title": "The Darkest Days Are Upon Us. Here’s When the 2026 Winter Solstice Turns the Tide",
-        "link": "https://www.cnet.com/science/longest-night-guide-to-the-winter-solstice/",
-        "date": "2025-12-05 22:23:25"
       }
     ],
     "AP": [],
