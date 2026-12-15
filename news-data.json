@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-15T16:19:00.408Z",
+  "updated": "2026-12-15T23:55:57.577Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "杨丹旭：中美G20峰会同场不同调",
+        "link": "https://www.zaobao.com.sg/news/china/story20261216-10160102",
+        "date": "Tue, 15 Dec 2026 21:00:00 GMT"
+      },
       {
         "title": "据报双城论坛首次由艺人主持 陶晶莹将担纲",
         "link": "https://www.zaobao.com.sg/news/china/story20261215-10160091",
@@ -38,137 +43,132 @@
         "title": "李家超：驻港公司达1万1810家 连续三年创新高",
         "link": "https://www.zaobao.com.sg/news/china/story20261215-10158654",
         "date": "Tue, 15 Dec 2026 12:14:41 GMT"
-      },
-      {
-        "title": "费胜潮任中国外交部翻译司司长",
-        "link": "https://www.zaobao.com.sg/news/china/story20261215-10157295",
-        "date": "Tue, 15 Dec 2026 11:45:00 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Volkswagen, workers clash in latest round of cost-cutting talks as strikes draw closer - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOUJCU0RycU9DTkY5Q1hhdUpKbURGTXpUTk11cVJUNHdOX2tic3V1eklxS2RoSFJ5TzZlVnM0OENnOGs1SVlBTmdjb1E3UHVCNTR5LVA5UWFISTdPaEFtaWVwdGxQMUlkZUppX2ZhM1VoU0FPbll0dWFfaV9OOXNscGt5V2lHWFdoN3FhUGItSjJaTkZOMlk4aHFhOXZfTUF4NHl4em1JRWJ4Nm9XdmZtOEJPSlhqZUVfMjRKcXc4WQ?oc=5",
-        "date": "2026-12-15 13:06:09"
+        "title": "World leaders chart independent course at Trump's G20 summit - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+        "date": "2026-12-15 19:32:09"
       },
       {
-        "title": "Egypt's electric motorbike market boosted by fuel price hikes - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnhCdWVxMnBhamVCQm1ncC1waVVzelFJUW5CclBscTh1SjZKZlVxcmM0dEM1V3FPei1DT1JkVXE2S09rLTM3M0FUYlRsTFg3QTFKcENpdEZxZ3VuZXJwUGdBOWxqdElGZFd6d09wU1FBMkU5eG5adzNFeU1wcUZqRllVbWdfczJkQjZtVmtsTXBUSEpjQ00tRXpkaHcyeEItTmhhSmllT0FTZVYwQlE?oc=5",
-        "date": "2026-12-15 12:55:29"
+        "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+        "date": "2026-12-15 19:05:28"
       },
       {
-        "title": "Leonardo CEO says it's a priority to keep Avio resources in Italy - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGpfZGwxRHRsZkh0dlBSTG9kb0Mzdk15dzdjbUxsZEE2SHlHY3dJX1IwenJJRFdBU2ZXWDR1aS1EUEtuRFZoY1Y2dEdaZFdBR0twbnNHZVEzeEVRSkFwUFlpSTNDaml1cEZsallfMFlvVmhMb3BFNUNlWldicjEteGxKbVBZa2YyR3pLREh1QkNfalRsWlU0aUFWdUdGX2tINHhsblFpb0FkVEx4aTlwRFBSb3ZpcXV5NlQ4?oc=5",
-        "date": "2026-12-15 13:37:10"
+        "title": "Major broadcasters urge appeals court to revisit NFL 'Sunday Ticket' ruling - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3gzVFhZbTlrMGtWTVVldDJ1SlIzNkY2QnZYNklEYk1qWm56anF5VHItZ085T0kyelZ2dHRDMTRvMXFHRXJCQnBBZllrdmxjSkRjakh0VGNUaDJEMGFqVzFzcmpTUzRnV3RnUi1rMW85UHAtWUMxakgwLXgySmFKSXY0RTUwTldKT1pCamFBRFJRSzhpQnlwN043Ymw4ZWlxTG9rOVUyUWg4NnpyLXZPUTROUFRQZmx1WUN5VHpGbTg?oc=5",
+        "date": "2026-12-15 18:57:44"
       },
       {
-        "title": "Armani close to stake sale to L'Oreal, Essilux, valuing group at €5.3 billion, sources say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXg1YkJhUC10cThFY2xMS21xeFNvUEd1ekxYcm1mRVVsRm9WdTA1cnR5NEJReTVqMGJhN1d1Xy1JbEt0bkM5X1JhMkw1YXhtSU5kemVSaE5WUGVsNnh3RjZ6bDlla1U5c19DaEVOQTAyRUdhd003YW1GeXliNXJlUmhibF9HVzJSeEtzQ2JBRjVJRnZhZ29OTUtoNHdCdjhCRWJ4TVVkNHpqdDFZb1ptLQ?oc=5",
-        "date": "2026-12-15 13:21:27"
+        "title": "Greece votes on 2027 budget targeting living costs ahead of elections - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUxKZUpZVEpUakpfTlpkeV9zMzJGY3VCdk1wMW96MnB0bWpHRC1XSVBjSDIzZExuV3VwX2JYVkYtNC1ib1N0MWdEVDJDOERhaGgtUlZvSmQ1ZDdDaUtidTVLRk50eElQbmlpVzJNa2w4MGc0YlFTM2huWFpaUVRZN3lfbjV3QzliNGZocHdNUk5VNnBfTVpiYVhBMTQ1c3MwQjRHLXRtV0dYYTkyLWtGVVotVDVtaDQ?oc=5",
+        "date": "2026-12-15 19:14:29"
       },
       {
-        "title": "Swedish school sword attack may have been act of terrorism, prosecutor says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnJJOHNpZkZrZEhZRmJGRndYdWVRR2hqWEtWTWZNYjdsaHl4aGtKdENiSlh0OUt6MlhoOEdMS2Fubkd4MjNpTUZ2OTc0TGZDd3JYVERocVNzYjVqd3BZYmV5WG85QmVveXJBUDJsN0RUd1Q2V2x6Q1NiMkYtVXRkcUZOV216ekRXQy1vbWVJSGRfWDVSd0VmZ09va2R2VVRBRW5NRW05NUpJNzZfR0JQQ1gxdw?oc=5",
-        "date": "2026-12-15 13:08:15"
+        "title": "UFC coach, fighters plead not guilty in alleged fixing case - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRExKNDhKLWVibzhjMFZGSWUybWNVMUJxVVpHX2c4cUNnbTFKYWRlRWNKcVFLbW5xWWZkRWhqUDZlemtucWhDLXlNaVR4cW1DSktkSTVzTHdhYzFtYTdZd0NDR21qV3AzUkgxUE1nelBkQVBucVVOMnljSkt4SzNST1hGMVdkZnZTdkNrMk16b0wyVFV2N2VBZ2hLSHJINVY3Q0paeU5uVDBFdXMt?oc=5",
+        "date": "2026-12-15 19:10:33"
       },
       {
-        "title": "UK's Sainsbury's says customer data exposed in cyberattack - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2FaWTM4ZFU4UVI5Nk5WaDdmakxHclZITTBOV05rWGJ4bUZCX0VqbkQ2UWJRMlU0bFdFVHlGS1RBRHNsMDVnM3cwMWw4WmlfMnhhYWxyY1c2azBDMkZsS0V0ZXpSWEEzLW1MekVKOHpBZnIzdTI0X2RHYld6anE0RUVnaDhQR1pVZF9RTFNhd0VSSUtDT1M4VXM5U1VGNE5oWjJzQ2M5VTRDLUo2NV9ObFJn?oc=5",
-        "date": "2026-12-15 13:06:44"
+        "title": "Argentina monthly inflation slows to 1.5% in November - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2hJMnI5cVd0M1AwMXdaMU55dWdhbVNQVTRLbno3YkhrbGp6bjB3dzNlN0VEOTZVYUNuMzFNclRmbDV6dGxjbUdpcDVJSlZ3NDNmRW84N2xBYmpPQzFFZUtPeHo1dG1Lc1dHUW5DR2NxSWZXZGR0YmtCb0I5VkRMbkxKZ25oSWNPeWJoLXRNdGhyc1FtYUY0akR1M08?oc=5",
+        "date": "2026-12-15 19:13:02"
+      },
+      {
+        "title": "Pictures of the year: Fashion - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nWEVqT2tVT2lxZGU1N21DeFRrUUpzeVVKTXNaajF4YllRNUJvMEtaRnlqMlJ2Zl9LbkhWaTVScXdvaktDRl9ONkdFRnJDOENYLUdWNU4tN0EyMkpUV0JFR0Z2b2ZnM2pjNm0zOVdUZlJ6RVRz?oc=5",
+        "date": "2026-12-15 19:17:00"
       },
       {
         "title": "Transcript - Reuters - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1NsY0REX29aNVRYWWp0OHJ2UG10dkF4bWdGQmZ2c1lKc3ZRa0hycktqaWZCSDl5M3lCdk5PYk1qWWlMNXY2ZGFSM0tZZjBlcjEwNi1PX3REMS16WVQzb29ib1BTNnVQSEU4d3dNRVBFaXZvbUpZSzJ2R01BbDFaOUlfemVpazhOLURn?oc=5",
-        "date": "2026-12-15 13:00:00"
-      },
-      {
-        "title": "Nucor names president Stephen Laxton as next CEO - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRWhmb09YcmhOVnFVY2FSQkxCY3JhUEM4UXBSOEZYMV9YdHp3ZEpmekI3UEltV0NUMjZkd3YzNnNqMjVTWGJFOXhxMEt6TU1MNTFRTGR2M05NRG56c1NibTVHQy1oNzNzWXhvOW1hME8ybF94TkUxcGtqNlJDUnpiczdVMndyS3A4Q3RKZFUtYzRpWklTeElkMnFNcjVrQWtsMGtn?oc=5",
-        "date": "2026-12-15 13:26:52"
+        "date": "2026-12-15 19:00:00"
       }
     ],
     "BBC News": [
       {
-        "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 15:29:40 GMT"
+        "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+        "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 22:00:03 GMT"
       },
       {
-        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-        "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 13:58:14 GMT"
+        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+        "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 22:17:57 GMT"
       },
       {
-        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-        "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 10:02:22 GMT"
+        "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+        "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 17:34:50 GMT"
       },
       {
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 15:28:02 GMT"
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 18:22:58 GMT"
       },
       {
-        "title": "Three people injured after planes clip tails at JFK airport in New York",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 12:51:18 GMT"
+        "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+        "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 17:42:03 GMT"
       },
       {
-        "title": "Clare Balding named as new Desert Island Discs presenter",
-        "link": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 13:04:13 GMT"
+        "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+        "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 19:11:15 GMT"
       },
       {
-        "title": "Oklahoma town reels after police force quits following violent traffic stop",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 11:00:17 GMT"
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 18:02:43 GMT"
       },
       {
-        "title": "Nurses and midwives warned against snooping on patient records",
-        "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 15 Dec 2026 11:00:43 GMT"
+        "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 15 Dec 2026 17:24:07 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-        "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-        "date": "Tue, 15 Dec 2026 10:02:23 +0000"
+        "title": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
+        "link": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
+        "date": "Tue, 15 Dec 2026 17:52:22 +0000"
       },
       {
-        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-        "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-        "date": "Mon, 14 Dec 2026 23:06:59 +0000"
+        "title": "The U.S. Has the Chips but China Controls the Robots",
+        "link": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+        "date": "Tue, 15 Dec 2026 23:47:53 +0000"
       },
       {
-        "title": "The Universities Coming Out Ahead Under Trump",
-        "link": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-        "date": "Tue, 15 Dec 2026 01:00:12 +0000"
+        "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+        "link": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+        "date": "Tue, 15 Dec 2026 21:04:38 +0000"
       },
       {
-        "title": "‘The Holiday’ Is 20 Years Old. Let’s Chat About It.",
-        "link": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
-        "date": "Mon, 14 Dec 2026 15:21:51 +0000"
+        "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+        "date": "Tue, 15 Dec 2026 22:39:43 +0000"
       },
       {
-        "title": "‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film",
-        "link": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
-        "date": "Tue, 08 Dec 2026 20:49:12 +0000"
+        "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
+        "date": "Tue, 15 Dec 2026 22:49:07 +0000"
       },
       {
-        "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
-        "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-        "date": "Tue, 15 Dec 2026 03:00:19 +0000"
+        "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+        "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+        "date": "Tue, 15 Dec 2026 21:15:38 +0000"
       },
       {
-        "title": "Universal Child Care in New York May Depend on a ‘Volatile Source of Money’",
-        "link": "https://www.nytimes.com/2026/12/15/nyregion/salt-tax-workaround.html",
-        "date": "Tue, 15 Dec 2026 14:38:16 +0000"
+        "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+        "date": "Tue, 15 Dec 2026 23:52:48 +0000"
       },
       {
-        "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-        "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-        "date": "Tue, 15 Dec 2026 03:32:34 +0000"
+        "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+        "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+        "date": "Tue, 15 Dec 2026 19:56:31 +0000"
       }
     ],
     "The Guardian": [
@@ -198,73 +198,78 @@
         "date": "2026-12-14 05:00:27"
       },
       {
+        "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+        "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+        "date": "2026-12-15 17:31:49"
+      },
+      {
         "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
         "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
         "date": "2026-12-15 13:59:12"
       },
       {
-        "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+        "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
         "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
         "date": "2026-12-15 13:52:00"
-      },
-      {
-        "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-        "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-        "date": "2026-12-14 20:12:46"
       }
     ],
     "Al Jazeera": [
       {
-        "title": "Planes collide at JFK Airport, injuring three",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 16:06:23 +0000"
+        "title": "Protesters target British company with links to Israeli arms firm",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 23:38:09 +0000"
       },
       {
-        "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 16:01:34 +0000"
+        "title": "EU seeks ban on AI use to discipline, fire employees",
+        "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 23:29:56 +0000"
       },
       {
-        "title": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 16:00:07 +0000"
+        "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+        "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 23:24:19 +0000"
       },
       {
-        "title": "More than 50 injured in explosion at concert in Colombia",
-        "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 15:53:26 +0000"
+        "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 23:22:31 +0000"
       },
       {
-        "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
-        "link": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 15:37:36 +0000"
+        "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+        "link": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 22:40:47 +0000"
       },
       {
-        "title": "Woman and child narrowly escape oncoming train in Australia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 15:24:36 +0000"
+        "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+        "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 22:23:41 +0000"
       },
       {
-        "title": "Israeli FM tells EU settler violence should be stopped",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 15:06:34 +0000"
+        "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+        "link": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 22:03:24 +0000"
       },
       {
-        "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-        "date": "Tue, 15 Dec 2026 15:02:43 +0000"
+        "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+        "date": "Tue, 15 Dec 2026 22:00:42 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "UK regulator ditches £9.1bn car finance compensation scheme",
-        "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-        "date": "Tue, 15 Dec 2026 14:26:08 GMT"
-      },
-      {
-        "title": "Trump to meet Xi at G20 in Miami",
+        "title": "Trump says Zelenskyy should resign to secure peace in Ukraine",
         "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
         "date": "Tue, 15 Dec 2026 13:19:15 GMT"
+      },
+      {
+        "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+        "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+        "date": "Tue, 15 Dec 2026 23:49:03 GMT"
+      },
+      {
+        "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+        "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+        "date": "Tue, 15 Dec 2026 22:21:59 GMT"
       },
       {
         "title": "Whoever masters AI phobia will succeed Trump",
@@ -277,9 +282,9 @@
         "date": "Tue, 15 Dec 2026 05:00:28 GMT"
       },
       {
-        "title": "BP shrinks oil output in CEO’s strategy overhaul",
-        "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-        "date": "Tue, 15 Dec 2026 13:38:04 GMT"
+        "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
+        "link": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+        "date": "Tue, 15 Dec 2026 19:45:11 GMT"
       },
       {
         "title": "UK state pension may be too low due to pay data errors",
@@ -290,11 +295,6 @@
         "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
         "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
         "date": "Tue, 15 Dec 2026 10:10:46 GMT"
-      },
-      {
-        "title": "Dubai investment group failures leave thousands chasing their savings",
-        "link": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
-        "date": "Tue, 15 Dec 2026 05:00:09 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -343,6 +343,26 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+        "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+        "date": "Tue, 15 Dec 2026 20:01:22 +0000"
+      },
+      {
+        "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+        "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+        "date": "Tue, 15 Dec 2026 19:03:50 +0000"
+      },
+      {
+        "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+        "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+        "date": "Tue, 15 Dec 2026 17:24:20 +0000"
+      },
+      {
+        "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+        "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+        "date": "Tue, 15 Dec 2026 16:42:22 +0000"
+      },
+      {
         "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
         "link": "https://www.wired.com/story/science-corp-living-brain-implant/",
         "date": "Tue, 15 Dec 2026 16:00:00 +0000"
@@ -361,152 +381,132 @@
         "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
         "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
         "date": "Tue, 15 Dec 2026 11:30:00 +0000"
-      },
-      {
-        "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-        "link": "https://www.wired.com/story/gifts-for-parents-2026/",
-        "date": "Tue, 15 Dec 2026 11:15:00 +0000"
-      },
-      {
-        "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-        "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
-        "date": "Tue, 15 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-        "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
-        "date": "Tue, 15 Dec 2026 10:45:00 +0000"
-      },
-      {
-        "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-        "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
-        "date": "Tue, 15 Dec 2026 10:45:00 +0000"
       }
     ],
     "The Verge": [
       {
-        "title": "Public’s new trading platform is built around AI",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-        "date": "2026-12-15 16:03:16"
+        "title": "Gemini’s computer use is now free on Mac",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "date": "2026-12-15 21:45:14"
       },
       {
-        "title": "The Dia browser is going all in on the split screen",
-        "link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
-        "date": "2026-12-15 15:30:00"
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "date": "2026-12-15 21:09:49"
       },
       {
-        "title": "Tesla gets the green light for FSD rollout in Europe",
-        "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
-        "date": "2026-12-15 14:57:35"
+        "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+        "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+        "date": "2026-12-15 20:30:00"
       },
       {
-        "title": "Apple begins shipping Mac Minis assembled in Houston",
-        "link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-        "date": "2026-12-15 14:27:48"
+        "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+        "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+        "date": "2026-12-15 19:33:05"
       },
       {
-        "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-        "link": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
-        "date": "2026-12-15 14:18:38"
+        "title": "Bluesky gets an edit button",
+        "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+        "date": "2026-12-15 19:15:36"
       },
       {
-        "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-        "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-        "date": "2026-12-15 12:00:00"
+        "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+        "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+        "date": "2026-12-15 19:04:36"
       },
       {
-        "title": "In 2026, AI entertainment was still too sloppy for its own good",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-        "date": "2026-12-15 12:00:00"
+        "title": "Of course the Avengers sat down with Kai Cenat",
+        "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+        "date": "2026-12-15 19:00:00"
       },
       {
-        "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-        "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-        "date": "2026-12-15 11:30:59"
+        "title": "AI is getting smarter — and better at hiding what it’s up to",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "date": "2026-12-15 19:00:00"
       }
     ],
     "TechCrunch": [
       {
-        "title": "Apple expands the App Store&#8217;s business model by letting devs offer group subscriptions",
-        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-        "date": "Tue, 15 Dec 2026 16:07:47 +0000"
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "date": "Tue, 15 Dec 2026 23:48:41 +0000"
       },
       {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "date": "Tue, 15 Dec 2026 15:11:14 +0000"
+        "title": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuation",
+        "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "date": "Tue, 15 Dec 2026 23:35:00 +0000"
       },
       {
-        "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-        "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-        "date": "Tue, 15 Dec 2026 15:02:42 +0000"
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "date": "Tue, 15 Dec 2026 21:34:10 +0000"
       },
       {
-        "title": "MetLife confirms data breach after November cyberattack",
-        "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-        "date": "Tue, 15 Dec 2026 14:28:43 +0000"
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "date": "Tue, 15 Dec 2026 20:49:47 +0000"
       },
       {
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-        "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-        "date": "Tue, 15 Dec 2026 14:00:00 +0000"
+        "title": "Will a cuter robot get physical AI into homes faster?",
+        "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+        "date": "Tue, 15 Dec 2026 20:28:45 +0000"
       },
       {
-        "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-        "date": "Tue, 15 Dec 2026 12:41:58 +0000"
+        "title": "AI agents are running into a busywork problem",
+        "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+        "date": "Tue, 15 Dec 2026 19:48:51 +0000"
       },
       {
-        "title": "Claude now lets you create widgets on iOS and Android",
-        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-        "date": "Tue, 15 Dec 2026 12:24:20 +0000"
+        "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+        "link": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+        "date": "Tue, 15 Dec 2026 18:55:14 +0000"
       },
       {
-        "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-        "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-        "date": "Tue, 15 Dec 2026 12:00:00 +0000"
+        "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+        "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+        "date": "Tue, 15 Dec 2026 18:44:04 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "Ask HN: How do I stop getting dumber",
-        "link": "https://news.ycombinator.com/item?id=50906074",
-        "date": "Tue, 15 Dec 2026 15:26:14 +0000"
+        "title": "Gemini Decision 2",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "date": "Tue, 15 Dec 2026 22:07:20 +0000"
       },
       {
-        "title": "Perplexity: The Browser in the Agent API",
-        "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "date": "Tue, 15 Dec 2026 15:13:59 +0000"
+        "title": "Statement on Blacklight Findings",
+        "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "date": "Tue, 15 Dec 2026 21:21:36 +0000"
       },
       {
-        "title": "There's a difference between a programmer and vibecoder",
-        "link": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
-        "date": "Tue, 15 Dec 2026 15:02:28 +0000"
+        "title": "Ask HN: Is Hacker News getting slower?",
+        "link": "https://news.ycombinator.com/item?id=50910683",
+        "date": "Tue, 15 Dec 2026 21:02:43 +0000"
       },
       {
-        "title": "This Weight Does Not Spark Joy",
-        "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-        "date": "Tue, 15 Dec 2026 14:54:02 +0000"
+        "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+        "link": "https://www.health100.com/phr_privacy_policy",
+        "date": "Tue, 15 Dec 2026 20:48:44 +0000"
       },
       {
-        "title": "Principles of Loop Engineering",
-        "link": "https://jonathannen.com/principles-of-loop-engineering/",
-        "date": "Tue, 15 Dec 2026 11:35:41 +0000"
+        "title": "Cornell-born detector that sees atoms now on the market",
+        "link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+        "date": "Tue, 15 Dec 2026 20:34:56 +0000"
       },
       {
-        "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-        "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-        "date": "Tue, 15 Dec 2026 11:12:29 +0000"
+        "title": "Pwned Rewind",
+        "link": "https://rewind.haveibeenpwned.com/",
+        "date": "Tue, 15 Dec 2026 19:52:27 +0000"
       },
       {
-        "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-        "link": "https://taggart-tech.com/edge/",
-        "date": "Tue, 15 Dec 2026 01:44:10 +0000"
+        "title": "OpenPilot 1.0",
+        "link": "https://blog.comma.ai/openpilot1.0/",
+        "date": "Tue, 15 Dec 2026 19:14:36 +0000"
       },
       {
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "date": "Tue, 15 Dec 2026 00:41:50 +0000"
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "link": "https://news.ycombinator.com/item?id=50908326",
+        "date": "Tue, 15 Dec 2026 18:02:09 +0000"
       }
     ],
     "Reddit": [
@@ -521,77 +521,77 @@
         "date": "2026-11-08 19:35:14"
       },
       {
-        "title": "Carney tells Trump about all the trade deals he's signed with other partners",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yl4aeq/carney_tells_trump_about_all_the_trade_deals_hes/",
-        "date": "2026-12-15 01:43:31"
+        "title": "Netanyahu said to tell Eisenkot during handover that \"I am not going anywhere, I am not giving up, you formed a government with Israel’s enemies, we will set the streets on fire.”",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yli13v/netanyahu_said_to_tell_eisenkot_during_handover/",
+        "date": "2026-12-15 14:47:21"
       },
       {
-        "title": "Carney says that Canada now has access free trade with 3.5 billion people after signing 50 trade deals as he criticizes Trump admin for tariff weaponization at G20",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yleblh/carney_says_that_canada_now_has_access_free_trade/",
-        "date": "2026-12-15 11:42:36"
+        "title": "Brazil, Canada, Mexico to Form Group to Curb Trump Influence",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ylk3ga/brazil_canada_mexico_to_form_group_to_curb_trump/",
+        "date": "2026-12-15 16:13:11"
       },
       {
-        "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yl1bqp/western_leaders_denounce_putin_over_ukraine_at/",
-        "date": "2026-12-14 23:25:42"
+        "title": "Russia Faked Zaporizhzhia Advance With AI Photo – Then HUR Captured Its Troops",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ylf35m/russia_faked_zaporizhzhia_advance_with_ai_photo/",
+        "date": "2026-12-15 12:25:44"
       },
       {
-        "title": "\"It takes two to tango\": Trump disagrees that only Putin can end war in Ukraine",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yl9jat/it_takes_two_to_tango_trump_disagrees_that_only/",
-        "date": "2026-12-15 06:25:52"
+        "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ylhonx/russian_indoctrination_of_ukrainian_children/",
+        "date": "2026-12-15 14:32:21"
       },
       {
-        "title": "At G20, Putin denies invading Ukraine, challenges Kyiv's legitimacy, and sets new conditions for peace",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yktte3/at_g20_putin_denies_invading_ukraine_challenges/",
-        "date": "2026-12-14 18:10:25"
+        "title": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
+        "link": "https://www.reddit.com/r/worldnews/comments/1ylkns2/merz_trashes_putins_g20_appearance_as_a_complete/",
+        "date": "2026-12-15 16:36:10"
       },
       {
-        "title": "‘US Officials’ Ask Europe to Get Zelensky to ‘Pipe Down’ on Russia",
-        "link": "https://www.reddit.com/r/worldnews/comments/1ykt010/us_officials_ask_europe_to_get_zelensky_to_pipe/",
-        "date": "2026-12-14 17:38:57"
+        "title": "Russia Has Committed a Crime Against Humanity by Indoctrinating Ukrainian Children, UN Finds",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yll5v3/russia_has_committed_a_crime_against_humanity_by/",
+        "date": "2026-12-15 16:56:22"
       }
     ],
     "PCMag": [],
     "CNET": [
       {
-        "title": "This Water Heater Puts an AI Data Center in Your Utility Closet",
-        "link": "https://www.cnet.com/tech/services-and-software/superheat-ai-data-center-water-heater/",
-        "date": "2026-12-15 15:00:00"
+        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 16, #814",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-16-puzzle-814/",
+        "date": "2026-12-15 22:00:00"
       },
       {
-        "title": "How I Shot These Award-Worthy Macro Photos for a Major CNET Feature",
-        "link": "https://www.cnet.com/tech/computing/how-i-took-macro-photos-for-editorial-feature/",
-        "date": "2026-06-20 17:00:39"
+        "title": "Friendly iOS 27.3 Update Reminder: Apple Patched More Than 100 iPhone Bugs Again",
+        "link": "https://www.cnet.com/tech/services-and-software/apple-ios-27-3-iphone-bug-patches/",
+        "date": "2026-12-15 21:59:26"
       },
       {
-        "title": "You Have Less Than a Week to Collect on Apple’s $250M AI Settlement. See if You’re Eligible",
-        "link": "https://www.cnet.com/tech/mobile/apple-iphone-ai-settlement-deadline-dec-21/",
-        "date": "2026-12-09 19:45:11"
+        "title": "Long Live Budget Smartphones! Demand for Recycled Memory Is Booming",
+        "link": "https://www.cnet.com/tech/mobile/budget-phones-increased-demand-recycled-memory/",
+        "date": "2026-12-15 21:30:10"
       },
       {
-        "title": "Nutribullet Recalls Over 31 Million Blenders After Hundreds of Injuries",
-        "link": "https://www.cnet.com/home/kitchen-and-household/nutribullet-recalls-over-31-million-blenders-injuries-check-yours/",
-        "date": "2026-12-15 00:58:12"
+        "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+        "link": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/",
+        "date": "2026-12-15 20:51:37"
       },
       {
-        "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
-        "link": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
-        "date": "2026-12-15 00:23:43"
+        "title": "Was There Life on Venus? If So, It Likely Didn’t Last Long",
+        "link": "https://www.cnet.com/science/space/venus-spin-climate-interaction-study/",
+        "date": "2026-12-15 19:00:03"
       },
       {
-        "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
-        "link": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
-        "date": "2026-12-14 23:44:55"
+        "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
+        "link": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
+        "date": "2026-12-15 18:40:59"
       },
       {
-        "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
-        "link": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
-        "date": "2026-12-14 23:42:39"
+        "title": "Google Introduces New Agentic Features for Gemini and Gemini Live",
+        "link": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
+        "date": "2026-12-15 16:16:14"
       },
       {
-        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
-        "date": "2026-12-14 22:00:00"
+        "title": "Google’s Latest AI Music Model Gives You More Control",
+        "link": "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/",
+        "date": "2026-12-15 18:00:00"
       }
     ],
     "AP": [],
