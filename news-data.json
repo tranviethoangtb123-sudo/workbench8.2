@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-19T09:44:15.139Z",
+  "updated": "2026-12-19T13:50:38.195Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
+        "title": "王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10179522",
+        "date": "Sat, 19 Dec 2026 12:24:03 GMT"
+      },
+      {
+        "title": "巴西拟发行更多人民币熊猫债 以扩大全球影响力",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178878",
+        "date": "Sat, 19 Dec 2026 11:26:00 GMT"
+      },
+      {
+        "title": "台陆委会报告指首例国安案引发言论自由担忧 澳门批造谣抹黑",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178643",
+        "date": "Sat, 19 Dec 2026 10:15:00 GMT"
+      },
+      {
+        "title": "台经济部：被列入美出口管制清单部分实体被地检署起诉",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10179068",
+        "date": "Sat, 19 Dec 2026 09:46:05 GMT"
+      },
+      {
+        "title": "中国12年来首次不派部长级官员参加中日韩环境部长会议",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178462",
+        "date": "Sat, 19 Dec 2026 09:09:00 GMT"
+      },
+      {
+        "title": "新疆发现中东呼吸综合征病例 台官方吁赴当地遵守一般预防措施",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178914",
+        "date": "Sat, 19 Dec 2026 08:57:49 GMT"
+      },
+      {
+        "title": "台外交部：与美加强沟通 促进对台湾供应链贡献的了解",
+        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178752",
+        "date": "Sat, 19 Dec 2026 08:16:48 GMT"
+      },
+      {
         "title": "《沙丘3》下周中国首映礼取消",
         "link": "https://www.zaobao.com.sg/news/china/story20261219-10178588",
         "date": "Sat, 19 Dec 2026 07:40:37 GMT"
-      },
-      {
-        "title": "中国发布中外联合军事训练条例 加强与外军联演全流程管理",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178314",
-        "date": "Sat, 19 Dec 2026 07:15:00 GMT"
-      },
-      {
-        "title": "港澳特首明起赴北京述职",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178369",
-        "date": "Sat, 19 Dec 2026 06:41:19 GMT"
-      },
-      {
-        "title": "中汽协吁行业企业坚持长期主义 也请消费者信任企业",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178296",
-        "date": "Sat, 19 Dec 2026 06:31:00 GMT"
-      },
-      {
-        "title": "不落实“党委领导下的校长负责制” 南华大学原校长张灼华被开除公职",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10177592",
-        "date": "Sat, 19 Dec 2026 05:30:00 GMT"
-      },
-      {
-        "title": "日本关西经济界代表团明起访华",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10177812",
-        "date": "Sat, 19 Dec 2026 05:02:00 GMT"
-      },
-      {
-        "title": "中国国务院食安办等四部门约谈哈尔滨政府主要负责人",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10177626",
-        "date": "Sat, 19 Dec 2026 04:35:00 GMT"
-      },
-      {
-        "title": "中国林草局官网不见局长刘国洪资料",
-        "link": "https://www.zaobao.com.sg/news/china/story20261219-10178002",
-        "date": "Sat, 19 Dec 2026 04:03:34 GMT"
       }
     ],
     "Reuters": [
@@ -91,17 +91,12 @@
       {
         "title": "Cambridge chancellor denies misconduct towards students after university investigation",
         "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 19 Dec 2026 03:02:12 GMT"
+        "date": "Sat, 19 Dec 2026 10:25:40 GMT"
       },
       {
-        "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
         "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 19 Dec 2026 04:28:08 GMT"
-      },
-      {
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 18 Dec 2026 23:54:54 GMT"
+        "date": "Sat, 19 Dec 2026 10:21:20 GMT"
       },
       {
         "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
@@ -109,14 +104,19 @@
         "date": "Sat, 19 Dec 2026 00:27:37 GMT"
       },
       {
-        "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-        "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 18 Dec 2026 22:46:45 GMT"
+        "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 19 Dec 2026 12:37:58 GMT"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 19 Dec 2026 08:04:25 GMT"
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+        "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 19 Dec 2026 13:01:23 GMT"
+      },
+      {
+        "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+        "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 19 Dec 2026 13:17:05 GMT"
       },
       {
         "title": "The best albums and songs of 2026",
@@ -131,6 +131,16 @@
     ],
     "The New York Times": [
       {
+        "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+        "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+        "date": "Sat, 19 Dec 2026 13:31:33 +0000"
+      },
+      {
+        "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+        "link": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+        "date": "Sat, 19 Dec 2026 10:01:52 +0000"
+      },
+      {
         "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
         "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
         "date": "Fri, 18 Dec 2026 23:41:05 +0000"
@@ -141,34 +151,24 @@
         "date": "Fri, 18 Dec 2026 23:48:00 +0000"
       },
       {
-        "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-        "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-        "date": "Fri, 18 Dec 2026 20:11:04 +0000"
-      },
-      {
-        "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
-        "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
-        "date": "Sat, 19 Dec 2026 01:57:14 +0000"
-      },
-      {
         "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
         "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
         "date": "Sat, 19 Dec 2026 03:21:01 +0000"
       },
       {
-        "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-        "date": "Sat, 19 Dec 2026 04:05:07 +0000"
+        "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+        "link": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
+        "date": "Sat, 19 Dec 2026 08:00:17 +0000"
       },
       {
-        "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
-        "date": "Sat, 19 Dec 2026 01:48:46 +0000"
+        "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+        "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+        "date": "Sat, 19 Dec 2026 03:10:24 +0000"
       },
       {
-        "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-        "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-        "date": "Sat, 19 Dec 2026 00:58:50 +0000"
+        "title": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
+        "link": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
+        "date": "Sat, 19 Dec 2026 08:00:20 +0000"
       }
     ],
     "The Guardian": [
@@ -198,6 +198,11 @@
         "date": "2026-12-15 05:00:12"
       },
       {
+        "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+        "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+        "date": "2026-12-19 11:00:36"
+      },
+      {
         "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
         "date": "2026-12-19 06:49:56"
@@ -206,53 +211,48 @@
         "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
         "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
         "date": "2026-12-18 20:48:02"
-      },
-      {
-        "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-        "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-        "date": "2026-12-18 17:18:16"
       }
     ],
     "Al Jazeera": [
       {
-        "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-        "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:55:02 +0000"
+        "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 13:41:45 +0000"
       },
       {
-        "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-        "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:53:59 +0000"
+        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+        "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 13:33:31 +0000"
       },
       {
-        "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:41:21 +0000"
+        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 13:29:43 +0000"
       },
       {
-        "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-        "link": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:31:49 +0000"
+        "title": "France deploys police nationwide ahead of cost-of-living protests",
+        "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 13:26:57 +0000"
       },
       {
-        "title": "Somali refugees in the US face deportation under new plans",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:27:11 +0000"
+        "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+        "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 13:21:25 +0000"
       },
       {
-        "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-        "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 08:11:10 +0000"
+        "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+        "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 12:58:43 +0000"
       },
       {
-        "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-        "link": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 07:49:57 +0000"
+        "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+        "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 12:35:33 +0000"
       },
       {
-        "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
-        "link": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
-        "date": "Sat, 19 Dec 2026 07:24:33 +0000"
+        "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+        "link": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+        "date": "Sat, 19 Dec 2026 12:27:30 +0000"
       }
     ],
     "Financial Times": [
@@ -282,19 +282,19 @@
         "date": "Sat, 19 Dec 2026 05:00:30 GMT"
       },
       {
+        "title": "China pulls first screenings of ‘Dune: Part Three’",
+        "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+        "date": "Sat, 19 Dec 2026 11:39:02 GMT"
+      },
+      {
+        "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+        "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+        "date": "Sat, 19 Dec 2026 11:00:00 GMT"
+      },
+      {
         "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
         "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
         "date": "Fri, 18 Dec 2026 22:25:29 GMT"
-      },
-      {
-        "title": "How cyber hackers stole Australia’s Christmas",
-        "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-        "date": "Fri, 18 Dec 2026 21:00:09 GMT"
-      },
-      {
-        "title": "Macquarie hands KCom to lenders after £500mn writedown",
-        "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-        "date": "Sat, 19 Dec 2026 05:00:40 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -343,47 +343,52 @@
     "The Economist": [],
     "Wired": [
       {
-        "title": "Vevor Coupon Codes & Discounts for January 2027",
-        "link": "https://www.wired.com/story/vevor-promo-code/",
-        "date": "Sat, 19 Dec 2026 06:00:00 +0000"
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+        "date": "Sat, 19 Dec 2026 13:00:00 +0000"
       },
       {
-        "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-        "link": "https://www.wired.com/story/dazn-promo-code/",
-        "date": "Sat, 19 Dec 2026 06:00:00 +0000"
+        "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+        "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+        "date": "Sat, 19 Dec 2026 12:30:00 +0000"
       },
       {
-        "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-        "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-        "date": "Fri, 18 Dec 2026 23:41:56 +0000"
+        "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+        "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+        "date": "Sat, 19 Dec 2026 12:00:00 +0000"
       },
       {
-        "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-        "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-        "date": "Fri, 18 Dec 2026 22:30:00 +0000"
+        "title": "Best AT&T Plan (2026): From Value to Elite",
+        "link": "https://www.wired.com/story/best-atandt-plan/",
+        "date": "Sat, 19 Dec 2026 11:30:00 +0000"
       },
       {
-        "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-        "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-        "date": "Fri, 18 Dec 2026 16:00:00 +0000"
+        "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+        "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+        "date": "Sat, 19 Dec 2026 11:00:00 +0000"
       },
       {
-        "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-        "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-        "date": "Fri, 18 Dec 2026 14:34:03 +0000"
+        "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+        "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+        "date": "Sat, 19 Dec 2026 11:00:00 +0000"
       },
       {
-        "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-        "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-        "date": "Fri, 18 Dec 2026 12:00:00 +0000"
+        "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+        "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+        "date": "Sat, 19 Dec 2026 10:00:00 +0000"
       },
       {
-        "title": "The Best Internet and Cell Phone Bundles (2026)",
-        "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-        "date": "Fri, 18 Dec 2026 11:30:00 +0000"
+        "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+        "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+        "date": "Sat, 19 Dec 2026 10:00:00 +0000"
       }
     ],
     "The Verge": [
+      {
+        "title": "Our favorite Installer things of 2026",
+        "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "date": "2026-12-19 13:00:00"
+      },
       {
         "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
         "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
@@ -418,11 +423,6 @@
         "title": "The Snap Specs are a disaster",
         "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
         "date": "2026-12-18 14:39:32"
-      },
-      {
-        "title": "The first live-action Zelda movie footage is coming next week",
-        "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-        "date": "2026-12-18 14:21:39"
       }
     ],
     "TechCrunch": [
@@ -469,14 +469,14 @@
     ],
     "Hacker News": [
       {
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "link": "https://news.ycombinator.com/item?id=50962809",
+        "date": "Sat, 19 Dec 2026 08:04:59 +0000"
+      },
+      {
         "title": "Show HN: ML News – Hacker News for machine learning related content",
         "link": "https://mlnews.fyi/",
         "date": "Sat, 19 Dec 2026 07:25:36 +0000"
-      },
-      {
-        "title": "Discord: Enabling Project Phoenix",
-        "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-        "date": "Sat, 19 Dec 2026 06:16:28 +0000"
       },
       {
         "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
@@ -521,6 +521,11 @@
         "date": "2026-11-08 19:35:14"
       },
       {
+        "title": "Japan Offers 3.5 B. Dollars in Additional Aid to Ukraine",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yomww7/japan_offers_35_b_dollars_in_additional_aid_to/",
+        "date": "2026-12-19 12:45:08"
+      },
+      {
         "title": "Cuban Parliament Warns of \"Significant Loss of Life\" if U.S. Initiates Military Intervention on the Island",
         "link": "https://www.reddit.com/r/worldnews/comments/1yo5t0p/cuban_parliament_warns_of_significant_loss_of/",
         "date": "2026-12-18 20:42:44"
@@ -531,46 +536,51 @@
         "date": "2026-12-18 18:27:54"
       },
       {
-        "title": "Russia has begun cutting weapons procurement for the war against Ukraine as mounting budget pressures force the Kremlin to rein in military spending for the first time since the full-scale invasion began with Moscow planning cuts to healthcare and pensions",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yo2v5u/russia_has_begun_cutting_weapons_procurement_for/",
-        "date": "2026-12-18 18:37:22"
-      },
-      {
         "title": "Trump labels Taiwan-made chips as ‘made in China’",
         "link": "https://www.reddit.com/r/worldnews/comments/1yo9us7/trump_labels_taiwanmade_chips_as_made_in_china/",
         "date": "2026-12-18 23:55:11"
       },
       {
+        "title": "Russia has begun cutting weapons procurement for the war against Ukraine as mounting budget pressures force the Kremlin to rein in military spending for the first time since the full-scale invasion began with Moscow planning cuts to healthcare and pensions",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yo2v5u/russia_has_begun_cutting_weapons_procurement_for/",
+        "date": "2026-12-18 18:37:22"
+      },
+      {
         "title": "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
         "link": "https://www.reddit.com/r/worldnews/comments/1yoarxc/trump_says_hell_meet_next_year_with_kim_jong_un/",
         "date": "2026-12-19 00:37:29"
-      },
-      {
-        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yo51ep/leading_google_ai_researcher_resigns_warning_of/",
-        "date": "2026-12-18 20:09:15"
       }
     ],
     "PCMag": [],
     "CNET": [
       {
-        "title": "iFixit Tears Down OLED iPad Mini, Bumps Up Repairability Score Slightly",
-        "link": "https://www.cnet.com/tech/computing/ipad-mini-oled-ifixit-teardown/",
-        "date": "2026-12-19 00:36:42"
+        "title": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
+        "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/",
+        "date": "2026-12-19 13:00:00"
       },
       {
-        "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
-        "link": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
-        "date": "2026-12-18 22:13:58"
+        "title": "Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First",
+        "link": "https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/",
+        "date": "2026-12-19 13:00:00"
+      },
+      {
+        "title": "Apple’s iPhone Is Photography King, and Not Just Because of Its Cameras",
+        "link": "https://www.cnet.com/tech/apples-iphone-is-photography-king-for-more-reasons-than-its-cameras/",
+        "date": "2026-12-19 13:00:00"
+      },
+      {
+        "title": "Microsoft Solitaire Now Costs $20 a Year. Everyone Hates It",
+        "link": "https://www.cnet.com/tech/gaming/microsoft-windows-solitaire-subscription-price-increase/",
+        "date": "2026-12-17 00:31:15"
+      },
+      {
+        "title": "First iOS 27.4 Beta Introduces New Ways to Search in Safari and More",
+        "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
+        "date": "2026-12-17 21:21:10"
       },
       {
         "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Dec. 19, #1021",
         "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-19-puzzle-1021/",
-        "date": "2026-12-18 22:00:00"
-      },
-      {
-        "title": "Today’s NYT Connections Hints and Answers for Saturday, Dec. 19, #1287",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/",
         "date": "2026-12-18 22:00:00"
       },
       {
@@ -579,19 +589,9 @@
         "date": "2026-12-18 22:00:00"
       },
       {
-        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 19, #817",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-19-puzzle-817/",
-        "date": "2026-12-18 21:59:19"
-      },
-      {
-        "title": "Google Now Limits Your Search Results to 3 Pages Unless You Sign In",
-        "link": "https://www.cnet.com/tech/services-and-software/google-search-restricted-login/",
-        "date": "2026-12-17 20:26:34"
-      },
-      {
-        "title": "What Will Google’s Pixel 11A Bring? A Store Display May Have Spilled the Beans",
-        "link": "https://www.cnet.com/tech/mobile/google-pixel-11a-store-display-reddit-report/",
-        "date": "2026-12-18 21:17:49"
+        "title": "Today’s NYT Connections Hints and Answers for Saturday, Dec. 19, #1287",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-19-puzzle-1287/",
+        "date": "2026-12-18 22:00:00"
       }
     ],
     "AP": [],
