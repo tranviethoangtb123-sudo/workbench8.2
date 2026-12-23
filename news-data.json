@@ -1,177 +1,182 @@
 {
-  "updated": "2026-12-22T15:32:40.188Z",
+  "updated": "2026-12-23T02:59:43.717Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
+        "title": "深圳一公立中学被指管控教师着装发型 区教育局：落实整改",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10194282",
+        "date": "Wed, 23 Dec 2026 01:32:23 GMT"
+      },
+      {
+        "title": "中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10194263",
+        "date": "Wed, 23 Dec 2026 01:26:35 GMT"
+      },
+      {
+        "title": "中国半导体行业协会吁政府针对美法案采取有力反制措施",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10194188",
+        "date": "Wed, 23 Dec 2026 01:00:58 GMT"
+      },
+      {
+        "title": "美情报机构与AI企业共享情报 助力对华竞争",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10194126",
+        "date": "Wed, 23 Dec 2026 00:48:00 GMT"
+      },
+      {
+        "title": "央视披露辽宁舰远海训练细节 歼-15T多次起飞驱离外军飞机",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10193978",
+        "date": "Tue, 22 Dec 2026 23:51:00 GMT"
+      },
+      {
+        "title": "彭博：美收紧英伟达晶片管制 中国AI企业加速转用国产晶片",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10193913",
+        "date": "Tue, 22 Dec 2026 23:04:17 GMT"
+      },
+      {
+        "title": "杨丹旭：从走近舞台中央到站在舞台中央",
+        "link": "https://www.zaobao.com.sg/news/china/story20261223-10192565",
+        "date": "Tue, 22 Dec 2026 21:00:00 GMT"
+      },
+      {
         "title": "王毅：中国是欧洲的伙伴而不是对手",
         "link": "https://www.zaobao.com.sg/news/china/story20261222-10193322",
         "date": "Tue, 22 Dec 2026 14:16:15 GMT"
-      },
-      {
-        "title": "美通过新法收紧对华晶片出口 中国商务部警告必将反制",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10192178",
-        "date": "Tue, 22 Dec 2026 14:02:19 GMT"
-      },
-      {
-        "title": "习特会晤六天后美方仍未发通报 美前官员批外交失职",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10191580",
-        "date": "Tue, 22 Dec 2026 13:41:44 GMT"
-      },
-      {
-        "title": "下午察：国家队资金失灵？",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10192402",
-        "date": "Tue, 22 Dec 2026 12:33:15 GMT"
-      },
-      {
-        "title": "线上接单“上门当众羞辱” 江苏镇江捣网暴团伙",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10191394",
-        "date": "Tue, 22 Dec 2026 12:15:11 GMT"
-      },
-      {
-        "title": "卸任台中市长前会晤AIT处长 卢秀燕：持续推动台美友好关系",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10190736",
-        "date": "Tue, 22 Dec 2026 11:38:00 GMT"
-      },
-      {
-        "title": "张亚中赴国民党中央递交提案 主张总统初选后党主席退居二线",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10190491",
-        "date": "Tue, 22 Dec 2026 10:30:00 GMT"
-      },
-      {
-        "title": "湖南浏阳烟花厂爆炸事故 三名中管干部被问责",
-        "link": "https://www.zaobao.com.sg/news/china/story20261222-10192221",
-        "date": "Tue, 22 Dec 2026 10:20:33 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-        "date": "2026-12-22 13:43:32"
+        "title": "Five facts about the American Red Cross headquarters building in Washington - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTUyTTZQRHpKZDlPVndvWURFRmt3cktaWTRxZEpveGxxdUcyZTBUR0g5VXpaeE1QZk5MSjRHa21RMWphMTE5VF9BOVNOMGtsRURtY0w3Z2RjOUZWRGxMeG5xVzcyMi1fTlFjeEtmRFhrZDVDUno1ejFkd214S2F5T2ZDSFdyRXJ4VWhfSUpjTEk0LXFPYnBPTnpyS2VhZWxHcDVlTktHV0FwQXZuRGludWE4dw?oc=5",
+        "date": "2026-12-23 01:09:23"
       },
       {
-        "title": "Grieving families clash with police over mine recovery efforts - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5",
-        "date": "2026-12-22 13:09:45"
+        "title": "Ukraine claims first successful FP-7 ballistic missile strike - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+        "date": "2026-12-23 01:07:10"
       },
       {
-        "title": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5",
-        "date": "2026-12-22 13:35:31"
+        "title": "Altria's Imperial Brands gamble offers global reach, but not without risks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5",
+        "date": "2026-12-23 01:07:16"
       },
       {
-        "title": "European shares up, US stocks set to fall on US chip curbs - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
-        "date": "2026-12-22 13:15:28"
+        "title": "Mo Dioubate, Donovan Dent lead No. 4 LSU past Louisiana - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDFLRER1amFxSGhxNlFDbWtZOU9wNjJwc1ItS3I0bHlvZklKbkwzNXJ2UDZJRkEyMFpiaTJCLU50X0Q2NGw3Y3dxN2Q0b1Z4WkxtTVNXSDI3YllhNkRXUk5iWXp2Rl9tWGZwcENlNHVhdWJHQWNDcTEzTV9kYWwyWV9QcjFvTktJMWRVak9rVjdya1hCa1FndXhScnJzbmlfMTRlQjlQYUJVcnFVWUR3TkRR?oc=5",
+        "date": "2026-12-23 01:31:57"
       },
       {
-        "title": "Gold extends losses as dollar firms ahead of US inflation data - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-        "date": "2026-12-22 13:16:56"
+        "title": "COMMENTARY: Writing coal's obituary? Asia's three biggest users say not so fast - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1HUHFwVU8zZTBzdTBDQjUtRW9EV3hmLWV1eHpIcWxPYURVbDE2SkRyanQ3WjEwUFBjX0dZajBEUmxVcHRfMzNBaVhVSzNqV3ZZSVlsWUVRMXpCVnhvRUI4SVM5d0djNlpWWDVQNmlCTzFQaXhyaFlLR1dUQnJ5VTJTWmxHaVhieHJ0QTEtMzJfODdyWEtjZS1iRTJYRVNIMFZjX1RLcldXSlEwUUlBb0JodGJEUEw5WHFYMnlnb2VOaU9meXRvSnM4VGJtZw?oc=5",
+        "date": "2026-12-23 01:03:49"
       },
       {
-        "title": "PODCAST: US chip bill angers allies - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
-        "date": "2026-12-22 13:22:59"
+        "title": "Cal surges past Northeastern for fourth straight win - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkEwLUxNa1BGUDRZRnRTRWJCX1VjYzkwWWVVLVdTeG1aWV9sTzVaUEtGRS1QSklnNEM5QW55UzhBRTU1US1qbzh2azdVRmRjQ1pycF9pWlNfYTdxclluTk0tNFZLOWRsOHJtMVRBcC04N3V3YU9CXy1RbmZVa2N0SXBRSmRZRnNTd1REV1FSeFN3dk1MdHVpeVdQdzM4ZmV0Q0FfYUdmSUswM0U?oc=5",
+        "date": "2026-12-23 01:27:32"
       },
       {
-        "title": "In Russia's frozen far east, it's business as usual for couriers and locals - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTZqQWEzTjBHOEV5b3YxOU9RNVNlZ25nVnRTUE9odXFlY2xEVUs3VDBxd0F0blhpYWVGeVNnM0FjNFl0Z01Db1hCcjFoUzFxazJ5VWJESGxuSXVwZkQxTzVaWkRZRzF4NzBaeHFEd2hfMG9XMzRYQW44TFZjZlh2Z0kyWXhkOEF6Yk5SMnpVVEJNLTlpVW5POU5qU3BpV0dTanQtUWdmM1dKV19vMmV6Y3JjeFFkQQ?oc=5",
-        "date": "2026-12-22 13:11:43"
+        "title": "MLS Cup final drew 1.298 million viewers, league says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1FocWhfaVRneXNKcDU5cWw2M1o2UVhIZ25HOUw3SklBZ2tmR1dvT0laYWJQM0RxcjEyazRvVE5sMzlCVXFFSHlnR2lIcnVEd1pmX25YNFNOcFhncFdzZ1lCY3BsTkVpYlRnZDA4OHNlWmFETWFhdXJqblhlZldvN0g2QzlqNmtxOC0yd0RKT3lmV0hqVkduWFdNU1paUktBMmx0OXV3S1c3Nmc1Wmlz?oc=5",
+        "date": "2026-12-23 00:58:04"
       },
       {
-        "title": "Sixth man jailed over UK's Pelicot-type rape case - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDlyZURndG50MF9OVXdjaFJLMFB5NTVyOV90TTdVUUo5MnQwVWpvbXNVUW8zeWZaY2IzTnBDSXgtT1lTVEpSeDF4bXQxdGZnUTROT0J5eEk0dUtlNklpWGJkZUwtcWdpUDYwYm9YaU00WUdDSVpCak1jSXRXODI3dzJLVEI2ZEZ0cjdPR0g5TlE3bTZX?oc=5",
-        "date": "2026-12-22 13:26:54"
+        "title": "South Korea to move central bank outside Seoul in relocation drive - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+        "date": "2026-12-23 01:31:36"
       }
     ],
     "BBC News": [
       {
-        "title": "Sixth man jailed for sexual abuse of Joanne Young",
-        "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 14:15:43 GMT"
+        "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+        "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 23 Dec 2026 02:27:39 GMT"
       },
       {
-        "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-        "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 13:31:04 GMT"
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 23 Dec 2026 01:08:35 GMT"
       },
       {
-        "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-        "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 15:11:13 GMT"
+        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 23 Dec 2026 00:36:26 GMT"
       },
       {
-        "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-        "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 06:15:16 GMT"
+        "title": "Police hunt seventh suspect in Joanne Young case",
+        "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 22 Dec 2026 19:01:53 GMT"
       },
       {
-        "title": "PM says smartphones for young children like giving them cigarettes",
-        "link": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 11:33:04 GMT"
+        "title": "What we know about Ukraine's new ballistic missile",
+        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 22 Dec 2026 20:04:03 GMT"
       },
       {
-        "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-        "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 12:51:13 GMT"
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 23 Dec 2026 02:16:02 GMT"
       },
       {
-        "title": "Festive 1p supermarket veg sale causes farmer fury",
-        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 15:02:11 GMT"
+        "title": "Exceptionally mild weather could break Christmas temperature records",
+        "link": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 23 Dec 2026 01:32:25 GMT"
       },
       {
-        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-        "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 22 Dec 2026 10:12:07 GMT"
+        "title": "Teenager found with fatal stab wounds after crash",
+        "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 22 Dec 2026 17:14:37 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-        "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-        "date": "Tue, 22 Dec 2026 11:34:54 +0000"
+        "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+        "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+        "date": "Wed, 23 Dec 2026 02:18:56 +0000"
       },
       {
-        "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-        "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-        "date": "Tue, 22 Dec 2026 05:42:29 +0000"
+        "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+        "date": "Tue, 22 Dec 2026 23:21:32 +0000"
       },
       {
-        "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
-        "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
-        "date": "Tue, 22 Dec 2026 10:00:34 +0000"
+        "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+        "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+        "date": "Tue, 22 Dec 2026 22:56:56 +0000"
       },
       {
-        "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
-        "link": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
-        "date": "Tue, 22 Dec 2026 10:01:52 +0000"
+        "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+        "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "date": "Wed, 23 Dec 2026 02:49:52 +0000"
       },
       {
-        "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
-        "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-        "date": "Tue, 22 Dec 2026 15:28:27 +0000"
+        "title": "Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More",
+        "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html",
+        "date": "Wed, 23 Dec 2026 02:01:33 +0000"
       },
       {
-        "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
-        "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
-        "date": "Tue, 22 Dec 2026 08:50:54 +0000"
+        "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+        "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+        "date": "Tue, 22 Dec 2026 21:00:05 +0000"
       },
       {
-        "title": "NYT Reporter on Working With Cornell Students Covering Rape Allegations",
-        "link": "https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html",
-        "date": "Tue, 22 Dec 2026 12:32:34 +0000"
+        "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+        "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "date": "Wed, 23 Dec 2026 01:11:17 +0000"
       },
       {
-        "title": "Federal Officials Investigate Maine Wreath Company After 3 Workers’ Deaths",
-        "link": "https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html",
-        "date": "Tue, 22 Dec 2026 10:02:25 +0000"
+        "title": "How a Tiny Chip Became America’s Biggest Weapon",
+        "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+        "date": "Tue, 22 Dec 2026 17:57:07 +0000"
       }
     ],
     "The Guardian": [
+      {
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "date": "2026-12-23 00:55:17"
+      },
       {
         "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
         "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
@@ -193,83 +198,73 @@
         "date": "2026-12-20 06:00:59"
       },
       {
-        "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-        "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-        "date": "2026-12-18 20:06:26"
+        "title": "Chile charges Anglo American executives over copper mine river spill",
+        "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "date": "2026-12-23 00:44:34"
+      },
+      {
+        "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+        "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+        "date": "2026-12-22 15:57:53"
       },
       {
         "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
         "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
         "date": "2026-12-22 15:00:06"
-      },
-      {
-        "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-        "link": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-        "date": "2026-12-22 14:18:33"
-      },
-      {
-        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-        "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-        "date": "2026-12-21 16:32:03"
       }
     ],
     "Al Jazeera": [
       {
-        "title": "Grieving families receive bodies of miners killed in India blast",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 14:58:17 +0000"
+        "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+        "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 01:49:45 +0000"
       },
       {
-        "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-        "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 14:54:23 +0000"
+        "title": "Anti-Eisenkot government protests in Israel",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 01:48:47 +0000"
       },
       {
-        "title": "Chilean police use water cannons against river pollution protesters",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 14:46:32 +0000"
+        "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 01:20:45 +0000"
       },
       {
-        "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-        "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 14:37:56 +0000"
+        "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+        "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 01:08:42 +0000"
       },
       {
-        "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-        "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 13:45:41 +0000"
+        "title": "SpaceX completes historic double-catch of orbital rocket",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 00:47:26 +0000"
       },
       {
-        "title": "Israeli students shave heads in solidarity with detained Palestinian",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 13:36:17 +0000"
+        "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+        "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 00:33:28 +0000"
       },
       {
-        "title": "Israeli drone strike kills three in central Gaza",
-        "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 13:36:01 +0000"
+        "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+        "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 00:18:25 +0000"
       },
       {
-        "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-        "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-        "date": "Tue, 22 Dec 2026 13:31:45 +0000"
+        "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+        "date": "Wed, 23 Dec 2026 00:00:00 +0000"
       }
     ],
     "Financial Times": [
       {
+        "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+        "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+        "date": "Tue, 22 Dec 2026 19:00:15 GMT"
+      },
+      {
         "title": "Anthropic expects self-improving AI to arrive by next summer",
         "link": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
         "date": "Tue, 22 Dec 2026 10:29:56 GMT"
-      },
-      {
-        "title": "The genius of being human",
-        "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
-        "date": "Tue, 22 Dec 2026 12:13:57 GMT"
-      },
-      {
-        "title": "UK looks to allies to help build sovereign AI models",
-        "link": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
-        "date": "Tue, 22 Dec 2026 10:06:49 GMT"
       },
       {
         "title": "The age of the luxury superfake",
@@ -277,24 +272,29 @@
         "date": "Tue, 22 Dec 2026 05:00:05 GMT"
       },
       {
+        "title": "The good, the bad and the ugly in 2026",
+        "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+        "date": "Tue, 22 Dec 2026 18:04:47 GMT"
+      },
+      {
         "title": "The twilight of a secretary-general — and the UN?",
         "link": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
         "date": "Tue, 22 Dec 2026 14:05:05 GMT"
       },
       {
-        "title": "Why we need more negative space in our lives",
-        "link": "https://www.ft.com/content/e2937bb8-d420-4d01-9fd6-b000006926cc?syn-25a6b1a6=1",
-        "date": "Tue, 22 Dec 2026 05:00:23 GMT"
+        "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
+        "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
+        "date": "Tue, 22 Dec 2026 18:17:54 GMT"
       },
       {
-        "title": "Chip stocks fall on US export curbs",
-        "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-        "date": "Tue, 22 Dec 2026 14:48:00 GMT"
+        "title": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
+        "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+        "date": "Wed, 23 Dec 2026 00:45:15 GMT"
       },
       {
-        "title": "China summons its chipmakers over threat from new US controls",
-        "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-        "date": "Tue, 22 Dec 2026 08:56:04 GMT"
+        "title": "Three Iranians killed in drone strike in Iraq",
+        "link": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+        "date": "Tue, 22 Dec 2026 13:18:02 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -343,6 +343,16 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+        "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+        "date": "Tue, 22 Dec 2026 18:00:43 +0000"
+      },
+      {
+        "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+        "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+        "date": "Tue, 22 Dec 2026 17:27:10 +0000"
+      },
+      {
         "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
         "link": "https://www.wired.com/story/the-best-android-tablets/",
         "date": "Tue, 22 Dec 2026 12:30:00 +0000"
@@ -371,19 +381,34 @@
         "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
         "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
         "date": "Tue, 22 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
-        "link": "https://www.wired.com/review/amflow-tl-carbon/",
-        "date": "Tue, 22 Dec 2026 10:45:00 +0000"
-      },
-      {
-        "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
-        "link": "https://www.wired.com/story/best-multi-use-air-purifier/",
-        "date": "Tue, 22 Dec 2026 10:35:00 +0000"
       }
     ],
     "The Verge": [
+      {
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "date": "2026-12-22 22:54:35"
+      },
+      {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "date": "2026-12-22 19:43:10"
+      },
+      {
+        "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+        "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+        "date": "2026-12-22 19:33:44"
+      },
+      {
+        "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+        "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+        "date": "2026-12-22 17:49:44"
+      },
+      {
+        "title": "Amazon is now knocking more than 80 percent off select streaming services",
+        "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+        "date": "2026-12-22 16:00:00"
+      },
       {
         "title": "FTC sues Roblox for allegedly misleading parents about child safety",
         "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
@@ -398,115 +423,90 @@
         "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
         "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
         "date": "2026-12-22 14:09:36"
-      },
-      {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "date": "2026-12-22 13:27:18"
-      },
-      {
-        "title": "Xbox is down, stopping users from signing in and playing games",
-        "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-        "date": "2026-12-22 13:07:33"
-      },
-      {
-        "title": "The Arc browser is dead. It’s also everywhere",
-        "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-        "date": "2026-12-22 13:00:00"
-      },
-      {
-        "title": "The danger in Surprise",
-        "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-        "date": "2026-12-22 12:30:00"
-      },
-      {
-        "title": "The smart home in 2026 was all talk",
-        "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-        "date": "2026-12-22 12:00:00"
       }
     ],
     "TechCrunch": [
       {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "date": "Tue, 22 Dec 2026 21:13:30 +0000"
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "date": "Tue, 22 Dec 2026 20:43:51 +0000"
+      },
+      {
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "date": "Tue, 22 Dec 2026 20:30:12 +0000"
+      },
+      {
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "date": "Tue, 22 Dec 2026 17:21:13 +0000"
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "date": "Tue, 22 Dec 2026 16:41:50 +0000"
+      },
+      {
+        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+        "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+        "date": "Tue, 22 Dec 2026 16:36:21 +0000"
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "date": "Tue, 22 Dec 2026 15:45:15 +0000"
+      },
+      {
         "title": "Are we in the middle of the next crypto war?",
         "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
         "date": "Tue, 22 Dec 2026 15:00:00 +0000"
-      },
-      {
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-        "date": "Tue, 22 Dec 2026 13:33:18 +0000"
-      },
-      {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-        "date": "Mon, 21 Dec 2026 21:55:48 +0000"
-      },
-      {
-        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-        "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-        "date": "Mon, 21 Dec 2026 21:46:02 +0000"
-      },
-      {
-        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-        "date": "Mon, 21 Dec 2026 21:41:00 +0000"
-      },
-      {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-        "date": "Mon, 21 Dec 2026 21:35:40 +0000"
-      },
-      {
-        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-        "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-        "date": "Mon, 21 Dec 2026 21:31:09 +0000"
-      },
-      {
-        "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
-        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-        "date": "Mon, 21 Dec 2026 20:14:47 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "date": "2026-12-22 02:18:16"
+        "title": "Ask HN: AI Labs, are there adults in the room?",
+        "link": "https://news.ycombinator.com/item?id=51017485",
+        "date": "Wed, 23 Dec 2026 02:26:06 +0000"
       },
       {
-        "title": "Kimi K3.2 Flash",
-        "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "date": "2026-12-22 02:10:43"
+        "title": "Clint Eastwood Dead at 96",
+        "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "date": "Wed, 23 Dec 2026 01:42:43 +0000"
       },
       {
-        "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-        "link": "https://mesmer.tools/free-tools/tts-generator",
-        "date": "2026-12-22 00:48:53"
+        "title": "2027 will be a pivotal year for Rust",
+        "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+        "date": "Wed, 23 Dec 2026 01:28:56 +0000"
       },
       {
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "date": "2026-12-22 00:09:39"
+        "title": "Tiny Hat Linux – the new distro for old computers",
+        "link": "https://github.com/xyproto/tinyhat",
+        "date": "Wed, 23 Dec 2026 01:16:36 +0000"
       },
       {
-        "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-        "link": "https://twitter.com/littmath/status/2135122318204526837",
-        "date": "2026-12-21 23:59:00"
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "link": "https://news.ycombinator.com/item?id=51016411",
+        "date": "Wed, 23 Dec 2026 00:28:03 +0000"
       },
       {
-        "title": "Apple Container (2025)",
-        "link": "https://github.com/apple/container",
-        "date": "2026-12-21 23:42:42"
+        "title": "What made Bell Labs special? (2012) [pdf]",
+        "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+        "date": "Wed, 23 Dec 2026 00:16:32 +0000"
       },
       {
-        "title": "Opus 5.6 can't write a tokenizer",
-        "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "date": "2026-12-21 23:34:20"
+        "title": "A woman who mapped the moon",
+        "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+        "date": "Wed, 23 Dec 2026 00:08:06 +0000"
       },
       {
-        "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-        "link": "https://iacr.org/policy/ai_statement.html",
-        "date": "2026-12-21 22:56:11"
+        "title": "I love you, William Morris",
+        "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+        "date": "Wed, 23 Dec 2026 00:06:52 +0000"
       }
     ],
     "Reddit": [
@@ -521,77 +521,77 @@
         "date": "2026-11-08 19:35:14"
       },
       {
+        "title": "Report: Kyiv under ballistic missile attack",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yrbg7n/report_kyiv_under_ballistic_missile_attack/",
+        "date": "2026-12-22 21:11:32"
+      },
+      {
+        "title": "Japan Prepares for Prolonged War in Biggest Military Overhaul Since 1945",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yr9k7g/japan_prepares_for_prolonged_war_in_biggest/",
+        "date": "2026-12-22 19:50:03"
+      },
+      {
+        "title": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yr8j46/us_ramps_up_military_activity_near_cuba_as/",
+        "date": "2026-12-22 19:07:14"
+      },
+      {
         "title": "Zelensky: Ukraine’s Own FP-7 Ballistic Missile Scores First ‘100% Effective’ Strike on Russian Troops",
         "link": "https://www.reddit.com/r/worldnews/comments/1yqx0ns/zelensky_ukraines_own_fp7_ballistic_missile/",
         "date": "2026-12-22 10:22:55"
       },
       {
-        "title": "Soviet Flag Raised on Russian Side of Lithuania’s Border—Locals Answer With Ukraine’s",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yqyaqn/soviet_flag_raised_on_russian_side_of_lithuanias/",
-        "date": "2026-12-22 11:41:55"
+        "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article)",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yrcqc1/us_chips_powered_iranian_drones_that_attacked/",
+        "date": "2026-12-22 22:08:43"
       },
       {
-        "title": "Ukraine successfully uses domestically produced ballistic missile against Russia for 1st time, Zelensky says",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yqvzmv/ukraine_successfully_uses_domestically_produced/",
-        "date": "2026-12-22 09:16:38"
-      },
-      {
-        "title": "France abolishes legal obligation for married couples to have sex",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yqy0d1/france_abolishes_legal_obligation_for_married/",
-        "date": "2026-12-22 11:24:10"
-      },
-      {
-        "title": "Kremlin calls Armenia’s planned EU referendum a ‘point of no return’",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yqz6w4/kremlin_calls_armenias_planned_eu_referendum_a/",
-        "date": "2026-12-22 12:31:52"
-      },
-      {
-        "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yqnnjs/us_tells_europe_make_a_security_deal_with_putin/",
-        "date": "2026-12-22 01:25:56"
+        "title": "Italy revolt against Usa “Farm Bill” which considers made in Italy excellences as “common” names",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yray9o/italy_revolt_against_usa_farm_bill_which/",
+        "date": "2026-12-22 20:49:27"
       }
     ],
     "PCMag": [],
     "CNET": [
       {
-        "title": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
-        "date": "2026-12-22 14:10:23"
+        "title": "Meet Pangram, the AI Detector Dividing the Literary World",
+        "link": "https://www.cnet.com/tech/pangram-ai-detector-dividing-literary-world/",
+        "date": "2026-12-23 02:18:35"
       },
       {
-        "title": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-        "link": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
-        "date": "2026-12-22 14:00:29"
+        "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
+        "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
+        "date": "2026-12-22 22:00:19"
       },
       {
-        "title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-        "link": "https://www.cnet.com/tech/word-of-the-year-2026/",
-        "date": "2026-12-22 14:00:14"
+        "title": "Today’s NYT Strands Hints, Spangram and Answers for Wednesday, Dec. 23, #1025",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-23-puzzle-1025/",
+        "date": "2026-12-22 22:00:05"
       },
       {
-        "title": "How to Protect Your Last-Minute Packages From Porch Thieves This Holiday Season",
-        "link": "https://www.cnet.com/home/security/package-theft-advice/",
-        "date": "2026-12-22 14:00:14"
+        "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 23, #2013",
+        "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-23-puzzle-2013/",
+        "date": "2026-12-22 22:00:04"
       },
       {
-        "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 22, #820",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-22-puzzle-820/",
-        "date": "2026-12-22 13:25:17"
+        "title": "Today’s NYT Connections Hints and Answers for Wednesday, Dec. 23, #1291",
+        "link": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-and-answers-for-wednesday-dec-23-1291/",
+        "date": "2026-12-22 22:00:04"
       },
       {
-        "title": "Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the High-End Phones in 7 Ways",
-        "link": "https://www.cnet.com/tech/mobile/motorola-signature-27-vs-samsung-galaxy-s26-ultra-cameras-i-compared-the-high-end-phones-in-7-ways/",
-        "date": "2026-12-22 13:00:05"
+        "title": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
+        "link": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/",
+        "date": "2026-12-22 21:36:13"
       },
       {
-        "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 22, #1024",
-        "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-22-puzzle-1024/",
-        "date": "2026-12-22 10:00:25"
+        "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+        "link": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
+        "date": "2026-12-22 21:18:00"
       },
       {
-        "title": "Epic Games’ Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
-        "link": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
-        "date": "2026-12-22 00:52:42"
+        "title": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
+        "link": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
+        "date": "2026-12-22 21:01:52"
       }
     ],
     "AP": [],
