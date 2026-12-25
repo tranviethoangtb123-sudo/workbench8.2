@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-25T11:13:39.643Z",
+  "updated": "2026-12-25T15:27:45.899Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "基隆市两议员退出国民党后当选正副议长",
+        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205093",
+        "date": "Fri, 25 Dec 2026 14:06:00 GMT"
+      },
+      {
+        "title": "中国办展纪念收复南中国海诸岛80周年 重申主权主张",
+        "link": "https://www.zaobao.com.sg/news/china/story20261225-10204866",
+        "date": "Fri, 25 Dec 2026 13:06:00 GMT"
+      },
+      {
+        "title": "浙江宣传：完善稳市机制并非为投资者收益兜底",
+        "link": "https://www.zaobao.com.sg/news/china/story20261225-10204737",
+        "date": "Fri, 25 Dec 2026 12:05:00 GMT"
+      },
+      {
+        "title": "中国多地明确不组织跨年庆祝活动",
+        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205011",
+        "date": "Fri, 25 Dec 2026 11:11:00 GMT"
+      },
       {
         "title": "韩国三养食品首座海外工厂在浙江嘉兴建成",
         "link": "https://www.zaobao.com.sg/news/china/story20261225-10204760",
@@ -23,110 +43,90 @@
         "title": "卢秀燕证实获AIT处长谷立言邀请访美",
         "link": "https://www.zaobao.com.sg/news/china/story20261225-10205267",
         "date": "Fri, 25 Dec 2026 09:38:00 GMT"
-      },
-      {
-        "title": "印度放宽中国等邻国赴印投资申报要求",
-        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205230",
-        "date": "Fri, 25 Dec 2026 09:38:00 GMT"
-      },
-      {
-        "title": "贵州纳雍公安介入调查死猪丢弃路旁事件",
-        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205042",
-        "date": "Fri, 25 Dec 2026 09:08:00 GMT"
-      },
-      {
-        "title": "患者做CT跌落后身亡 广东医附院：涉事技师暂停工作",
-        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205200",
-        "date": "Fri, 25 Dec 2026 08:46:07 GMT"
-      },
-      {
-        "title": "中国外交部批日借悼念战死者之名美化侵略历史",
-        "link": "https://www.zaobao.com.sg/news/china/story20261225-10205160",
-        "date": "Fri, 25 Dec 2026 08:34:03 GMT"
       }
     ],
     "Reuters": [
       {
+        "title": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+        "date": "2026-12-25 13:28:50"
+      },
+      {
+        "title": "South African sprinter Munyai dies aged 28 - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5",
+        "date": "2026-12-25 13:13:25"
+      },
+      {
+        "title": "Thai Airways appoints first female CEO - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWlIYjlwVEZlR2lxR1ZCT002aTc5d3FkcG9TZmdwclZBeHp4blV2SXBSUnBlNzlJLTRQYm95MHNvYlRHOXNiVUZaZ1poYVAweGhCWE0xcEh6RW42Yl9yUjNIc2VGdHh4NVZra0x6N1ppYzM5ZEJPbXhTaURoZTMweWNIS0k4QlplcUJDcE85SWl5MVN5UkF0TC12N3BaQmdNMkNjbjViZ1Juc0psQXlZeXZ5aEI?oc=5",
+        "date": "2026-12-25 13:06:09"
+      },
+      {
+        "title": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+        "date": "2026-12-25 13:41:43"
+      },
+      {
+        "title": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+        "date": "2026-12-25 13:15:12"
+      },
+      {
+        "title": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+        "date": "2026-12-25 13:10:44"
+      },
+      {
+        "title": "DOW JONES US BASIC RCS NDX (.DJUSBS) | Stock Price &amp; Latest News - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45ZW5DSVctb0RINnRnR1c5NFFndWFaTkJDYlhvWTM4ZkNlN1ZuTmItWDgxY2J2YlhzQWs1OFlvdzNXc1RkQ0hneWNCRjBqem90STl1R1VSWHVNUXNFaDZvR09JY08?oc=5",
+        "date": "2026-12-25 12:58:21"
+      },
+      {
         "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues - Reuters",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
         "date": "2026-12-25 07:30:52"
-      },
-      {
-        "title": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5",
-        "date": "2026-12-25 07:14:35"
-      },
-      {
-        "title": "CANARY STAKED INJ ETF (INJC.OQ) | Stock Price &amp; Latest News - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTV9tREF6ZE9TYlY5SXNhYXdVdEdSM19HcWJRWHdLX21KWjQweDJlYlI3SktRcXV5V014cTdHV0dxOWxscUJnN1F4STBTQk4zVEZCeXlNektyYndQdFdDMndFdW9WRTVwS2UzaWJB?oc=5",
-        "date": "2026-12-25 07:08:05"
-      },
-      {
-        "title": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
-        "date": "2026-12-25 07:12:07"
-      },
-      {
-        "title": "Christmas on Bondi Beach canceled as wild weather hits Australia - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VbXh6b0s4akdzakc2UGhNWWc1MVpoemRGN3dfNWw5TmVYOFkyTkpiQTBFc0NYWWxfN2JvY1ZTS0JqYTF0Yko4TU9NclVYTWxsZDktMEhfSW0zZjlJR2h5eWdPdVNYZmM?oc=5",
-        "date": "2026-12-25 07:10:30"
-      },
-      {
-        "title": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price &amp; Latest News - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQVVDX2U3c2pydS1SOVk4SnRmRmN1c2xGUWlKN0hUZG1XNWJIMjVjTDBJcUctdFpGMVJvdlAtSDlGMW54NmdOLXlIYmpMYmxOdXlTNEZQTVBLMUw2ZnFSc2NyMEVqa0d5N3laWg?oc=5",
-        "date": "2026-12-25 06:55:56"
-      },
-      {
-        "title": "Floods kill over a hundred in Congo, health ministry report shows - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVXzFJNHhXV2tYd3d6Vk1zS2daMHFKZGxKekRmVUNyWjZJZkg4WDIzdnlUbWR6SlRKWEVZSjE5eENtVklaZnNJeU9PSXNTNmZuVXVXcHBhbmtUbk9MeDNIeWJoVFRNUUE?oc=5",
-        "date": "2026-12-25 07:23:42"
-      },
-      {
-        "title": "Reuters - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVHRUNXUwQ3V3LXl1ZWJuNVQ1SE5jRXdJU19HT3BKUVpyQTdyNGJDbndtNG45alhnMG5ra2s0aVc4cUFvNFZfZTVhVjY4ZkpZaFIxMHRLSEZQNWRKMGNPRlJmdXRuQWZSQkdaLTZ0WXFfV3BZWksxVG5MbFNsNjBIdEVLQ3FmWWgzSlVtSi1tSmRReHJ3YjNlQ19DdjRrZmJDZFU0UlJhVThHQm94RmlrLXNHanNTM2xIRW9mbnpZNk5zTnp6cm4tTWNsV2lDQmtHZTY4VkQwVl85REo2WjJ3ZTR6TGYtS0xTU09oZjBrUVhqdURfVDBnZ0JIak5scW44WmZNTjJNd21XaUlhM19EQUxXU2dWUlJTNUxULWM2dmROREU4QncyT3N2aFRnMURDbTlqLTZ6dlhqYVE?oc=5",
-        "date": "2026-12-25 00:58:19"
       }
     ],
     "BBC News": [
       {
+        "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+        "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 25 Dec 2026 15:15:38 GMT"
+      },
+      {
+        "title": "Watch: The King's Christmas message in full",
+        "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 25 Dec 2026 15:10:04 GMT"
+      },
+      {
         "title": "Camilla misses traditional service at Sandringham due to flu",
         "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 25 Dec 2026 11:08:35 GMT"
+        "date": "Fri, 25 Dec 2026 14:18:05 GMT"
       },
       {
-        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
         "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 25 Dec 2026 09:57:25 GMT"
+        "date": "Fri, 25 Dec 2026 13:03:48 GMT"
       },
       {
-        "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
-        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 24 Dec 2026 20:56:02 GMT"
+        "title": "China warns of global economic chaos over US chip law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 25 Dec 2026 14:01:20 GMT"
       },
       {
-        "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-        "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 24 Dec 2026 22:28:24 GMT"
-      },
-      {
-        "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-        "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 25 Dec 2026 00:02:53 GMT"
-      },
-      {
-        "title": "UK records its mildest Christmas Day morning on record",
-        "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 25 Dec 2026 10:48:04 GMT"
-      },
-      {
-        "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 25 Dec 2026 00:06:55 GMT"
+        "title": "Harry Potter fans and critics give their verdicts on new TV show",
+        "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 25 Dec 2026 13:00:11 GMT"
       },
       {
         "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
         "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
         "date": "Fri, 25 Dec 2026 01:25:04 GMT"
+      },
+      {
+        "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
+        "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 25 Dec 2026 08:31:12 GMT"
       }
     ],
     "The New York Times": [
@@ -146,14 +146,19 @@
         "date": "Tue, 22 Dec 2026 12:36:42 +0000"
       },
       {
+        "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+        "link": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
+        "date": "Fri, 25 Dec 2026 10:00:17 +0000"
+      },
+      {
         "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
         "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
         "date": "Thu, 24 Dec 2026 10:01:36 +0000"
       },
       {
-        "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
-        "link": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
-        "date": "Fri, 25 Dec 2026 10:00:17 +0000"
+        "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+        "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+        "date": "Fri, 25 Dec 2026 10:01:22 +0000"
       },
       {
         "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
@@ -161,14 +166,9 @@
         "date": "Fri, 25 Dec 2026 05:01:20 +0000"
       },
       {
-        "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-        "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-        "date": "Fri, 25 Dec 2026 10:00:50 +0000"
-      },
-      {
-        "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-        "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-        "date": "Fri, 25 Dec 2026 10:01:22 +0000"
+        "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+        "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+        "date": "Fri, 25 Dec 2026 11:54:42 +0000"
       }
     ],
     "The Guardian": [
@@ -215,51 +215,51 @@
     ],
     "Al Jazeera": [
       {
-        "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-        "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 10:48:41 +0000"
+        "title": "Europe’s far right says it is saving Christmas; but from whom?",
+        "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 15:11:51 +0000"
       },
       {
-        "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
-        "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 10:37:24 +0000"
+        "title": "Finland says it likely shot down an armed Russian cruise missile",
+        "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 15:10:00 +0000"
       },
       {
-        "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-        "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 10:04:12 +0000"
+        "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+        "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 15:02:20 +0000"
       },
       {
-        "title": "Israel finds its military most likely killed captive soldier in Gaza",
-        "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 09:54:06 +0000"
+        "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+        "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 14:29:32 +0000"
       },
       {
-        "title": "The language of Jesus, on the lips of Syria’s children",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 09:28:42 +0000"
+        "title": "China launches remote-sensing satellites",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 14:28:11 +0000"
       },
       {
-        "title": "Syrians celebrate Christmas amid instability",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 09:00:52 +0000"
+        "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 14:15:09 +0000"
       },
       {
-        "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-        "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 08:54:51 +0000"
+        "title": "Russia says ceasefire holding as both sides report thousands of violations",
+        "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 13:23:27 +0000"
       },
       {
-        "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-        "date": "Fri, 25 Dec 2026 08:49:21 +0000"
+        "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+        "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+        "date": "Fri, 25 Dec 2026 12:38:55 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Wine investors toast gains after three years in the red",
-        "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-        "date": "Fri, 25 Dec 2026 05:00:18 GMT"
+        "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+        "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+        "date": "Fri, 25 Dec 2026 14:00:08 GMT"
       },
       {
         "title": "‘Technologies come and go’: inside Oxford’s great library",
@@ -277,24 +277,24 @@
         "date": "Fri, 25 Dec 2026 05:00:09 GMT"
       },
       {
+        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+        "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+        "date": "Fri, 25 Dec 2026 11:00:08 GMT"
+      },
+      {
         "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
         "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
         "date": "Fri, 25 Dec 2026 05:00:09 GMT"
       },
       {
-        "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-        "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+        "title": "Wine investors toast gains after three years in the red",
+        "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
         "date": "Fri, 25 Dec 2026 05:00:18 GMT"
       },
       {
-        "title": "Former BP boss lined up as chair of trading house Mercuria",
-        "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-        "date": "Thu, 24 Dec 2026 16:27:17 GMT"
-      },
-      {
-        "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
-        "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
-        "date": "Fri, 25 Dec 2026 05:00:18 GMT"
+        "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+        "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+        "date": "Fri, 25 Dec 2026 05:00:09 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -343,6 +343,16 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+        "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+        "date": "Fri, 25 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "title": "Element Roku TV Smart Projector Review: Simply Budget",
+        "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+        "date": "Fri, 25 Dec 2026 11:15:00 +0000"
+      },
+      {
         "title": "Folding Phones Finally Broke Through in 2026",
         "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
         "date": "Fri, 25 Dec 2026 11:00:00 +0000"
@@ -371,19 +381,24 @@
         "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
         "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
         "date": "Thu, 24 Dec 2026 11:02:00 +0000"
-      },
-      {
-        "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-        "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-        "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-        "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-        "date": "Thu, 24 Dec 2026 11:00:00 +0000"
       }
     ],
     "The Verge": [
+      {
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "date": "2026-12-25 13:00:00"
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "date": "2026-12-25 12:00:00"
+      },
+      {
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "date": "2026-12-25 12:00:00"
+      },
       {
         "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -408,21 +423,6 @@
         "title": "Meta ordered to stop selling smart glasses in the Netherlands",
         "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
         "date": "2026-12-24 12:34:55"
-      },
-      {
-        "title": "The night sky is not your server farm",
-        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-        "date": "2026-12-24 12:00:00"
-      },
-      {
-        "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-        "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-        "date": "2026-12-24 11:27:03"
-      },
-      {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "date": "2026-12-24 10:50:37"
       }
     ],
     "TechCrunch": [
@@ -469,44 +469,44 @@
     ],
     "Hacker News": [
       {
-        "title": "CollectWise (YC F24) Is Hiring",
-        "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-        "date": "Fri, 25 Dec 2026 07:01:20 +0000"
+        "title": "Found a backdoor on my NixOS laptop",
+        "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "date": "Fri, 25 Dec 2026 14:59:10 +0000"
       },
       {
-        "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-        "link": "https://regolith-desktop.com/",
-        "date": "Fri, 25 Dec 2026 06:44:12 +0000"
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+        "date": "Fri, 25 Dec 2026 14:24:43 +0000"
       },
       {
-        "title": "Evenlab, a new color space",
-        "link": "https://meetevenlab.vercel.app/",
-        "date": "Fri, 25 Dec 2026 05:54:30 +0000"
+        "title": "Ask HN: What's up with all the AI hate?",
+        "link": "https://news.ycombinator.com/item?id=51049713",
+        "date": "Fri, 25 Dec 2026 14:06:50 +0000"
       },
       {
-        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-        "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "date": "Fri, 25 Dec 2026 05:34:38 +0000"
+        "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+        "link": "https://github.com/cl3m/swift-native",
+        "date": "Fri, 25 Dec 2026 14:02:29 +0000"
       },
       {
-        "title": "Windows 3.1 source code from OS/2 leaked",
-        "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-        "date": "Fri, 25 Dec 2026 04:43:34 +0000"
+        "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+        "link": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+        "date": "Fri, 25 Dec 2026 14:00:12 +0000"
       },
       {
-        "title": "Anacron was backdoored, what now",
-        "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-        "date": "Fri, 25 Dec 2026 03:05:17 +0000"
+        "title": "The Grug Brained Developer",
+        "link": "https://grugbrain.dev/",
+        "date": "Fri, 25 Dec 2026 13:35:44 +0000"
       },
       {
-        "title": "What's New in Ruby 4.1",
-        "link": "https://nithinbekal.com/posts/ruby-4-1/",
-        "date": "Fri, 25 Dec 2026 02:58:54 +0000"
+        "title": "Ruby 4.1.0 Released",
+        "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+        "date": "Fri, 25 Dec 2026 13:10:21 +0000"
       },
       {
-        "title": "Zerotier Data Security Incident",
-        "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "date": "Fri, 25 Dec 2026 02:49:27 +0000"
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+        "date": "Fri, 25 Dec 2026 12:52:34 +0000"
       }
     ],
     "Reddit": [
@@ -554,6 +554,16 @@
     "PCMag": [],
     "CNET": [
       {
+        "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
+        "link": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
+        "date": "2026-12-25 14:00:28"
+      },
+      {
+        "title": "A Foolproof Formula for Air Frying Almost Anything",
+        "link": "https://www.cnet.com/home/kitchen-and-household/how-to-adapt-any-recipe-for-the-air-fryer/",
+        "date": "2026-12-25 13:00:21"
+      },
+      {
         "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015",
         "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/",
         "date": "2026-12-24 22:00:24"
@@ -582,16 +592,6 @@
         "title": "Today’s NYT Mini Crossword Answers for Thursday, Dec. 24",
         "link": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-24-2026/",
         "date": "2026-12-24 14:42:10"
-      },
-      {
-        "title": "The Hardest NYT Connections Puzzles of 2026 Stumped Us All",
-        "link": "https://www.cnet.com/tech/gaming/the-hardest-nyt-connections-puzzles-of-2026-stumped-us-all/",
-        "date": "2026-12-24 14:00:03"
-      },
-      {
-        "title": "Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 24, #2014",
-        "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-24-puzzle-2014/",
-        "date": "2026-12-24 10:57:26"
       }
     ],
     "AP": [],
