@@ -1,93 +1,123 @@
 {
-  "updated": "2026-12-29T04:29:37.605Z",
+  "updated": "2026-12-29T11:49:26.562Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
-        "title": "王毅：反对美国任意对古巴使用武力",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217828",
-        "date": "Tue, 29 Dec 2026 02:57:09 GMT"
+        "title": "肺癌连续四年位居台湾十大癌症之首",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10219430",
+        "date": "Tue, 29 Dec 2026 10:18:00 GMT"
       },
       {
-        "title": "DeepSeek研究员：AI明年底将强大到难以想象",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217798",
-        "date": "Tue, 29 Dec 2026 02:50:36 GMT"
+        "title": "受贿近2亿人民币 中共海南省委原常委倪强判死缓",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220524",
+        "date": "Tue, 29 Dec 2026 09:37:39 GMT"
       },
       {
-        "title": "官媒批个别年轻干部热衷自我设计：升迁落空易腐化",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217619",
-        "date": "Tue, 29 Dec 2026 02:29:40 GMT"
+        "title": "贸易商：中国一夜采购逾70万吨美国大豆 接近兑现年度承诺",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220458",
+        "date": "Tue, 29 Dec 2026 09:31:37 GMT"
       },
       {
-        "title": "中国国家发改委原秘书长伍浩涉受贿被公诉",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217581",
-        "date": "Tue, 29 Dec 2026 02:22:40 GMT"
+        "title": "北京市发改委主任杨秀玲升任副市长",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220429",
+        "date": "Tue, 29 Dec 2026 09:26:03 GMT"
       },
       {
-        "title": "国民党质疑美对台政策转变 促赖清德政府说明",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217348",
-        "date": "Tue, 29 Dec 2026 01:44:20 GMT"
+        "title": "中国延长四类贷款贴息政策至2027年底",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220314",
+        "date": "Tue, 29 Dec 2026 09:11:07 GMT"
       },
       {
-        "title": "中国三大国行据报拟增加网络安全开支 防AI辅助黑客攻击",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217283",
-        "date": "Tue, 29 Dec 2026 01:30:41 GMT"
+        "title": "港铁据报考虑首发熊猫债",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10219918",
+        "date": "Tue, 29 Dec 2026 09:01:00 GMT"
       },
       {
-        "title": "比亚迪进军欧洲 自产自供模式面临考验",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217190",
-        "date": "Tue, 29 Dec 2026 00:58:51 GMT"
+        "title": "大陆官媒称2026年是“台独”遭遇全方位挫败的一年",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220162",
+        "date": "Tue, 29 Dec 2026 08:52:57 GMT"
       },
       {
-        "title": "香港11月出口增幅放缓至43.3% 低于市场预期",
-        "link": "https://www.zaobao.com.sg/news/china/story20261229-10217185",
-        "date": "Tue, 29 Dec 2026 00:57:07 GMT"
+        "title": "曾因发文质疑鸿茅药酒被跨省抓捕 47岁谭秦东去世",
+        "link": "https://www.zaobao.com.sg/news/china/story20261229-10220019",
+        "date": "Tue, 29 Dec 2026 08:37:56 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-        "date": "2026-12-29 01:41:40"
+        "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+        "date": "2026-12-29 07:10:26"
       },
       {
-        "title": "UK watchdog tells consumers not to share bank details with AI agents - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
-        "date": "2026-12-29 01:37:11"
+        "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+        "date": "2026-12-29 07:21:04"
       },
       {
-        "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-        "date": "2026-12-29 01:05:08"
+        "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+        "date": "2026-12-29 07:03:50"
       },
       {
-        "title": "Avalanche look to regroup against Blues before Winter Classic - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHRFY043SzRtOHlOVnplb2Y3ZmxzMEM3c0dxVzhsdkQtZ3RwWW9ZR3pORXhDbG10ZS02dGVGTWU2b09hWTg5WUxzT0JEZzhqZkdFRHZxVHBMWjJJeTJqdm1hNXJHOEJ4N1JjMVlGbWxkbzQwZmNfblpqSHhQNmkyQWVEbHo5QlZEVVQxU1RzcWlDU0dIMkxfZklpR1Y5aWxWS3J0c1dOZ3Q1SndqQVRn?oc=5",
-        "date": "2026-12-29 01:21:08"
-      },
-      {
-        "title": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+        "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-        "date": "2026-12-29 01:44:51"
+        "date": "2026-12-29 07:27:30"
       },
       {
-        "title": "Jack Hughes, Devils set out to end skid against Mammoth - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2ozUzVkLW9kMEN1a1BPWmFhUTJnWWVIUy1sU0laSjNTMmVYbDZiSEttczMwdm9XOW41aHJZa2ZwRzJ2NEtrYWxIaHVObnMzRjNpeUdlQnlCTEh0US1CeTRzZ0s2MjhJMnYxMEoxRF9TSEhZRHluNXRua2Fsd1ZtTmNrWFhTMXNwajI4UXZObEJxN2FuOHdfZzMwczJPWkFSTGlFLUFn?oc=5",
-        "date": "2026-12-29 01:35:10"
+        "title": "Is the US attack on Cuba legal? - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+        "date": "2026-12-29 07:24:54"
       },
       {
-        "title": "- Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTU2VFJiMktGM3o3LUVDR2c5dGNDTjNwbnR0WWxWNVNObHplWWdSWWpWeWlORlJVVWZXa21QbGoyRzJUa3JKMGczLUl4OHZzZ1V1X2pGb3ZZNGUwR3lieTFPSXR3VFJ2V1dhRThKdnBzQzJsZG5MbFBnT2VlZzlfWXRJcjJUaFNnQVNIQnpEdUIyNExKVkJtRndLc3Joa190RDdvUXd4M3FNdENfN2RrVERiUQ?oc=5",
-        "date": "2026-12-29 01:12:34"
+        "title": "Rupee hits over one-month low as oil firms, corporates step up dollar buying - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckRQaHNFSXU1dFptVXpWTDcxV3VYcGNKOHpGNmVJeDBRRVNBbm5oZ016N1VjdW5FcnNPbkxZZGx5elZ1R3M4R1hGUExTQzNIMXZDTHM0TWVuY3JSM19DcVk0d0RWVzduMXlBUXk5c19wNG1OUTZ4RlUxQjR5OXcxcHZUc2doVGdza0RFZTNhUEx0a29OVkxnRG5PcDNwZThjQ2kxTmE5SV9DRzQzMEZGdU9Xcw?oc=5",
+        "date": "2026-12-29 06:59:40"
       },
       {
-        "title": "'Harry Potter' TV series brings record audience to HBO - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5",
-        "date": "2026-12-28 21:37:43"
+        "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+        "date": "2026-12-29 07:12:22"
+      },
+      {
+        "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5",
+        "date": "2026-12-29 07:42:45"
       }
     ],
     "BBC News": [
+      {
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 02:49:28 GMT"
+      },
+      {
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 01:01:47 GMT"
+      },
+      {
+        "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+        "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 05:48:49 GMT"
+      },
+      {
+        "title": "Discounter retailer Poundstretcher on brink of administration",
+        "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 11:34:35 GMT"
+      },
+      {
+        "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+        "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 03:21:17 GMT"
+      },
+      {
+        "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+        "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+        "date": "Tue, 29 Dec 2026 11:27:13 GMT"
+      },
       {
         "title": "Putin admits Russian cruise missile entered Finnish airspace",
         "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
@@ -97,43 +127,13 @@
         "title": "Special educational needs reform rollout 'patchy', minister says",
         "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
         "date": "Tue, 29 Dec 2026 03:11:34 GMT"
-      },
-      {
-        "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 03:21:17 GMT"
-      },
-      {
-        "title": "British couple in Iran sign letter appealing for help",
-        "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-        "date": "Mon, 28 Dec 2026 18:24:06 GMT"
-      },
-      {
-        "title": "Sir Tony Robinson to join EastEnders for special appearance",
-        "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
-        "date": "Mon, 28 Dec 2026 20:00:02 GMT"
-      },
-      {
-        "title": "'Fireball' meteor shower to end the year and start 2027",
-        "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-        "date": "Mon, 28 Dec 2026 14:16:14 GMT"
-      },
-      {
-        "title": "Brilliant Bedingham leaves England needing history",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-        "date": "Mon, 28 Dec 2026 16:06:35 GMT"
-      },
-      {
-        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-        "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 01:44:59 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-        "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-        "date": "Mon, 28 Dec 2026 22:42:55 +0000"
+        "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+        "date": "Tue, 29 Dec 2026 10:01:52 +0000"
       },
       {
         "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
@@ -141,77 +141,118 @@
         "date": "Tue, 29 Dec 2026 03:01:02 +0000"
       },
       {
-        "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-        "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
-        "date": "Tue, 29 Dec 2026 00:15:50 +0000"
+        "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+        "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+        "date": "Tue, 29 Dec 2026 05:01:31 +0000"
       },
       {
-        "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-        "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-        "date": "Mon, 28 Dec 2026 23:22:33 +0000"
+        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+        "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+        "date": "Tue, 29 Dec 2026 10:01:05 +0000"
       },
       {
-        "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-        "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-        "date": "Mon, 28 Dec 2026 22:50:07 +0000"
+        "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+        "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+        "date": "Tue, 29 Dec 2026 10:01:46 +0000"
       },
       {
-        "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
-        "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
-        "date": "Mon, 28 Dec 2026 23:25:29 +0000"
+        "title": "The Best Longevity Advice of 2026",
+        "link": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
+        "date": "Tue, 29 Dec 2026 10:00:24 +0000"
       },
       {
-        "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-        "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-        "date": "Tue, 29 Dec 2026 04:17:40 +0000"
+        "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+        "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+        "date": "Tue, 29 Dec 2026 10:04:29 +0000"
       },
       {
-        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-        "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-        "date": "Mon, 28 Dec 2026 22:15:01 +0000"
+        "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+        "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+        "date": "Tue, 29 Dec 2026 05:01:05 +0000"
       }
     ],
-    "The Guardian": [],
+    "The Guardian": [
+      {
+        "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+        "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+        "date": "2026-12-28 13:00:20"
+      },
+      {
+        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+        "date": "2026-12-28 05:00:10"
+      },
+      {
+        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+        "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+        "date": "2026-12-27 16:48:23"
+      },
+      {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "date": "2026-12-27 11:27:19"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "date": "2026-12-26 07:15:27"
+      },
+      {
+        "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+        "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+        "date": "2026-12-29 11:09:31"
+      },
+      {
+        "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+        "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+        "date": "2026-12-29 10:00:48"
+      },
+      {
+        "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+        "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "date": "2026-12-29 09:05:45"
+      }
+    ],
     "Al Jazeera": [
       {
-        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-        "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 03:57:13 +0000"
+        "title": "In Miami, US strikes on Cuba draw mixed emotions",
+        "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 11:36:38 +0000"
       },
       {
-        "title": "At least two dead, several missing in western Germany building collapse",
-        "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 03:20:50 +0000"
+        "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 11:34:46 +0000"
       },
       {
-        "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-        "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 02:30:44 +0000"
+        "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 11:23:03 +0000"
       },
       {
-        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-        "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 02:11:39 +0000"
+        "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+        "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 10:59:24 +0000"
       },
       {
-        "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 01:57:06 +0000"
+        "title": "The Cuba attack: A desperate attempt to distract",
+        "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 10:53:42 +0000"
       },
       {
-        "title": "What does the US stand to gain from attacking Cuba?",
-        "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 01:54:56 +0000"
+        "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+        "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 10:41:31 +0000"
       },
       {
-        "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-        "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 00:56:13 +0000"
+        "title": "Cubans describe shrapnel falling on homes during US attack",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 10:18:34 +0000"
       },
       {
-        "title": "Trump blames Cuba for funding Black Lives Matter protests",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-        "date": "Tue, 29 Dec 2026 00:18:06 +0000"
+        "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
+        "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
+        "date": "Tue, 29 Dec 2026 10:03:12 +0000"
       }
     ],
     "Financial Times": [
@@ -221,17 +262,17 @@
         "date": "Tue, 29 Dec 2026 00:52:44 GMT"
       },
       {
+        "title": "UK cannot support US strikes on Cuba, says Miliband",
+        "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+        "date": "Tue, 29 Dec 2026 09:49:06 GMT"
+      },
+      {
         "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
         "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
         "date": "Mon, 28 Dec 2026 18:48:58 GMT"
       },
       {
-        "title": "How Trump’s Cuba campaign unfolded",
-        "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-        "date": "Mon, 28 Dec 2026 21:35:27 GMT"
-      },
-      {
-        "title": "The six leaders running Cuba",
+        "title": "Who really is in charge in Cuba?",
         "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
         "date": "Tue, 29 Dec 2026 02:22:58 GMT"
       },
@@ -246,14 +287,14 @@
         "date": "Mon, 28 Dec 2026 12:39:45 GMT"
       },
       {
-        "title": "Putin admits Russian missile strayed into Finnish airspace",
-        "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-        "date": "Mon, 28 Dec 2026 17:37:09 GMT"
-      },
-      {
         "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
         "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
         "date": "Tue, 29 Dec 2026 01:00:01 GMT"
+      },
+      {
+        "title": "European IPOs buck global trend to shrink in 2026",
+        "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+        "date": "Tue, 29 Dec 2026 05:00:12 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -302,6 +343,36 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
+        "link": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
+        "date": "Tue, 29 Dec 2026 11:30:00 +0000"
+      },
+      {
+        "title": "I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned",
+        "link": "https://www.wired.com/story/arcteryx-sperro-sv-system-0/",
+        "date": "Tue, 29 Dec 2026 11:01:00 +0000"
+      },
+      {
+        "title": "Getting Government Contracts Is the New Government Efficiency",
+        "link": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+        "date": "Tue, 29 Dec 2026 11:00:00 +0000"
+      },
+      {
+        "title": "Get Ready for AI in Your Brain",
+        "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+        "date": "Tue, 29 Dec 2026 11:00:00 +0000"
+      },
+      {
+        "title": "AT&T Review: Reliable Service, No Frills",
+        "link": "https://www.wired.com/review/att-wireless/",
+        "date": "Tue, 29 Dec 2026 10:30:00 +0000"
+      },
+      {
+        "title": "The Worst Hacks of 2026",
+        "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+        "date": "Tue, 29 Dec 2026 10:00:00 +0000"
+      },
+      {
         "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
         "link": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
         "date": "Mon, 28 Dec 2026 20:11:43 +0000"
@@ -310,36 +381,6 @@
         "title": "Everything We Know About the US Attack on Cuba",
         "link": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
         "date": "Mon, 28 Dec 2026 16:53:15 +0000"
-      },
-      {
-        "title": "The 6 Best Laptops for Battery Life",
-        "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
-        "date": "Mon, 28 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-        "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
-        "date": "Mon, 28 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
-        "link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
-        "date": "Mon, 28 Dec 2026 11:30:00 +0000"
-      },
-      {
-        "title": "Math Drama Is Officially the Sexiest Drama",
-        "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-        "date": "Mon, 28 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Carbon Removal’s New Hero? Big Oil",
-        "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-        "date": "Mon, 28 Dec 2026 11:00:00 +0000"
-      },
-      {
-        "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-        "link": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
-        "date": "Mon, 28 Dec 2026 10:30:00 +0000"
       }
     ],
     "The Verge": [],
@@ -387,44 +428,44 @@
     ],
     "Hacker News": [
       {
-        "title": "A rare look inside the shuttered San Francisco Centre mall",
-        "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-        "date": "Tue, 29 Dec 2026 03:28:32 +0000"
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "date": "Tue, 29 Dec 2026 11:12:53 +0000"
       },
       {
-        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-        "link": "https://facebookresearch.github.io/DeFormer/",
-        "date": "Tue, 29 Dec 2026 02:34:20 +0000"
+        "title": "Those times the US military tried to shoot down the planet Venus",
+        "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+        "date": "Tue, 29 Dec 2026 10:54:19 +0000"
       },
       {
-        "title": "OpenRouter for Uncensored Models",
-        "link": "https://openuncensored.com",
-        "date": "Tue, 29 Dec 2026 01:30:04 +0000"
+        "title": "UK jobs being 'devoured' by AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "date": "Tue, 29 Dec 2026 10:41:16 +0000"
       },
       {
-        "title": "Removing a fraud prevention test from Claude",
-        "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "date": "Tue, 29 Dec 2026 01:18:53 +0000"
+        "title": "Weight-loss drugs could slow ageing process, say scientists",
+        "link": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+        "date": "Tue, 29 Dec 2026 10:28:33 +0000"
       },
       {
-        "title": "Humane",
-        "link": "https://www.yanirnulman.com/humane",
-        "date": "Tue, 29 Dec 2026 01:13:50 +0000"
+        "title": "LinkedIn is increasingly being used as a dating site",
+        "link": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+        "date": "Tue, 29 Dec 2026 08:28:10 +0000"
       },
       {
-        "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-        "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-        "date": "Tue, 29 Dec 2026 01:12:08 +0000"
+        "title": "rm -rf /usr (2011)",
+        "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+        "date": "Tue, 29 Dec 2026 05:28:12 +0000"
       },
       {
-        "title": "Springer Nature websites offline for days after cyberattack",
-        "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-        "date": "Tue, 29 Dec 2026 01:05:50 +0000"
+        "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+        "link": "https://github.com/JacksonDam/32Silicon",
+        "date": "Tue, 29 Dec 2026 05:21:30 +0000"
       },
       {
-        "title": "Inference Cooperative",
-        "link": "https://inference.coop/",
-        "date": "Tue, 29 Dec 2026 00:18:46 +0000"
+        "title": "Gratitude in the Time of Private Equity",
+        "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+        "date": "Tue, 29 Dec 2026 03:48:08 +0000"
       }
     ],
     "Reddit": [],
