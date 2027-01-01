@@ -1,270 +1,224 @@
 {
-  "updated": "2026-12-31T15:58:08.500Z",
+  "updated": "2027-01-01T03:24:48.338Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
+        "title": "赖清德新年谈话：香港经验告诉台湾 和平不能只靠一纸协定",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232741",
+        "date": "Fri, 01 Jan 2027 01:53:02 GMT"
+      },
+      {
+        "title": "中国国防部吁美国立即停止对古巴的军事行动",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232637",
+        "date": "Fri, 01 Jan 2027 01:19:06 GMT"
+      },
+      {
+        "title": "广州中院裁定恒大地产集团破产",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232604",
+        "date": "Fri, 01 Jan 2027 00:59:57 GMT"
+      },
+      {
+        "title": "夏林茂、陈吉宁、王忠林等六人被终止全国人大代表资格",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232588",
+        "date": "Fri, 01 Jan 2027 00:48:03 GMT"
+      },
+      {
+        "title": "中国证监会发布先行赔付指导意见 加强投资者权益保护",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232529",
+        "date": "Thu, 31 Dec 2026 23:59:34 GMT"
+      },
+      {
+        "title": "中国强调落实就业优先战略 扩大新就业群体社保覆盖面",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10232490",
+        "date": "Thu, 31 Dec 2026 23:23:03 GMT"
+      },
+      {
+        "title": "韩咏红：广州医生谭秦东之死",
+        "link": "https://www.zaobao.com.sg/news/china/story20270101-10231683",
+        "date": "Thu, 31 Dec 2026 21:00:00 GMT"
+      },
+      {
         "title": "习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年",
         "link": "https://www.zaobao.com.sg/news/china/story20261231-10231843",
         "date": "Thu, 31 Dec 2026 12:34:09 GMT"
-      },
-      {
-        "title": "韩国女子游台命丧高雄旅馆 男友一审无罪后改判监禁",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10231305",
-        "date": "Thu, 31 Dec 2026 12:15:00 GMT"
-      },
-      {
-        "title": "巴特尔任中国自然资源部部长 两解放军将领被免人大职务",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10231820",
-        "date": "Thu, 31 Dec 2026 11:59:43 GMT"
-      },
-      {
-        "title": "两蒋遗体火化提案连署达标 蒋万安：盼尊重历史及家属意见",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10230110",
-        "date": "Thu, 31 Dec 2026 11:01:00 GMT"
-      },
-      {
-        "title": "特朗普签署《豪猪法案》 简化对台军售程序",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10230825",
-        "date": "Thu, 31 Dec 2026 10:35:26 GMT"
-      },
-      {
-        "title": "香港“加风”四起 市民生活成本面临新一轮压力",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10230321",
-        "date": "Thu, 31 Dec 2026 10:18:49 GMT"
-      },
-      {
-        "title": "习近平：2026年顺利完成经济社会发展主要目标任务",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10231531",
-        "date": "Thu, 31 Dec 2026 10:14:30 GMT"
-      },
-      {
-        "title": "珠海区属国企正方集团信托贷款违约 资产负债率近九成",
-        "link": "https://www.zaobao.com.sg/news/china/story20261231-10230299",
-        "date": "Thu, 31 Dec 2026 10:07:00 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
-        "date": "2026-12-31 12:55:03"
+        "title": "South Korea exports post best year in more than half a century on AI boom - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
+        "date": "2027-01-01 01:05:51"
       },
       {
-        "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-        "date": "2026-12-31 13:03:17"
+        "title": "From Hong Kong to Dubai, colorful displays welcome the New Year - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04NTlZd1NFVTF2V2FaeHFyQmwyNGdFV0JnSThJRWxjN1ltTjF4OWZOR2luYmtwNzN6SlFfT0EzQVJBcjhHYnNFY0Yzc1VQLWRhRzNfbjBQWG5oVTl2dzNIZ1RLS21zTTA?oc=5",
+        "date": "2027-01-01 01:03:42"
       },
       {
-        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-        "date": "2026-12-31 13:33:34"
+        "title": "Washington (St. Louis) coach Lisa Stone suffers potentially life-threatening injuries - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUklzbmFuclphbzF6U2VSRnlnRTFqZ2ZqR05OMjBSVk0yaldQTFpDejdYZW9mX1JvR0Y3UHF1T05LS2JVdTYyYk94SUhBeC1PS05YRVFhZ0JwLVBuaEw4Z1FYdGxYZEtuVkFBekxpa21MZHFxQmZSaHJhR2lpZlRSVl9OaHB6bGxnSDhYLW5qZHp2bXpKS3FEcnpmMjItZE9SWm5qUlhUNW14WHFEdmxiV2JJenUxYzd4dXV0QlJ3?oc=5",
+        "date": "2027-01-01 01:09:55"
       },
       {
-        "title": "Dutch banks face big increase in cyber incidents, central bank says - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjE2Tnl5TDBnc3E4bHZKT1lITHBJSzZLYk5UdS1BVTNhVkNhSnJISWQzZXFsU29lUzRJLVVSbzhlWUFYY1lURTh3N29hbUxiYnphRkpFRDNjU1pLdTFFTFpsOHBiTk9jYmZ5cWVwNWRSWms3Q3ZjZzVScjlydVRtNlJLNVpGRHRJRzNrcF82ZTVuM0pVZFp6T0pzREdJcHZQQkFvYm92REtkRDZzOERzWEhFRkpad0Y0?oc=5",
-        "date": "2026-12-31 12:56:10"
+        "title": "- Reuters",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95cktRY3YyLUJpa1hUaVVHNkIzcFktUjloUzluR2ZJcmdKczdBazJuSmpxTEEzRFlPcmIyTFRZVEZiYlRDQTFBUF82SGtTdXozajE4TjE5U0FOR1BzUUYtYUpmQ05DTUFGWXZHSGVfejNsQXEyUFo1bmNmWQ?oc=5",
+        "date": "2027-01-01 00:55:18"
       },
       {
-        "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025 - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5uejZWYXFHcEhuaTZyaGZSQmxfeEVST0dtNjVJLTNxa0dSdW1JZUJMLW8yaEo4QWVnZ1lqMjNWdmducnhjYllzQXpwOWFzellVVVNnbGlMUmJKNzVod05Xa2tsczBCLXJOSzBIQWxsNks4MW12NEgtNm93dnFZOE1VZEZZYUowblBPekliQ253YzBsZ0RsdmIwTVlQbWxSRFAyYS05U0U3NEtKMTBtN2RmSlU3U2RDN3BCemFSOHN1amFxQmhCZDZIVlY?oc=5",
-        "date": "2026-12-31 13:16:51"
+        "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
+        "date": "2026-12-31 19:21:24"
       },
       {
-        "title": "Dowman signs long-term contract with Arsenal on 17th birthday - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHdwM0dPNGl5WFlDbVBIRWxmbWduSmhBaFhYdUpVZ2tDSjhmdXlUTnNDbGw5WFI5RkFJMDQ0Mjc4S3RyWm5lY0JfOXZfVmJtbVVpZVRnMzdwVlVrUGxSanM5Z21iSlJUSXZjYkNMdmJ6dUhNbGhvQzk4STdkQ0lBRlhqYU9vOVFYODFrbHZuTEY0XzdwWkwyakhmM0lTSjZ4WGdaTGlxdW81NGUy?oc=5",
-        "date": "2026-12-31 13:21:43"
+        "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
+        "date": "2026-12-31 19:01:55"
       },
       {
-        "title": "China vows to prioritise jobs, extend social insurance to more gig workers - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0tfcVYxTFdzUDJreVFJSHFWbEhhVjRlazVQUmczRFhXaUV5d3Rfa2Z0UHJnMUg3Q0RSRUw4Vmp3ejRCQXRDWlBBYVZOMGpuQl9TMmFiOXJDV2hQbGVwbEM4WHlHQUdlWWp4b2FucHp3OHVLYlR2dkd3WUxBN0pyMkl5UktoY3YzMlRkZnRUX2Z5eXpPMkhvN2ZPUkY3VURvQUVwVGpHNU1VTThLMTg4WTY5UlVHQ2FabWVDU0VaSVdFRUl0?oc=5",
-        "date": "2026-12-31 13:00:21"
+        "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+        "date": "2026-12-31 19:19:55"
       },
       {
-        "title": "She fled a deadly siege in Ukraine. Then Russia gave her home to a stranger. - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1cxTWU5X201a3Y1ZWY0Q08xUVRGb3VKVFpWOGNSU2UtNHU2SXpiSXlhY2hSQ1lhXzUtVmdxS01mamkxdUszdlkzc2tVczFGWU04RXVWZXlnSEZfU3BLbThfRG1TOUJjcWM2ZWNqY1RBYjY1a2pYaVNWZE5LSFdFUGFabmNjLUx4OWtJb1BoOU5WQ3k0WWhlMkhCckYxTTJMTm9tVXZRd0YtclRBT0Nub2ZMQ1IwdzJTM0hVRFNUTENKQUE?oc=5",
-        "date": "2026-12-31 13:25:14"
+        "title": "Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaE5wdTZ0eXhrUlBrdTY0azljRVphOXJDZ1NsVk5rM05QcEhoUkZTcXN1SEptZWdxWGViVG9HaHBYdmw3M2VNTWZhZmxxNUUzTmtheTR6NDJRVkVGNk9HcDN2TksyaExUN1lvRVloQnRXSkNBUS12dVNrY1U0VWtnUUFEbFl6M05DZi03LVhXd2hRdW5FV2VPT1EwOTItZzNQNEE2YS1kNTlvN1hBb19FejdIT0pJX1NfWUF5OUxHcmh4ZFpyNzRj?oc=5",
+        "date": "2026-12-31 19:45:52"
       }
     ],
     "BBC News": [
       {
-        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 13:29:33 GMT"
+        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+        "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 31 Dec 2026 22:01:34 GMT"
       },
       {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 07:20:23 GMT"
+        "title": "Energy bills rise for millions as new price cap kicks in",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 00:03:35 GMT"
       },
       {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 08:35:33 GMT"
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 01:43:18 GMT"
       },
       {
-        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-        "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 10:11:44 GMT"
+        "title": "'They only want change' - One Cuban's hope for the future of the island",
+        "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 02:05:31 GMT"
       },
       {
-        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-        "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 12:34:04 GMT"
+        "title": "Lifelong smoking ban for under-18s starts in UK",
+        "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 00:03:29 GMT"
       },
       {
-        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 12:33:17 GMT"
+        "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+        "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 02:07:11 GMT"
       },
       {
-        "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-        "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 15:45:42 GMT"
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 31 Dec 2026 23:49:15 GMT"
       },
       {
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 31 Dec 2026 14:55:56 GMT"
+        "title": "Child killer Mary Bell has died",
+        "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 31 Dec 2026 21:54:34 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-        "date": "Thu, 31 Dec 2026 11:01:54 +0000"
+        "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+        "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+        "date": "Fri, 01 Jan 2027 02:39:53 +0000"
       },
       {
-        "title": "Trump Weighs New Round of Major Strikes Against Iran",
-        "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-        "date": "Thu, 31 Dec 2026 03:13:00 +0000"
+        "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+        "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+        "date": "Fri, 01 Jan 2027 00:21:33 +0000"
       },
       {
-        "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-        "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-        "date": "Thu, 31 Dec 2026 15:08:32 +0000"
+        "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+        "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+        "date": "Fri, 01 Jan 2027 03:22:06 +0000"
       },
       {
-        "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
-        "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-        "date": "Thu, 31 Dec 2026 13:28:28 +0000"
+        "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+        "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+        "date": "Fri, 01 Jan 2027 01:16:35 +0000"
       },
       {
-        "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-        "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
-        "date": "Thu, 31 Dec 2026 10:01:21 +0000"
+        "title": "New Year’s 2027: Celebrations Around the World",
+        "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+        "date": "Fri, 01 Jan 2027 03:04:45 +0000"
       },
       {
-        "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-        "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-        "date": "Wed, 30 Dec 2026 23:00:58 +0000"
+        "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+        "link": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+        "date": "Fri, 01 Jan 2027 03:09:19 +0000"
       },
       {
-        "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-        "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-        "date": "Thu, 31 Dec 2026 05:01:20 +0000"
+        "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+        "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+        "date": "Thu, 31 Dec 2026 21:26:24 +0000"
       },
       {
-        "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-        "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-        "date": "Thu, 31 Dec 2026 02:56:39 +0000"
+        "title": "California Faces Flooding as Storm Disrupts New Years Plans",
+        "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+        "date": "Fri, 01 Jan 2027 02:43:21 +0000"
       }
     ],
-    "The Guardian": [
-      {
-        "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-        "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-        "date": "2026-12-31 06:00:44"
-      },
-      {
-        "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-        "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-        "date": "2026-12-31 05:00:42"
-      },
-      {
-        "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-        "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-        "date": "2026-12-28 13:00:20"
-      },
-      {
-        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-        "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-        "date": "2026-12-28 05:00:10"
-      },
-      {
-        "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-        "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-        "date": "2026-12-27 16:48:23"
-      },
-      {
-        "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-        "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-        "date": "2026-12-31 11:00:49"
-      },
-      {
-        "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-        "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-        "date": "2026-12-31 04:49:39"
-      },
-      {
-        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-        "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-        "date": "2026-12-30 22:27:55"
-      }
-    ],
+    "The Guardian": [],
     "Al Jazeera": [
       {
-        "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-        "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:55:28 +0000"
+        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+        "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 02:47:11 +0000"
       },
       {
-        "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:48:53 +0000"
+        "title": "Gaza families live in dire conditions as world ushers in New Year",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 02:45:44 +0000"
       },
       {
-        "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-        "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:42:20 +0000"
+        "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+        "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 02:18:25 +0000"
       },
       {
-        "title": "Dozens killed after avalanche buries village in Kashmir",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:28:38 +0000"
+        "title": "Trump announces 15 percent tariff on copper imports to US",
+        "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 01:41:26 +0000"
       },
       {
-        "title": "Protests rock Indian city over ‘AI-generated exam paper’",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:28:29 +0000"
+        "title": "Nigeria recalls UN ambassador over Cuba remarks",
+        "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 01:34:18 +0000"
       },
       {
-        "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 13:19:06 +0000"
+        "title": "European leaders address war, economic challenges in New Year messages",
+        "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 01:05:39 +0000"
       },
       {
-        "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-        "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 12:59:41 +0000"
+        "title": "Betting on the Cuba strike: What we know",
+        "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 00:58:06 +0000"
       },
       {
-        "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-        "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-        "date": "Thu, 31 Dec 2026 12:29:02 +0000"
+        "title": "Kenya aid cuts deepen refugee hunger",
+        "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 00:32:37 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Oil rises as Trump considers new strikes on Iran",
-        "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-        "date": "Thu, 31 Dec 2026 15:47:04 GMT"
-      },
-      {
-        "title": "Copper surges after Trump imposes new tariff",
-        "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-        "date": "Thu, 31 Dec 2026 09:49:40 GMT"
+        "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+        "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+        "date": "Thu, 31 Dec 2026 23:41:46 GMT"
       },
       {
         "title": "Predictions for the world in 2027",
@@ -282,19 +236,24 @@
         "date": "Thu, 31 Dec 2026 13:00:07 GMT"
       },
       {
-        "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
-        "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
-        "date": "Thu, 31 Dec 2026 12:09:40 GMT"
+        "title": "Trump says ‘nothing imminent’ on Iran",
+        "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+        "date": "Fri, 01 Jan 2027 02:55:23 GMT"
       },
       {
-        "title": "It’s time to give maverick climate technologies a chance",
-        "link": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
-        "date": "Thu, 31 Dec 2026 05:00:28 GMT"
+        "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+        "date": "Thu, 31 Dec 2026 23:03:47 GMT"
       },
       {
-        "title": "Activist short sellers enjoy revival as AI trade unravels",
-        "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-        "date": "Thu, 31 Dec 2026 05:00:09 GMT"
+        "title": "US stocks post slim gains in worst year since 2022",
+        "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+        "date": "Thu, 31 Dec 2026 21:03:17 GMT"
+      },
+      {
+        "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+        "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+        "date": "Thu, 31 Dec 2026 17:32:38 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -386,6 +345,36 @@
     "The Verge": [],
     "TechCrunch": [
       {
+        "title": "The government squeezes in one more startup stake before 2027",
+        "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "date": "Fri, 01 Jan 2027 00:27:13 +0000"
+      },
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "date": "Thu, 31 Dec 2026 19:27:58 +0000"
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "date": "Thu, 31 Dec 2026 18:30:00 +0000"
+      },
+      {
+        "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+        "date": "Thu, 31 Dec 2026 18:13:23 +0000"
+      },
+      {
+        "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+        "date": "Thu, 31 Dec 2026 16:10:00 +0000"
+      },
+      {
+        "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+        "date": "Thu, 31 Dec 2026 16:00:00 +0000"
+      },
+      {
         "title": "Is Kalshi stacked against the little guy?",
         "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
         "date": "Wed, 30 Dec 2026 18:49:46 +0000"
@@ -394,78 +383,48 @@
         "title": "The worst hacks, breaches, and cyberattacks of 2026",
         "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
         "date": "Wed, 30 Dec 2026 17:05:00 +0000"
-      },
-      {
-        "title": "Geothermal promises to start reshaping the grid in 2027",
-        "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-        "date": "Wed, 30 Dec 2026 16:45:00 +0000"
-      },
-      {
-        "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-        "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-        "date": "Wed, 30 Dec 2026 15:43:18 +0000"
-      },
-      {
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-        "date": "Wed, 30 Dec 2026 15:27:00 +0000"
-      },
-      {
-        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-        "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-        "date": "Wed, 30 Dec 2026 15:00:00 +0000"
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "date": "Wed, 30 Dec 2026 00:02:26 +0000"
-      },
-      {
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "date": "Tue, 29 Dec 2026 23:23:56 +0000"
       }
     ],
     "Hacker News": [
       {
-        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-        "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-        "date": "Thu, 31 Dec 2026 15:09:24 +0000"
+        "title": "Bingo 2027",
+        "link": "https://fi-le.net/bingo/",
+        "date": "Fri, 01 Jan 2027 03:05:17 +0000"
       },
       {
-        "title": "Titanium Cutting Boards Tested – Worst for Knife Dulling",
-        "link": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/",
-        "date": "Thu, 31 Dec 2026 15:07:29 +0000"
+        "title": "Tell HN: Today I have some hope about programming",
+        "link": "https://news.ycombinator.com/item?id=51142125",
+        "date": "Fri, 01 Jan 2027 02:45:08 +0000"
       },
       {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "date": "Thu, 31 Dec 2026 15:01:25 +0000"
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "link": "https://pathguided.com/reports/workhorses",
+        "date": "Fri, 01 Jan 2027 02:27:19 +0000"
       },
       {
-        "title": "Niri 26.12 Released",
-        "link": "https://lwn.net/Articles/1117144/",
-        "date": "Thu, 31 Dec 2026 14:58:42 +0000"
+        "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "date": "Fri, 01 Jan 2027 02:25:31 +0000"
       },
       {
-        "title": "Home Assistant, beyond the light switch",
-        "link": "https://dr-knz.net/ha/",
-        "date": "Thu, 31 Dec 2026 14:51:14 +0000"
+        "title": "Interesting Research from 1926",
+        "link": "https://bcmullins.github.io/research-from-1926/",
+        "date": "Fri, 01 Jan 2027 01:27:11 +0000"
       },
       {
-        "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-        "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-        "date": "Thu, 31 Dec 2026 14:48:13 +0000"
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "date": "Fri, 01 Jan 2027 01:24:45 +0000"
       },
       {
-        "title": "\"Good Enough\" Local Inference on Mac",
-        "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-        "date": "Thu, 31 Dec 2026 14:04:36 +0000"
+        "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+        "link": "https://opengamemaster.com/",
+        "date": "Fri, 01 Jan 2027 01:22:38 +0000"
       },
       {
-        "title": "9,502 programming languages in one self-reproducing loop",
-        "link": "https://ghuntley.com/quine/",
-        "date": "Thu, 31 Dec 2026 13:55:13 +0000"
+        "title": "AI isn't out of control. Its CEOs are",
+        "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "date": "Fri, 01 Jan 2027 01:20:18 +0000"
       }
     ],
     "Reddit": [],
