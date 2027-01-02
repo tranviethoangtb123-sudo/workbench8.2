@@ -1,112 +1,117 @@
 {
-  "updated": "2027-01-02T10:57:46.235Z",
+  "updated": "2027-01-02T15:03:54.251Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
       {
-        "title": "中国谴责美以再度袭击伊朗 敦促立即停止军事行动",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237896",
-        "date": "Sat, 02 Jan 2027 09:33:17 GMT"
+        "title": "香港去年平均气温24.8摄氏度 为142年来最暖年份之一",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237879",
+        "date": "Sat, 02 Jan 2027 14:47:00 GMT"
       },
       {
-        "title": "中共河北省委常委王立彤履新省委政法委书记",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237801",
-        "date": "Sat, 02 Jan 2027 09:10:32 GMT"
+        "title": "中国首部AI法草案强调以人为本 地方AI晚会遭批“缺人味儿”",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10238430",
+        "date": "Sat, 02 Jan 2027 14:18:23 GMT"
       },
       {
-        "title": "中国国产宽体客机C929迎来国家评审转段",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237591",
-        "date": "Sat, 02 Jan 2027 08:10:45 GMT"
+        "title": "台湾地方民代女性当选比例创24年新高",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237733",
+        "date": "Sat, 02 Jan 2027 13:17:00 GMT"
       },
       {
-        "title": "特朗普未签署或否决 涉华晶片出口法案生效",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237393",
-        "date": "Sat, 02 Jan 2027 07:29:05 GMT"
+        "title": "中国知名经济学者茅于轼在加拿大病逝 享年98岁",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237700",
+        "date": "Sat, 02 Jan 2027 13:01:56 GMT"
       },
       {
-        "title": "台副总统萧美琴谈奥地利行 盼以文化外交深化情谊",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237364",
-        "date": "Sat, 02 Jan 2027 07:25:44 GMT"
+        "title": "大陆女子香港跨年遇车祸身亡 涉事司机被捕",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237635",
+        "date": "Sat, 02 Jan 2027 12:23:00 GMT"
       },
       {
-        "title": "新任黑龙江代省长石谋军哈尔滨调研：强化食安监管确保舌尖上的安全",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237116",
-        "date": "Sat, 02 Jan 2027 07:05:00 GMT"
+        "title": "“中印士兵边境对唱情歌”视频热传 展现罕见轻松氛围",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237963",
+        "date": "Sat, 02 Jan 2027 12:07:51 GMT"
       },
       {
-        "title": "台行政院前政务委员：两岸不必先谈统独",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237050",
-        "date": "Sat, 02 Jan 2027 06:42:00 GMT"
+        "title": "中国外交部领事司提醒中国公民暂勿前往伊朗",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10238311",
+        "date": "Sat, 02 Jan 2027 11:57:25 GMT"
       },
       {
-        "title": "中国公布AI法草案 拟防范失控等极端风险",
-        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237204",
-        "date": "Sat, 02 Jan 2027 06:36:27 GMT"
+        "title": "中国三商业航天企业恢复IPO审核 盼2029年实现盈利",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10237464",
+        "date": "Sat, 02 Jan 2027 11:18:00 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-        "date": "2027-01-02 07:51:58"
+        "title": "Middle East ports order vessels to leave after Iran threats - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+        "date": "2027-01-02 13:44:25"
       },
       {
-        "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
-        "date": "2027-01-02 07:47:03"
+        "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+        "date": "2027-01-02 13:42:24"
       },
       {
-        "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+        "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-        "date": "2027-01-02 07:40:54"
+        "date": "2027-01-02 13:49:37"
       },
       {
-        "title": "Explosions heard in Tehran after new US, Israeli strikes - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5",
-        "date": "2027-01-02 07:13:07"
+        "title": "Draco Evolution AI ETF (DRAI.N) | Stock Price &amp; Latest News - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDUHhocXJiN1hMaGlhOXpocTVNUjhPd20zZ2xNaWNXOTV5S3hOWk4wU1FSR21GM0lHaXZEV0MwNThvVU9CYzlxV1NWNjdENXYwaVZHYXhQRUg?oc=5",
+        "date": "2027-01-02 13:05:45"
       },
       {
-        "title": "Raducanu happy with winning return at United Cup after injury layoff - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGRTWUV2LXNfRHJLcGZCenczQ3AteHNvamRCV2hIQlFkalZEbV9ELWgySUh3VXcwZXdNVWpYWDdlQzN5cm5lUzgxcUtkZ2s3MUZOaUpLWTVINGktcURwcW05VzF4RlEtZ1ZsVGxOYTIyUlFZLUF6OTNwVlpYTzhmLUcxdkxwSzhPQXBGdElTSlVOMlRNVGZkYkNDSWhlSnBrN3hESlQ0S3FuSFpkVWczWk81aGVuUQ?oc=5",
-        "date": "2027-01-02 07:24:17"
+        "title": "Root dismisses suggestions Brook is scared of South Africa pace attack - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2I2TFlVSlNIQmNrY0V1b21NdGJUZUgyb185dEljX0RsQVkzTllVSUs0ZlZEcWdUSDVnM2NmOUgwTThZVnBUcUFHTWw1QXh0QnhSclRnYjV3WGFHUG1YTmNKVXNNcVcwQndxVkY0ZkVxSTFUNDdCcXVRM0duS291NnptZ0RXN1kxbzVxTzZobWpLSUwzZUxzQmRwZy05WWZYRGZpY1ZTRThiYjZFRFRXdGl2bTRkTmt3Zmc?oc=5",
+        "date": "2027-01-02 13:13:58"
       },
       {
-        "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5",
-        "date": "2027-01-02 07:07:49"
+        "title": "Alabama opens SEC play against Mississippi State, gets fresh start - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlkwbjhHMlltV1R5dkw2NFVuWlh3dlJ2bjJiQmFxa2V4VGtGNERwLUEwMGR2Q0ZGdl9YVVZ0aGk3RjgtblpreE8wQzRCTzd0d3FhdU9YNmxEeHhzdjJfZlZXejF3dkxFcWZ3a2pDSUpwTU5pSjZfOXpSa29aaWhXUFd6bzFveDNWWi1tMGZnX1d5UjJzZUd2NTRRRFptSjY5LURXTm9GbV9RV0F0N3p3QWNzTi1yaDJtbDNnckxaTVlPdw?oc=5",
+        "date": "2027-01-02 13:16:42"
       },
       {
-        "title": "Greg Chappell calls for Sooryavanshi to make test debut against Australia - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUQwUEhwN0JIX2NBeW01QmdsUEEzZzNmZFpzUTk5SmpVNzIzUlBybkY0bDZjeURUTTRKMjEzYlJ3NVltSE9JMzh6WXdqdUJad2FRaWlhZHkwdXpaR21VSU9TSGhDYW9XMU8zQlBQYV9yUnJvNzJUcHZ2UWhodV9peXd1YzJjcVdhU3dtVTJIblhFSGtVN01oWDVwVWhheXFaa3h2Vk45MmhRXzZUVzkyWTQ5eGZCXzkzTkdHQkFn?oc=5",
-        "date": "2027-01-02 07:20:20"
+        "title": "Denmark's Rune defies Perth heat in winning return from injury - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZXdISUNqNEZZNGpadm9WaG00dmlRc0ZGZExkWmFmemFCTTYzWFltZWI1alhjc0tBZl9WNDlva3JVVHE5WHl2d1Z5TVdaRlVyaWJMS011cjhKMjRyaDRWTWliRTZUd3hxZi0yeE1LSFBCdkRfVUwwWE5nMFF1bnZxejVsX05IdkpwRllUSVQwbWR1WWJPRGRvc3d6b1JoTjNiRENteDN3?oc=5",
+        "date": "2027-01-02 13:12:25"
       },
       {
-        "title": "Reuters - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOVBZVTlRM0lNckZkSUt3UGlQMkwtUjdTRHhpclUwcFpZSGg3NVFEdEk0OWhfdV9SRV9sX3phSWZDZ19CV0dWRFNKMVhnRi13XzlqenQzRE92TFloRGh5VXFNb0t1TExZa0pfZFFBS0pKeWctaVY4ZWdSbWd0bUlvbi00Ym9Pa1l3anR6QnhQeU5CQ2RtbWlIYk1pZlMyNnNzWGhITDVIUXhOMURrVkFad3FQRDZ2ZU8wRnMzU19uYnRudlJ1YWVaV1FDV2o1YmxMV0dVdzA5a25DdC1BOGxFYWZJT1BWQlhBTVNOOHpMcFVXS0JYOENuUGtla3RWaWc?oc=5",
-        "date": "2027-01-02 06:57:20"
+        "title": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5",
+        "date": "2027-01-02 13:36:29"
       }
     ],
     "BBC News": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 02 Jan 2027 03:28:53 GMT"
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 13:33:15 GMT"
+      },
+      {
+        "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+        "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 11:15:04 GMT"
       },
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 02 Jan 2027 09:33:32 GMT"
+        "date": "Sat, 02 Jan 2027 14:05:09 GMT"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 02 Jan 2027 09:57:02 GMT"
+        "title": "Middle East conflict could tip world closer to recession, economist warns",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 10:51:56 GMT"
       },
       {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 02 Jan 2027 07:05:48 GMT"
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 12:55:59 GMT"
       },
       {
         "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
@@ -122,28 +127,18 @@
         "title": "I kept my new year's resolution all year - here's how I did it",
         "link": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
         "date": "Sat, 02 Jan 2027 01:12:28 GMT"
-      },
-      {
-        "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
-        "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 22:23:24 GMT"
       }
     ],
     "The New York Times": [
       {
         "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
         "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
-        "date": "Sat, 02 Jan 2027 02:39:09 +0000"
+        "date": "Sat, 02 Jan 2027 02:39:10 +0000"
       },
       {
         "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
         "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
         "date": "Sat, 02 Jan 2027 05:03:33 +0000"
-      },
-      {
-        "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
-        "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
-        "date": "Sat, 02 Jan 2027 03:37:19 +0000"
       },
       {
         "title": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
@@ -156,11 +151,6 @@
         "date": "Sat, 02 Jan 2027 03:45:05 +0000"
       },
       {
-        "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
-        "link": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
-        "date": "Sat, 02 Jan 2027 02:56:43 +0000"
-      },
-      {
         "title": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
         "link": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
         "date": "Sat, 02 Jan 2027 10:01:01 +0000"
@@ -169,6 +159,16 @@
         "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
         "link": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
         "date": "Sat, 02 Jan 2027 10:01:20 +0000"
+      },
+      {
+        "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+        "link": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+        "date": "Sat, 02 Jan 2027 10:01:30 +0000"
+      },
+      {
+        "title": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
+        "link": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
+        "date": "Sat, 02 Jan 2027 10:00:34 +0000"
       }
     ],
     "The Guardian": [
@@ -215,56 +215,61 @@
     ],
     "Al Jazeera": [
       {
-        "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
-        "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 10:43:57 +0000"
+        "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+        "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:43:40 +0000"
       },
       {
-        "title": "As US, Israel resume strikes on Iran, what happens next?",
-        "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 10:00:45 +0000"
+        "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:35:18 +0000"
       },
       {
-        "title": "Colombia’s president says strike on drug trafficking group kills 31",
-        "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 09:48:13 +0000"
+        "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:29:26 +0000"
       },
       {
-        "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
-        "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 09:43:48 +0000"
+        "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:25:09 +0000"
       },
       {
-        "title": "Brighton vs Manchester United LIVE: Premier League",
-        "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 09:32:50 +0000"
+        "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+        "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:25:03 +0000"
       },
       {
-        "title": "Iran pledges military response after new US-Israel attacks on key officials",
-        "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 09:03:12 +0000"
+        "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+        "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:03:11 +0000"
       },
       {
-        "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
-        "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 08:57:50 +0000"
+        "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+        "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 14:01:19 +0000"
       },
       {
-        "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-        "date": "Sat, 02 Jan 2027 08:48:47 +0000"
+        "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 13:24:32 +0000"
       }
     ],
     "Financial Times": [
       {
         "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
-        "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
-        "date": "Sat, 02 Jan 2027 09:38:19 GMT"
+        "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+        "date": "Sat, 02 Jan 2027 12:10:25 GMT"
       },
       {
         "title": "Attacks severely disrupt Gulf air travel",
         "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
-        "date": "Sat, 02 Jan 2027 09:54:57 GMT"
+        "date": "Sat, 02 Jan 2027 11:06:48 GMT"
+      },
+      {
+        "title": "Trump’s Iran strikes deepen rift with western allies",
+        "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+        "date": "Sat, 02 Jan 2027 12:15:03 GMT"
       },
       {
         "title": "Trump pins legacy on revival of Iran war",
@@ -272,14 +277,9 @@
         "date": "Sat, 02 Jan 2027 04:08:13 GMT"
       },
       {
-        "title": "Iran tests the Democrats’ power",
-        "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
-        "date": "Sat, 02 Jan 2027 03:53:24 GMT"
-      },
-      {
-        "title": "Trump gambles against battle-hardened Iran",
-        "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
-        "date": "Sat, 02 Jan 2027 06:19:12 GMT"
+        "title": "What is the ‘Mother of all bombs’?",
+        "link": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+        "date": "Sat, 02 Jan 2027 13:51:36 GMT"
       },
       {
         "title": "High earners could pay employers’ legal costs if they reject settlement offer",
@@ -287,13 +287,13 @@
         "date": "Sat, 02 Jan 2027 05:00:39 GMT"
       },
       {
-        "title": "Penguin Random House owner targets AI earnings boost",
-        "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
-        "date": "Sat, 02 Jan 2027 05:00:20 GMT"
+        "title": "Iran tests the Democrats’ power",
+        "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+        "date": "Sat, 02 Jan 2027 03:53:24 GMT"
       },
       {
-        "title": "Brussels set to shake up EU copyright laws for the age of AI",
-        "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+        "title": "Western brands confront new reality in China",
+        "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
         "date": "Sat, 02 Jan 2027 05:00:10 GMT"
       }
     ],
@@ -343,6 +343,26 @@
     "The Economist": [],
     "Wired": [
       {
+        "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+        "link": "https://www.wired.com/story/best-gaming-monitors/",
+        "date": "Sat, 02 Jan 2027 12:00:00 +0000"
+      },
+      {
+        "title": "Exoskeletons Are Coming for Your Knees",
+        "link": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+        "date": "Sat, 02 Jan 2027 11:30:00 +0000"
+      },
+      {
+        "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+        "link": "https://www.wired.com/story/best-handheld-vacuums/",
+        "date": "Sat, 02 Jan 2027 11:30:00 +0000"
+      },
+      {
+        "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+        "link": "https://www.wired.com/gallery/the-best-juicer-2027/",
+        "date": "Sat, 02 Jan 2027 11:03:00 +0000"
+      },
+      {
         "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
         "link": "https://www.wired.com/story/best-laptops/",
         "date": "Sat, 02 Jan 2027 10:30:00 +0000"
@@ -360,26 +380,6 @@
       {
         "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
         "link": "https://www.wired.com/story/nomad-discount-code/",
-        "date": "Sat, 02 Jan 2027 06:00:00 +0000"
-      },
-      {
-        "title": "Hoka Coupon Codes: 30% Off in January 2027",
-        "link": "https://www.wired.com/story/hoka-coupon-code/",
-        "date": "Sat, 02 Jan 2027 06:00:00 +0000"
-      },
-      {
-        "title": "20% Off Brooks Promo Code |  January 2027",
-        "link": "https://www.wired.com/story/brooks-promo-code/",
-        "date": "Sat, 02 Jan 2027 06:00:00 +0000"
-      },
-      {
-        "title": "LG Promo Code: 20% Off for January 2027",
-        "link": "https://www.wired.com/story/lg-promo-code/",
-        "date": "Sat, 02 Jan 2027 06:00:00 +0000"
-      },
-      {
-        "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
-        "link": "https://www.wired.com/story/nordvpn-coupon/",
         "date": "Sat, 02 Jan 2027 06:00:00 +0000"
       }
     ],
@@ -469,44 +469,44 @@
     ],
     "Hacker News": [
       {
+        "title": "SpaceX will acquire Vercel, become a Cloudflare competitor",
+        "link": "https://twitter.com/wesbos/status/2139121429593395534",
+        "date": "Sat, 02 Jan 2027 14:34:06 +0000"
+      },
+      {
+        "title": "I don't get the 'Weight-Space Programming' hype",
+        "link": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+        "date": "Sat, 02 Jan 2027 14:31:53 +0000"
+      },
+      {
+        "title": "CP/M 2.2 on Physical Hardware",
+        "link": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+        "date": "Sat, 02 Jan 2027 14:10:34 +0000"
+      },
+      {
+        "title": "CoMaps release 2026.12.27 – Indoor maps",
+        "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+        "date": "Sat, 02 Jan 2027 13:29:44 +0000"
+      },
+      {
+        "title": "Greece becomes first EU country to ban social media for children under 15",
+        "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+        "date": "Sat, 02 Jan 2027 13:19:07 +0000"
+      },
+      {
+        "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+        "link": "https://42-decks.vercel.app/",
+        "date": "Sat, 02 Jan 2027 12:08:03 +0000"
+      },
+      {
+        "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+        "link": "https://data.pewdiepie.com/",
+        "date": "Sat, 02 Jan 2027 11:58:16 +0000"
+      },
+      {
         "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
         "link": "https://font.subf.dev/?v=8",
         "date": "Sat, 02 Jan 2027 08:15:53 +0000"
-      },
-      {
-        "title": "Blood language: More sweat and tears than proper benchmarking",
-        "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
-        "date": "Sat, 02 Jan 2027 05:49:21 +0000"
-      },
-      {
-        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-        "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
-        "date": "Sat, 02 Jan 2027 04:43:15 +0000"
-      },
-      {
-        "title": "StarCraft Ghost Full Game Restored (Mostly)",
-        "link": "https://ghost.hack.build",
-        "date": "Sat, 02 Jan 2027 04:13:42 +0000"
-      },
-      {
-        "title": "Stewart Brand has died",
-        "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-        "date": "Sat, 02 Jan 2027 02:42:33 +0000"
-      },
-      {
-        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-        "link": "https://www.petervijeh.com/projects/iran-strike",
-        "date": "Sat, 02 Jan 2027 01:59:26 +0000"
-      },
-      {
-        "title": "2026 in LLMs: The year of tools in a loop",
-        "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-        "date": "Sat, 02 Jan 2027 01:14:47 +0000"
-      },
-      {
-        "title": "OpenAudible has been discontinued",
-        "link": "https://openaudible.org/",
-        "date": "Sat, 02 Jan 2027 00:52:42 +0000"
       }
     ],
     "Reddit": [
@@ -526,16 +526,6 @@
         "date": "2027-01-01 22:48:22"
       },
       {
-        "title": "Iran hit by near-total internet blackout amid US-Israeli strikes",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yz8rkg/iran_hit_by_neartotal_internet_blackout_amid/",
-        "date": "2027-01-02 00:01:28"
-      },
-      {
-        "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yz7maj/israel_tries_to_assassinate_iran_supreme_leader/",
-        "date": "2027-01-01 23:10:25"
-      },
-      {
         "title": "Israel struck hundreds of targets in Iran, including Fordow nuclear site",
         "link": "https://www.reddit.com/r/worldnews/comments/1yzd1i7/israel_struck_hundreds_of_targets_in_iran/",
         "date": "2027-01-02 03:36:06"
@@ -546,13 +536,28 @@
         "date": "2027-01-02 03:35:51"
       },
       {
-        "title": "Kuwait’s air defences respond to hostile Iranian missile attacks",
-        "link": "https://www.reddit.com/r/worldnews/comments/1yzaxci/kuwaits_air_defences_respond_to_hostile_iranian/",
-        "date": "2027-01-02 01:46:09"
+        "title": "Iran hit by near-total internet blackout amid US-Israeli strikes",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yz8rkg/iran_hit_by_neartotal_internet_blackout_amid/",
+        "date": "2027-01-02 00:01:28"
+      },
+      {
+        "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yz7maj/israel_tries_to_assassinate_iran_supreme_leader/",
+        "date": "2027-01-01 23:10:25"
+      },
+      {
+        "title": "IRGC announces ban on oil tanker docking in Persian Gulf and Gulf of Oman",
+        "link": "https://www.reddit.com/r/worldnews/comments/1yzev4d/irgc_announces_ban_on_oil_tanker_docking_in/",
+        "date": "2027-01-02 05:15:36"
       }
     ],
     "PCMag": [],
     "CNET": [
+      {
+        "title": "The Biggest Space Missions to Watch for in 2027",
+        "link": "https://www.cnet.com/science/space/space-missions-2027/",
+        "date": "2027-01-02 13:35:16"
+      },
       {
         "title": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
         "link": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
@@ -587,11 +592,6 @@
         "title": "Today’s NYT Wordle Hints, Answer and Help for Friday, Jan. 1, #2022",
         "link": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-1-puzzle-2022/",
         "date": "2026-12-31 22:00:12"
-      },
-      {
-        "title": "Data Centers Are Still Getting Approved Despite Voters’ November Rebukes",
-        "link": "https://www.cnet.com/news/politics/what-election-data-centers-lame-duck-interim/",
-        "date": "2026-12-31 21:13:39"
       }
     ],
     "AP": [],
