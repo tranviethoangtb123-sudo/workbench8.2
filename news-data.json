@@ -1,9 +1,29 @@
 {
-  "updated": "2027-01-01T16:21:07.330Z",
+  "updated": "2027-01-02T02:59:40.703Z",
   "sources": {
     "金十数据": [],
     "东方财富": [],
     "联合早报": [
+      {
+        "title": "中国汽车在挪威市占率突破两成 引发数据安全担忧",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10236077",
+        "date": "Sat, 02 Jan 2027 00:41:25 GMT"
+      },
+      {
+        "title": "中国机电商会：必要时通过法律途径等维护车企合法权益",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10235930",
+        "date": "Fri, 01 Jan 2027 23:27:57 GMT"
+      },
+      {
+        "title": "刘柳：跨年钟声响不响？",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10234371",
+        "date": "Fri, 01 Jan 2027 21:00:00 GMT"
+      },
+      {
+        "title": "新闻人间：谭秦东与他未能走出的八年",
+        "link": "https://www.zaobao.com.sg/news/china/story20270102-10230328",
+        "date": "Fri, 01 Jan 2027 21:00:00 GMT"
+      },
       {
         "title": "驳“反腐过头论” 习近平：如不重典治乱 中国境况难以想象",
         "link": "https://www.zaobao.com.sg/news/china/story20270101-10234905",
@@ -23,207 +43,187 @@
         "title": "下午察：官媒驳反腐“妨碍发展论”，民间忧“水清无鱼”",
         "link": "https://www.zaobao.com.sg/news/china/story20270101-10235008",
         "date": "Fri, 01 Jan 2027 12:08:24 GMT"
-      },
-      {
-        "title": "回应特朗普涉台言论 赖清德强调台美关系持续强韧",
-        "link": "https://www.zaobao.com.sg/news/china/story20270101-10234768",
-        "date": "Fri, 01 Jan 2027 11:45:00 GMT"
-      },
-      {
-        "title": "欧盟批中国大陆在台湾以东海域活动危及航运安全",
-        "link": "https://www.zaobao.com.sg/news/china/story20270101-10235104",
-        "date": "Fri, 01 Jan 2027 11:17:15 GMT"
-      },
-      {
-        "title": "京东前副总裁蔡磊确诊渐冻症七年 近三年几乎未离开卧室",
-        "link": "https://www.zaobao.com.sg/news/china/story20270101-10233982",
-        "date": "Fri, 01 Jan 2027 11:06:00 GMT"
-      },
-      {
-        "title": "恒大地产遭法院裁定破产 碧桂园暂停偿付境外债务",
-        "link": "https://www.zaobao.com.sg/news/china/story20270101-10234554",
-        "date": "Fri, 01 Jan 2027 10:11:54 GMT"
       }
     ],
     "Reuters": [
       {
-        "title": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-        "date": "2027-01-01 13:13:44"
+        "title": "Reuters | Breaking International News &amp; Views - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+        "date": "2027-01-02 01:23:02"
       },
       {
-        "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-        "date": "2027-01-01 13:07:20"
+        "title": "Taiwan vice president made rare visit to Austria - senior official - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+        "date": "2027-01-02 01:31:28"
       },
       {
-        "title": "Protests in Indian-administered Kashmir after deadly avalanche - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ3FocC1JUGtnTnVqMkIyblBZWWkxOWdJV0otYTl3WVdSMlhDdTJBZWgzQ0Z4ZGFHR2x0bjFRUWZxNGtMM3JkX1Ric0N6RTZQZWZhLW1pb3Vmb21kNFlQZ242S2hLcU0?oc=5",
-        "date": "2027-01-01 13:04:49"
+        "title": "Iranian missiles intercepted in sky over Jerusalem, Tel Aviv - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQbXM5eVprVGZVbWUzczZDanhmblZzMUpMUXJxMFJNTlp6TEQ2MklNRC1kR1hmX3RWMkhkdDFwUzFsbC1TWjdOMF9mNXBRUG8waVhCcE81Y2lkZk9vVUtQTmgyS2RadFE?oc=5",
+        "date": "2027-01-02 01:37:28"
       },
       {
-        "title": "Shelton seeks to take 2026 momentum forward - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGxuQmwtY0N5dkt2RG1wcC1QSHdkODUzSUdLYlFuRTkzeHZnTGV2bTljeVdOdlFlV3prTDBxTFd3ZXVCSVVValNOV0tyYk1USk56c21kLThsVVpyckIxYmg0UkExdy1sa2N1T1RHWDNPMEhsOXhZTFpBVlloaGJ6eFFPN0RvRXdiZzBKWkZxQXVQbkUw?oc=5",
-        "date": "2027-01-01 07:07:44"
+        "title": "Victor Wembanyama helps Spurs cruise past Wizards - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1lNTEM2QXBkQ3BYTGs0NHYyYzRkejN6TllUMFZBNFktaTdRYzF5SW1CbDhBNnI1cGZPWnV1NjZlWm5IR2JqSFdvS3FQWTFpQ1RqdmxQWW1Vdm9rNFF1NzF5aV93M1dkOE9FSThuYkVmRUgtNFg1cmtUUF9USUNsdGNOeHVLSEFlakVGLUhzLVlTLUdHTlRhTV85NXh3OWtMSlJ2b0tUaVNXU2Rj?oc=5",
+        "date": "2027-01-02 01:40:33"
       },
       {
-        "title": "Havana residents hope for peace as New Year arrives in Cuba - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iME5fXzl0NERwOFdTWWx6MHpWWm5GS3gyRXBxR0ZBS1FnNjhBS2ZreFNPMEtHT3o5Sm9WTG9uZzA1NEhHOGg2a19STEFuYl84VWx3cm1SZHkzcUZHZUJhb3ljWjB4cVE?oc=5",
-        "date": "2027-01-01 07:41:15"
+        "title": "Jets hope for immediate revenge vs. rival Flames - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWTFEZjRmVWRFQ0x3akRXeERYT1lOcG5MUlV6SmR2b3FpZHhjbFhQRmw2LVYzZVVVQ3JBZ2FhNHQwV1FJRXoyRy1MTTFHSEx2VkM1TGwwWWZlRDQ0MVJwTS1PZ2NuUVlQWEtEOUIza2lKUzhBMHROeGh0SUZsX0FROC13cmhmRnlUWnVpV1V3SVdNZjAtcEFyNkFXZw?oc=5",
+        "date": "2027-01-02 01:31:58"
       },
       {
-        "title": "South Korea exports post best year in more than half a century on AI boom - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
-        "date": "2027-01-01 01:05:51"
+        "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+        "date": "2027-01-02 01:40:04"
       },
       {
-        "title": "From Hong Kong to Dubai, colorful displays welcome the New Year - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04NTlZd1NFVTF2V2FaeHFyQmwyNGdFV0JnSThJRWxjN1ltTjF4OWZOR2luYmtwNzN6SlFfT0EzQVJBcjhHYnNFY0Yzc1VQLWRhRzNfbjBQWG5oVTl2dzNIZ1RLS21zTTA?oc=5",
-        "date": "2027-01-01 01:03:42"
+        "title": "Manulife Conservative ETF Portfolio (MCAP.TO) | Stock Price &amp; Latest News - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iR2puSlZIcXNoVnRTUVpKMFZpRG5GcEJZZk01QkVKbGxsLUhoam1yMUFzQVZwa2g2QVA1WFhKM2ZBVlVFcE9PX0JiRHk1Vk95MWNwV2FUUU5QeTZRcXMxV2drNGpxajVEU05DSXlB?oc=5",
+        "date": "2027-01-02 01:10:43"
       },
       {
-        "title": "Washington (St. Louis) coach Lisa Stone suffers potentially life-threatening injuries - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUklzbmFuclphbzF6U2VSRnlnRTFqZ2ZqR05OMjBSVk0yaldQTFpDejdYZW9mX1JvR0Y3UHF1T05LS2JVdTYyYk94SUhBeC1PS05YRVFhZ0JwLVBuaEw4Z1FYdGxYZEtuVkFBekxpa21MZHFxQmZSaHJhR2lpZlRSVl9OaHB6bGxnSDhYLW5qZHp2bXpKS3FEcnpmMjItZE9SWm5qUlhUNW14WHFEdmxiV2JJenUxYzd4dXV0QlJ3?oc=5",
-        "date": "2027-01-01 01:09:55"
+        "title": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+        "date": "2027-01-02 01:29:32"
       }
     ],
     "BBC News": [
+      {
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 23:42:46 GMT"
+      },
+      {
+        "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+        "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 00:42:46 GMT"
+      },
+      {
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "date": "Sat, 02 Jan 2027 00:36:58 GMT"
+      },
       {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "date": "Fri, 01 Jan 2027 10:43:50 GMT"
       },
       {
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 11:47:07 GMT"
+        "title": "Inside the Havana shipyard targeted by US strikes",
+        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 17:12:38 GMT"
       },
       {
-        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 13:10:09 GMT"
+        "date": "Fri, 01 Jan 2027 17:37:50 GMT"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 10:41:37 GMT"
+        "title": "Nigel Farage marries long-term partner Laure Ferrari",
+        "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+        "date": "Fri, 01 Jan 2027 19:33:30 GMT"
       },
       {
-        "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+        "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
         "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 14:22:43 GMT"
-      },
-      {
-        "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-        "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 12:16:53 GMT"
-      },
-      {
-        "title": "Teen dies after car carrying seven people crashes",
-        "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 12:26:53 GMT"
-      },
-      {
-        "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-        "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-        "date": "Fri, 01 Jan 2027 02:07:11 GMT"
+        "date": "Fri, 01 Jan 2027 21:47:59 GMT"
       }
     ],
     "The New York Times": [
       {
-        "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-        "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-        "date": "Fri, 01 Jan 2027 10:01:33 +0000"
+        "title": "Trump Declassifies Sensitive Intelligence on Iran",
+        "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+        "date": "Sat, 02 Jan 2027 02:44:00 +0000"
       },
       {
-        "title": "The Coming Collision Between Congress’s Wish List and Social Security",
-        "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-        "date": "Fri, 01 Jan 2027 10:00:45 +0000"
+        "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+        "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+        "date": "Sat, 02 Jan 2027 02:08:44 +0000"
       },
       {
-        "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-        "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-        "date": "Fri, 01 Jan 2027 02:39:54 +0000"
+        "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+        "link": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
+        "date": "Fri, 01 Jan 2027 22:04:40 +0000"
       },
       {
-        "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-        "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-        "date": "Fri, 01 Jan 2027 00:21:34 +0000"
+        "title": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
+        "link": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html",
+        "date": "Sat, 02 Jan 2027 01:20:19 +0000"
       },
       {
-        "title": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
-        "link": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
-        "date": "Fri, 01 Jan 2027 15:59:22 +0000"
+        "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+        "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+        "date": "Sat, 02 Jan 2027 01:40:57 +0000"
       },
       {
-        "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-        "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-        "date": "Fri, 01 Jan 2027 13:48:21 +0000"
+        "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+        "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+        "date": "Fri, 01 Jan 2027 18:18:52 +0000"
       },
       {
-        "title": "New Year’s 2027: Celebrations Around the World",
-        "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-        "date": "Fri, 01 Jan 2027 08:55:18 +0000"
+        "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+        "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+        "date": "Fri, 01 Jan 2027 21:28:27 +0000"
       },
       {
-        "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
-        "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-        "date": "Fri, 01 Jan 2027 10:01:43 +0000"
+        "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+        "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+        "date": "Fri, 01 Jan 2027 18:15:10 +0000"
       }
     ],
     "The Guardian": [],
     "Al Jazeera": [
       {
-        "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-        "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 15:48:31 +0000"
+        "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+        "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 02:06:00 +0000"
       },
       {
-        "title": "Kashmiri man mourns 28 family members killed in avalanche",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 15:42:13 +0000"
+        "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 01:30:16 +0000"
       },
       {
-        "title": "Cuba’s Castro makes first address since US attack",
-        "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 15:30:23 +0000"
+        "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 01:29:08 +0000"
       },
       {
-        "title": "Tens of thousands rally in Istanbul in support of Palestine",
-        "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 15:14:24 +0000"
+        "title": "California hit by flash floods on New Year’s Day",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 01:07:09 +0000"
       },
       {
-        "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 14:57:25 +0000"
+        "title": "Uganda’s Mount Elgon families fight to keep their land",
+        "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 00:55:24 +0000"
       },
       {
-        "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 14:51:36 +0000"
+        "title": "Explosions reported in Tel Aviv and Jerusalem",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 00:24:43 +0000"
       },
       {
-        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-        "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 14:47:35 +0000"
+        "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+        "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+        "date": "Sat, 02 Jan 2027 00:00:00 +0000"
       },
       {
-        "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-        "date": "Fri, 01 Jan 2027 14:35:31 +0000"
+        "title": "Trump says US and Israel have resumed strikes on Iran",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+        "date": "Fri, 01 Jan 2027 23:42:40 +0000"
       }
     ],
     "Financial Times": [
       {
-        "title": "Hakeem Jeffries calls for pause of advanced AI models",
-        "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-        "date": "Fri, 01 Jan 2027 15:45:08 GMT"
+        "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+        "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+        "date": "Fri, 01 Jan 2027 23:14:46 GMT"
       },
       {
-        "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
-        "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
-        "date": "Fri, 01 Jan 2027 12:30:09 GMT"
+        "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+        "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+        "date": "Sat, 02 Jan 2027 02:14:41 GMT"
       },
       {
         "title": "Trump, Cuba and a recipe for global conflict",
@@ -231,29 +231,29 @@
         "date": "Fri, 01 Jan 2027 14:19:19 GMT"
       },
       {
-        "title": "Did we misread the youth mental health crisis?",
-        "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+        "title": "Farage is down but he is not yet out",
+        "link": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
         "date": "Fri, 01 Jan 2027 05:00:19 GMT"
       },
       {
-        "title": "Robotaxis to arrive in London in 2027",
-        "link": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+        "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+        "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+        "date": "Fri, 01 Jan 2027 21:57:45 GMT"
+      },
+      {
+        "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+        "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+        "date": "Fri, 01 Jan 2027 05:00:19 GMT"
+      },
+      {
+        "title": "Kering chief’s comments could breach code of ethics, experts say",
+        "link": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
         "date": "Fri, 01 Jan 2027 05:00:19 GMT"
       },
       {
         "title": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
         "link": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
         "date": "Fri, 01 Jan 2027 05:00:19 GMT"
-      },
-      {
-        "title": "Farage is down but he is not yet out",
-        "link": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
-        "date": "Fri, 01 Jan 2027 05:00:19 GMT"
-      },
-      {
-        "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-        "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-        "date": "Fri, 01 Jan 2027 05:00:09 GMT"
       }
     ],
     "The Wall Street Journal": [
@@ -327,23 +327,33 @@
         "date": "Fri, 01 Jan 2027 10:00:00 +0000"
       },
       {
-        "title": "Columbia Promo Codes: 15% Off | January 2027",
-        "link": "https://www.wired.com/story/columbia-promo-code/",
+        "title": "50% Off DoorDash Promo Code | January 2027",
+        "link": "https://www.wired.com/story/doordash-promo-code/",
+        "date": "Fri, 01 Jan 2027 06:00:00 +0000"
+      },
+      {
+        "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+        "link": "https://www.wired.com/story/home-depot-promo-code/",
         "date": "Fri, 01 Jan 2027 06:00:00 +0000"
       },
       {
         "title": "Peacock Promo Codes: 40% Off January 2027",
         "link": "https://www.wired.com/story/peacock-promo-code/",
         "date": "Fri, 01 Jan 2027 06:00:00 +0000"
-      },
-      {
-        "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-        "link": "https://www.wired.com/story/google-workspace-promo-code/",
-        "date": "Fri, 01 Jan 2027 06:00:00 +0000"
       }
     ],
     "The Verge": [],
     "TechCrunch": [
+      {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "date": "Fri, 01 Jan 2027 18:00:00 +0000"
+      },
+      {
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "date": "Fri, 01 Jan 2027 17:00:00 +0000"
+      },
       {
         "title": "The government squeezes in one more startup stake before 2027",
         "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
@@ -373,60 +383,9 @@
         "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
         "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
         "date": "Thu, 31 Dec 2026 16:00:00 +0000"
-      },
-      {
-        "title": "Is Kalshi stacked against the little guy?",
-        "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-        "date": "Wed, 30 Dec 2026 18:49:46 +0000"
-      },
-      {
-        "title": "The worst hacks, breaches, and cyberattacks of 2026",
-        "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-        "date": "Wed, 30 Dec 2026 17:05:00 +0000"
       }
     ],
-    "Hacker News": [
-      {
-        "title": "Alternative Firmware for Oasis Mini Sand Tables",
-        "link": "https://thrl.ing/",
-        "date": "Fri, 01 Jan 2027 15:43:45 +0000"
-      },
-      {
-        "title": "The frustrations of Show HN in the AI age",
-        "link": "https://timjansen.id/p/feed/post/21",
-        "date": "Fri, 01 Jan 2027 15:42:20 +0000"
-      },
-      {
-        "title": "We exposed customer account details on December 30",
-        "link": "https://37signals.com/notice/2026-12-30/post-mortem",
-        "date": "Fri, 01 Jan 2027 15:11:12 +0000"
-      },
-      {
-        "title": "Public Domain Day 2027 in Literature",
-        "link": "https://standardebooks.org/blog/public-domain-day-2027",
-        "date": "Fri, 01 Jan 2027 15:09:29 +0000"
-      },
-      {
-        "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-        "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-        "date": "Fri, 01 Jan 2027 15:04:49 +0000"
-      },
-      {
-        "title": "No Trace Project",
-        "link": "https://www.notrace.how/",
-        "date": "Fri, 01 Jan 2027 14:58:04 +0000"
-      },
-      {
-        "title": "Happy Super Prime 2027 New Year to All",
-        "link": "https://t5k.org/curios/page.php?number_id=6053386",
-        "date": "Fri, 01 Jan 2027 13:37:24 +0000"
-      },
-      {
-        "title": "My ears are getting worse and disk space is getting more expensive",
-        "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
-        "date": "Fri, 01 Jan 2027 12:56:14 +0000"
-      }
-    ],
+    "Hacker News": [],
     "Reddit": [],
     "PCMag": [],
     "CNET": [],
